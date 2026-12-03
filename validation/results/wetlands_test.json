@@ -1,0 +1,180 @@
+{
+ "between_sites": {
+  "floodwater": {
+   "weather and climate": {
+    "sites": 39,
+    "within_site": 0.6474629759529873,
+    "warm_season": 0.4340219143286434,
+    "between_sites": 0.782509482625581,
+    "level_error_doublings_median": 1.0673822320402204,
+    "level_error_doublings_p90": 1.7290272877387642
+   },
+   "+ land cover": {
+    "sites": 39,
+    "within_site": 0.7000078443467521,
+    "warm_season": 0.47549800155937594,
+    "between_sites": 0.7447654880348766,
+    "level_error_doublings_median": 0.7525923967883197,
+    "level_error_doublings_p90": 2.1716060772265093
+   }
+  },
+  "snowmelt": {
+   "weather and climate": {
+    "sites": 30,
+    "within_site": 0.7015348369457903,
+    "warm_season": 0.6283783506414031,
+    "between_sites": 0.8024899603332905,
+    "level_error_doublings_median": 0.4357292639762204,
+    "level_error_doublings_p90": 1.9401537642431852
+   },
+   "+ land cover": {
+    "sites": 30,
+    "within_site": 0.6936320790127523,
+    "warm_season": 0.623313925747341,
+    "between_sites": 0.7131040092441041,
+    "level_error_doublings_median": 0.4450803685892978,
+    "level_error_doublings_p90": 2.1236546778064076
+   }
+  },
+  "marsh": {
+   "weather and climate": {
+    "sites": 44,
+    "within_site": 0.4589939527223507,
+    "warm_season": 0.2700953463624539,
+    "between_sites": 0.6674889762339741,
+    "level_error_doublings_median": 0.950935447869141,
+    "level_error_doublings_p90": 2.6027776888966643
+   },
+   "+ land cover": {
+    "sites": 44,
+    "within_site": 0.4624533919094269,
+    "warm_season": 0.27194747355653837,
+    "between_sites": 0.7815227115251704,
+    "level_error_doublings_median": 0.77459804429183,
+    "level_error_doublings_p90": 2.26949020171978
+   }
+  },
+  "culex": {
+   "weather and climate": {
+    "sites": 38,
+    "within_site": 0.6958576901833471,
+    "warm_season": 0.4553994986948414,
+    "between_sites": 0.826667489368954,
+    "level_error_doublings_median": 0.7007150731139165,
+    "level_error_doublings_p90": 2.542664619241143
+   },
+   "+ land cover": {
+    "sites": 38,
+    "within_site": 0.7042767827357884,
+    "warm_season": 0.4851718730681142,
+    "between_sites": 0.8188966669532206,
+    "level_error_doublings_median": 0.49843391453652613,
+    "level_error_doublings_p90": 2.115132798548055
+   }
+  }
+ },
+ "towns": {
+  "Orange County (Orlando)": {
+   "floodwater": {
+    "weather and climate": 2.8084516519992415,
+    "+ land cover": 2.9179578003575326
+   },
+   "marsh": {
+    "weather and climate": 3.220181043683981,
+    "+ land cover": 1.544073857739648
+   },
+   "culex": {
+    "weather and climate": 4.37725614499026,
+    "+ land cover": 1.0411020443891283
+   }
+  },
+  "Manatee County (Bradenton)": {
+   "floodwater": {
+    "weather and climate": -3.1115790962102197,
+    "+ land cover": -2.7956489804996782
+   },
+   "marsh": {
+    "weather and climate": -1.1147782178737027,
+    "+ land cover": -3.027089811390205
+   },
+   "culex": {
+    "weather and climate": -1.370034542356764,
+    "+ land cover": -5.7787972051110055
+   }
+  },
+  "median absolute level error, weather and climate": 2.9600153741047306,
+  "median absolute level error, + land cover": 2.856803390428605
+ },
+ "between_traps": {
+  "floodwater": {
+   "traps": 305,
+   "spread_doublings": 1.150199586926839,
+   "held_out_neon": 0.006933612762004437,
+   "Orange County (Orlando)": -0.12857142857142856,
+   "Manatee County (Bradenton)": 0.12526274432443216,
+   "Chicago": NaN
+  },
+  "snowmelt": {
+   "traps": 152,
+   "spread_doublings": 0.8317065583142531,
+   "held_out_neon": 0.11659287263235969,
+   "Orange County (Orlando)": NaN,
+   "Manatee County (Bradenton)": NaN,
+   "Chicago": NaN
+  },
+  "marsh": {
+   "traps": 212,
+   "spread_doublings": 0.8754629912851131,
+   "held_out_neon": 0.037758817717450585,
+   "Orange County (Orlando)": 0.06071428571428571,
+   "Manatee County (Bradenton)": 0.08134249295567321,
+   "Chicago": NaN
+  },
+  "culex": {
+   "traps": 242,
+   "spread_doublings": 0.9767430062806305,
+   "held_out_neon": -0.0389139175938109,
+   "Orange County (Orlando)": -0.1714285714285714,
+   "Manatee County (Bradenton)": -0.30380395793402487,
+   "Chicago": 0.2570717509779075
+  }
+ },
+ "scorecard": {
+  "floodwater: gain in ranking places from land cover": [
+   -0.03774399459070432,
+   true
+  ],
+  "snowmelt: gain in ranking places from land cover": [
+   -0.08938595108918634,
+   true
+  ],
+  "marsh: gain in ranking places from land cover": [
+   0.11403373529119631,
+   true
+  ],
+  "culex: gain in ranking places from land cover": [
+   -0.007770822415733347,
+   true
+  ],
+  "Florida districts: level error with land cover, doublings": [
+   2.856803390428605,
+   false
+  ],
+  "floodwater: land cover within 1 km, rank corr. inside held-out sites": [
+   0.006933612762004437,
+   true
+  ],
+  "snowmelt: land cover within 1 km, rank corr. inside held-out sites": [
+   0.11659287263235969,
+   true
+  ],
+  "marsh: land cover within 1 km, rank corr. inside held-out sites": [
+   0.037758817717450585,
+   true
+  ],
+  "culex: land cover within 1 km, rank corr. inside held-out sites": [
+   -0.0389139175938109,
+   true
+  ]
+ }
+}

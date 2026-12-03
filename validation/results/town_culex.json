@@ -1,0 +1,54 @@
+{
+ "light_to_gravid_ratio": 2.544551405467847,
+ "weeks_with_both": 27,
+ "chicago": {
+  "wildland only": {
+   "weeks": 368,
+   "years": 20,
+   "all_weeks": 0.41891343518785407,
+   "within_season_median": 0.5691214145338432,
+   "within_season_lowest": -0.3382352941176471,
+   "between_years": -0.07368421052631578,
+   "years_compared": 20,
+   "beyond_the_calendar": 0.003076065540959084
+  },
+  "wildland + town, years held out": {
+   "weeks": 368,
+   "years": 20,
+   "all_weeks": 0.4881064129483904,
+   "within_season_median": 0.699705145215981,
+   "within_season_lowest": -0.22549019607843138,
+   "between_years": -0.5413533834586466,
+   "years_compared": 20,
+   "beyond_the_calendar": -0.0690737835810822
+  },
+  "town only, years held out": {
+   "weeks": 368,
+   "years": 20,
+   "all_weeks": 0.5141745837527503,
+   "within_season_median": 0.6388673890608876,
+   "within_season_lowest": -0.24264705882352944,
+   "between_years": -0.431578947368421,
+   "years_compared": 20,
+   "beyond_the_calendar": 0.004782136490051566
+  }
+ },
+ "neon_held_out": {
+  "wildland only": {
+   "sites": 38,
+   "within_site": 0.6958576901833471,
+   "warm_season": 0.4553994986948414,
+   "between_sites": 0.826667489368954,
+   "level_error_doublings_median": 0.7007150731139165,
+   "level_error_doublings_p90": 2.542664619241143
+  },
+  "wildland + town": {
+   "sites": 38,
+   "within_site": 0.6985678568211628,
+   "warm_season": 0.45455964381190095,
+   "between_sites": 0.7884301092280445,
+   "level_error_doublings_median": 0.7995042356567368,
+   "level_error_doublings_p90": 2.5106596987665952
+  }
+ }
+}

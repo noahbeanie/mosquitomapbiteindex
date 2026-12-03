@@ -1,0 +1,56 @@
+{
+ "cells": 32,
+ "cells_by_country": {
+  "Switzerland": 4,
+  "Italy": 28
+ },
+ "weeks": 14367,
+ "scores": {
+  "hand-built chain": {
+   "within_cell": 0.8874791688968688,
+   "warm_season": 0.3331813360475249,
+   "between_years": 0.37014652014652016,
+   "beyond_the_calendar": 0.16620439477354063,
+   "between_cells": 0.7049120234604105,
+   "cells_scored": 32
+  },
+  "temperature alone": {
+   "within_cell": 0.853018208178824,
+   "warm_season": 0.3970289303631489,
+   "between_years": 0.22172827172827175,
+   "beyond_the_calendar": 0.11788136713289835,
+   "between_cells": 0.5692815249266862,
+   "cells_scored": 32
+  },
+  "the calendar alone": {
+   "within_cell": 0.8958655927546048,
+   "warm_season": 0.29249966010696804,
+   "between_years": -0.8599067599067598,
+   "beyond_the_calendar": -0.996896553226372,
+   "between_cells": NaN,
+   "cells_scored": 32
+  },
+  "learned, cells held out": {
+   "within_cell": 0.891494033250784,
+   "warm_season": 0.6424753419897015,
+   "between_years": 0.6767399267399268,
+   "beyond_the_calendar": 0.4996650923826161,
+   "between_cells": 0.8779325513196479,
+   "cells_scored": 32
+  }
+ },
+ "scorecard": {
+  "Europe, timing over the year": [
+   0.8874791688968688,
+   true
+  ],
+  "Europe, timing in the warm season": [
+   0.3331813360475249,
+   true
+  ],
+  "Europe, ranking places": [
+   0.7049120234604105,
+   true
+  ]
+ }
+}

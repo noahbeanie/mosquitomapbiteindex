@@ -1,0 +1,334 @@
+{
+ "night": {
+  "sites": 45,
+  "traps": 3926,
+  "wind_sensor_height_m": {
+   "min": 0.1,
+   "median": 0.25,
+   "max": 0.56
+  },
+  "near_ground_wind_as_share_of_10m_wind": {
+   "median": 0.14224185435006656,
+   "min": 0.0452009126847692,
+   "max": 0.8652720946002213
+  },
+  "direction": {
+   "floodwater": {
+    "wind": {
+     "median": -0.17124723992555824,
+     "share_negative": 0.8048780487804879,
+     "sites": 41
+    },
+    "vpd": {
+     "median": 0.07058885788056457,
+     "share_negative": 0.3902439024390244,
+     "sites": 41
+    }
+   },
+   "culex": {
+    "wind": {
+     "median": -0.17856272176822474,
+     "share_negative": 0.7272727272727273,
+     "sites": 44
+    },
+    "vpd": {
+     "median": 0.06540829711067611,
+     "share_negative": 0.3409090909090909,
+     "sites": 44
+    }
+   }
+  },
+  "effect_sizes": {
+   "floodwater": {
+    "wind_near_ground_per_m_s": [
+     -0.677104552013047,
+     -0.9490230660017964,
+     -0.4964609358014188
+    ],
+    "dry_air_per_kpa": [
+     -0.15225280124734594,
+     -0.4265285367686792,
+     0.19002158622603774
+    ],
+    "rain_over_1mm": [
+     -0.09967693531429463,
+     -0.41242794182562026,
+     0.16669702965276553
+    ],
+    "wind_10m_input_per_m_s": [
+     -0.29758563661194726,
+     -0.36270140545144625,
+     -0.23695751980375462
+    ],
+    "halving_m_s_near_ground": 1.4768767940297811,
+    "halving_m_s_10m_input": 3.36037723925501
+   },
+   "culex": {
+    "wind_near_ground_per_m_s": [
+     -0.7865844112913648,
+     -1.0672334156006291,
+     -0.6429491709648445
+    ],
+    "dry_air_per_kpa": [
+     0.3615733229784265,
+     0.1273601273800588,
+     0.7588873136478517
+    ],
+    "rain_over_1mm": [
+     0.09298526081415738,
+     -0.15554461001534428,
+     0.3266876572082778
+    ],
+    "wind_10m_input_per_m_s": [
+     -0.30293319740215807,
+     -0.36655045132342856,
+     -0.2343339787482442
+    ],
+    "halving_m_s_near_ground": 1.2713193722696117,
+    "halving_m_s_10m_input": 3.3010578192671733
+   }
+  },
+  "skill": {
+   "floodwater": {
+    "base": {
+     "median": 0.6785679356218579,
+     "helps_share": 0.0,
+     "sites": 41
+    },
+    "x assumed dry-air penalty": {
+     "median": 0.6764190575709794,
+     "helps_share": 0.4634146341463415,
+     "sites": 41
+    },
+    "x rain": {
+     "median": 0.6790454640776088,
+     "helps_share": 0.24390243902439024,
+     "sites": 41
+    },
+    "x wind, measured near ground": {
+     "median": 0.6724863471987522,
+     "helps_share": 0.5365853658536586,
+     "sites": 41
+    },
+    "x wind, 10 m input, shelter 0.5": {
+     "median": 0.6816595082893322,
+     "helps_share": 0.43902439024390244,
+     "sites": 41
+    },
+    "x wind, 10 m input, shelter 0.2": {
+     "median": 0.6820920912885478,
+     "helps_share": 0.4634146341463415,
+     "sites": 41
+    },
+    "x wind, 10 m input, shelter 0.1": {
+     "median": 0.6767841652157652,
+     "helps_share": 0.5121951219512195,
+     "sites": 41
+    }
+   },
+   "culex": {
+    "base": {
+     "median": 0.604478167311503,
+     "helps_share": 0.0,
+     "sites": 44
+    },
+    "x assumed dry-air penalty": {
+     "median": 0.5907868501037975,
+     "helps_share": 0.5454545454545454,
+     "sites": 44
+    },
+    "x rain": {
+     "median": 0.6053068277308711,
+     "helps_share": 0.2727272727272727,
+     "sites": 44
+    },
+    "x wind, measured near ground": {
+     "median": 0.6126791459797296,
+     "helps_share": 0.7272727272727273,
+     "sites": 44
+    },
+    "x wind, 10 m input, shelter 0.5": {
+     "median": 0.599409182640244,
+     "helps_share": 0.5909090909090909,
+     "sites": 44
+    },
+    "x wind, 10 m input, shelter 0.2": {
+     "median": 0.6080931874602553,
+     "helps_share": 0.6136363636363636,
+     "sites": 44
+    },
+    "x wind, 10 m input, shelter 0.1": {
+     "median": 0.6090470982437881,
+     "helps_share": 0.7272727272727273,
+     "sites": 44
+    }
+   }
+  }
+ },
+ "day": {
+  "sites": 45,
+  "traps": 3281,
+  "wind_sensor_height_m": {
+   "min": 0.1,
+   "median": 0.25,
+   "max": 0.56
+  },
+  "near_ground_wind_as_share_of_10m_wind": {
+   "median": 0.1522844718155763,
+   "min": 0.06522541608445866,
+   "max": 0.7109074572350639
+  },
+  "direction": {
+   "floodwater": {
+    "wind": {
+     "median": -0.11515965669783483,
+     "share_negative": 0.725,
+     "sites": 40
+    },
+    "vpd": {
+     "median": -0.05373771120572164,
+     "share_negative": 0.625,
+     "sites": 40
+    }
+   },
+   "culex": {
+    "wind": {
+     "median": -0.1265007354238222,
+     "share_negative": 0.8205128205128205,
+     "sites": 39
+    },
+    "vpd": {
+     "median": -0.014338138783123431,
+     "share_negative": 0.5641025641025641,
+     "sites": 39
+    }
+   }
+  },
+  "effect_sizes": {
+   "floodwater": {
+    "wind_near_ground_per_m_s": [
+     -0.24468047821461353,
+     -0.4191919525875567,
+     -0.131996728886933
+    ],
+    "dry_air_per_kpa": [
+     -0.026163347615800383,
+     -0.15610360702762327,
+     0.13405431063767254
+    ],
+    "rain_over_1mm": [
+     0.36998324778292396,
+     0.06492209256796122,
+     0.6926330653755807
+    ],
+    "wind_10m_input_per_m_s": [
+     -0.1520804847658845,
+     -0.211029665211735,
+     -0.10056715770756056
+    ],
+    "halving_m_s_near_ground": 4.086962749528724,
+    "halving_m_s_10m_input": 6.575465626240068
+   },
+   "culex": {
+    "wind_near_ground_per_m_s": [
+     -0.2856869593975896,
+     -0.4961854664962652,
+     -0.14650794875388143
+    ],
+    "dry_air_per_kpa": [
+     0.09561023789249314,
+     0.0031977977208776133,
+     0.2366215546893022
+    ],
+    "rain_over_1mm": [
+     0.17252922640659168,
+     -0.09088729217308887,
+     0.4945402201207444
+    ],
+    "wind_10m_input_per_m_s": [
+     -0.15881880976373988,
+     -0.223023611548129,
+     -0.10121080941528425
+    ],
+    "halving_m_s_near_ground": 3.500334779398535,
+    "halving_m_s_10m_input": 6.296483404501066
+   }
+  },
+  "skill": {
+   "floodwater": {
+    "base": {
+     "median": 0.5821814541307104,
+     "helps_share": 0.0,
+     "sites": 40
+    },
+    "x assumed dry-air penalty": {
+     "median": 0.5844926522225687,
+     "helps_share": 0.65,
+     "sites": 40
+    },
+    "x rain": {
+     "median": 0.5781605116859648,
+     "helps_share": 0.275,
+     "sites": 40
+    },
+    "x wind, measured near ground": {
+     "median": 0.5968049933625043,
+     "helps_share": 0.7,
+     "sites": 40
+    },
+    "x wind, 10 m input, shelter 0.5": {
+     "median": 0.5596716483020229,
+     "helps_share": 0.525,
+     "sites": 40
+    },
+    "x wind, 10 m input, shelter 0.2": {
+     "median": 0.586408818217354,
+     "helps_share": 0.7,
+     "sites": 40
+    },
+    "x wind, 10 m input, shelter 0.1": {
+     "median": 0.584501389895771,
+     "helps_share": 0.7,
+     "sites": 40
+    }
+   },
+   "culex": {
+    "base": {
+     "median": 0.3265962424089418,
+     "helps_share": 0.0,
+     "sites": 39
+    },
+    "x assumed dry-air penalty": {
+     "median": 0.3252247488101533,
+     "helps_share": 0.5641025641025641,
+     "sites": 39
+    },
+    "x rain": {
+     "median": 0.3265962424089418,
+     "helps_share": 0.23076923076923078,
+     "sites": 39
+    },
+    "x wind, measured near ground": {
+     "median": 0.37708277784054806,
+     "helps_share": 0.6410256410256411,
+     "sites": 39
+    },
+    "x wind, 10 m input, shelter 0.5": {
+     "median": 0.36964031122314656,
+     "helps_share": 0.5897435897435898,
+     "sites": 39
+    },
+    "x wind, 10 m input, shelter 0.2": {
+     "median": 0.3486005189193323,
+     "helps_share": 0.6923076923076923,
+     "sites": 39
+    },
+    "x wind, 10 m input, shelter 0.1": {
+     "median": 0.34244065093148934,
+     "helps_share": 0.717948717948718,
+     "sites": 39
+    }
+   }
+  }
+ }
+}

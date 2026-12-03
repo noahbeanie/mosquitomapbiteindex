@@ -1,0 +1,404 @@
+{
+ "networks": {
+  "Ada County (Boise), Idaho": {
+   "sites": 273,
+   "catch_per_trap_night": 2.5901428571428573,
+   "model": 1.4666298073576862,
+   "gap": -0.7670696721488364,
+   "spread_between_sites": 1.0641245363424128,
+   "weather": "its own"
+  },
+  "Collier County, Florida": {
+   "sites": 22,
+   "catch_per_trap_night": 912.7778040840483,
+   "model": 103.5836115098075,
+   "gap": -3.514623833973104,
+   "spread_between_sites": 1.222406830780478,
+   "weather": "Naples's"
+  },
+  "Columbus, Ohio": {
+   "sites": 17,
+   "catch_per_trap_night": 7.482631578947369,
+   "model": 6.042371442041122,
+   "gap": -0.38252197976340896,
+   "spread_between_sites": 0.9820698592844268,
+   "weather": "its own"
+  },
+  "Hernando County, Florida": {
+   "sites": 29,
+   "catch_per_trap_night": 26.939923664122144,
+   "model": 176.63092665314954,
+   "gap": 2.3856365685990384,
+   "spread_between_sites": 1.4317696803997841,
+   "weather": "its own"
+  },
+  "Lee County, Florida": {
+   "sites": 21,
+   "catch_per_trap_night": 184.64457286432156,
+   "model": 88.06318607230605,
+   "gap": -1.0723286301551098,
+   "spread_between_sites": 0.6955624295159326,
+   "weather": "Naples's"
+  },
+  "Manatee County, Florida": {
+   "sites": 73,
+   "catch_per_trap_night": 422.40934782608707,
+   "model": 116.24088904518118,
+   "gap": -1.7723633186957293,
+   "spread_between_sites": 0.8514297869932581,
+   "weather": "its own"
+  },
+  "Maryland statewide": {
+   "sites": 133,
+   "catch_per_trap_night": 21.628,
+   "model": 8.280361064352354,
+   "gap": -1.3240655737928992,
+   "spread_between_sites": 1.205518143671153,
+   "weather": "its own"
+  },
+  "Norfolk County, Massachusetts": {
+   "sites": 27,
+   "catch_per_trap_night": 117.50368421052632,
+   "model": 7.056850957069403,
+   "gap": -4.008358796282707,
+   "spread_between_sites": 0.9020016204233512,
+   "weather": "its own"
+  },
+  "Orange County, Florida": {
+   "sites": 15,
+   "catch_per_trap_night": 15.48920634920635,
+   "model": 259.49369967313737,
+   "gap": 3.992988057426906,
+   "spread_between_sites": 1.1274295264697192,
+   "weather": "Orlando's"
+  },
+  "Riverside County, California": {
+   "sites": 51,
+   "catch_per_trap_night": 33.830631578947376,
+   "model": 1.7179608075941981,
+   "gap": -3.788162985663331,
+   "spread_between_sites": 1.2127293067424016,
+   "weather": "its own"
+  },
+  "Salt Lake City, Utah": {
+   "sites": 30,
+   "catch_per_trap_night": 549.4335047722934,
+   "model": 0.9708932868850744,
+   "gap": -8.521189194583439,
+   "spread_between_sites": 1.4376579072363844,
+   "weather": "its own"
+  },
+  "South Bend, Indiana": {
+   "sites": 16,
+   "catch_per_trap_night": 50.5714877822456,
+   "model": 7.473225486098277,
+   "gap": -2.860949088884259,
+   "spread_between_sites": 1.3805891647969286,
+   "weather": "its own"
+  },
+  "Suffolk, Virginia": {
+   "sites": 54,
+   "catch_per_trap_night": 36.84152837740601,
+   "model": 6.952288019758764,
+   "gap": -2.5932426692725405,
+   "spread_between_sites": 1.2467726803089,
+   "weather": "its own"
+  }
+ },
+ "held_out": {
+  "as packaged": {
+   "site_error": 2.5932426692725405,
+   "by_network": {
+    "Ada County (Boise), Idaho": 1.006,
+    "Collier County, Florida": 3.515,
+    "Columbus, Ohio": 0.873,
+    "Hernando County, Florida": 2.386,
+    "Lee County, Florida": 1.118,
+    "Manatee County, Florida": 2.2,
+    "Maryland statewide": 1.43,
+    "Norfolk County, Massachusetts": 4.008,
+    "Orange County, Florida": 3.993,
+    "Riverside County, California": 3.788,
+    "Salt Lake City, Utah": 8.521,
+    "South Bend, Indiana": 2.861,
+    "Suffolk, Virginia": 2.593
+   },
+   "network_error": 2.5932426692725405,
+   "ranking_within_a_network": null
+  },
+  "own network known": {
+   "site_error": 1.205518143671153,
+   "by_network": {
+    "Ada County (Boise), Idaho": 1.064,
+    "Collier County, Florida": 1.222,
+    "Columbus, Ohio": 0.982,
+    "Hernando County, Florida": 1.432,
+    "Lee County, Florida": 0.696,
+    "Manatee County, Florida": 0.851,
+    "Maryland statewide": 1.206,
+    "Norfolk County, Massachusetts": 0.902,
+    "Orange County, Florida": 1.127,
+    "Riverside County, California": 1.213,
+    "Salt Lake City, Utah": 1.438,
+    "South Bend, Indiana": 1.381,
+    "Suffolk, Virginia": 1.247
+   },
+   "network_error": 0.0,
+   "ranking_within_a_network": null
+  },
+  "one level for towns": {
+   "site_error": 1.788654893705078,
+   "by_network": {
+    "Ada County (Boise), Idaho": 1.626,
+    "Collier County, Florida": 1.789,
+    "Columbus, Ohio": 1.703,
+    "Hernando County, Florida": 4.603,
+    "Lee County, Florida": 0.881,
+    "Manatee County, Florida": 0.765,
+    "Maryland statewide": 1.385,
+    "Norfolk County, Massachusetts": 2.324,
+    "Orange County, Florida": 6.345,
+    "Riverside County, California": 2.16,
+    "Salt Lake City, Utah": 7.212,
+    "South Bend, Indiana": 2.028,
+    "Suffolk, Virginia": 1.096
+   },
+   "network_error": 1.6044554483554252,
+   "ranking_within_a_network": null
+  },
+  "land cover": {
+   "site_error": 1.7069817083285468,
+   "by_network": {
+    "Ada County (Boise), Idaho": 1.707,
+    "Collier County, Florida": 2.155,
+    "Columbus, Ohio": 1.642,
+    "Hernando County, Florida": 3.656,
+    "Lee County, Florida": 1.567,
+    "Manatee County, Florida": 1.667,
+    "Maryland statewide": 1.29,
+    "Norfolk County, Massachusetts": 3.035,
+    "Orange County, Florida": 5.017,
+    "Riverside County, California": 1.596,
+    "Salt Lake City, Utah": 5.873,
+    "South Bend, Indiana": 1.825,
+    "Suffolk, Virginia": 1.285
+   },
+   "network_error": 1.312245763587712,
+   "ranking_within_a_network": 0.14950980392156862,
+   "change_against_one_level_for_towns": [
+    -0.45300000000000007,
+    0.7110000000000003
+   ]
+  },
+  "land cover and wetlands": {
+   "site_error": 1.6332141125150776,
+   "by_network": {
+    "Ada County (Boise), Idaho": 1.633,
+    "Collier County, Florida": 1.671,
+    "Columbus, Ohio": 1.053,
+    "Hernando County, Florida": 3.252,
+    "Lee County, Florida": 0.887,
+    "Manatee County, Florida": 1.407,
+    "Maryland statewide": 1.207,
+    "Norfolk County, Massachusetts": 2.906,
+    "Orange County, Florida": 5.279,
+    "Riverside County, California": 1.558,
+    "Salt Lake City, Utah": 6.084,
+    "South Bend, Indiana": 2.113,
+    "Suffolk, Virginia": 1.41
+   },
+   "network_error": 1.1202436014447612,
+   "ranking_within_a_network": 0.26176470588235295,
+   "change_against_one_level_for_towns": [
+    -0.5270000000000001,
+    0.5820000000000003
+   ]
+  },
+  "land cover, wetlands and climate": {
+   "site_error": 1.6825859252740436,
+   "by_network": {
+    "Ada County (Boise), Idaho": 2.967,
+    "Collier County, Florida": 1.683,
+    "Columbus, Ohio": 1.006,
+    "Hernando County, Florida": 1.466,
+    "Lee County, Florida": 0.68,
+    "Manatee County, Florida": 0.958,
+    "Maryland statewide": 0.918,
+    "Norfolk County, Massachusetts": 5.312,
+    "Orange County, Florida": 3.808,
+    "Riverside County, California": 2.107,
+    "Salt Lake City, Utah": 6.017,
+    "South Bend, Indiana": 2.14,
+    "Suffolk, Virginia": 1.041
+   },
+   "network_error": 1.5731524700474586,
+   "ranking_within_a_network": 0.4359443491518962,
+   "change_against_one_level_for_towns": [
+    -0.6970000000000001,
+    0.9390000000000001
+   ]
+  },
+  "climate alone": {
+   "site_error": 2.071275556738585,
+   "by_network": {
+    "Ada County (Boise), Idaho": 5.295,
+    "Collier County, Florida": 2.199,
+    "Columbus, Ohio": 1.418,
+    "Hernando County, Florida": 2.432,
+    "Lee County, Florida": 2.059,
+    "Manatee County, Florida": 1.466,
+    "Maryland statewide": 1.211,
+    "Norfolk County, Massachusetts": 5.167,
+    "Orange County, Florida": 2.705,
+    "Riverside County, California": 2.071,
+    "Salt Lake City, Utah": 7.104,
+    "South Bend, Indiana": 1.42,
+    "Suffolk, Virginia": 1.845
+   },
+   "network_error": 2.0593452308635394,
+   "ranking_within_a_network": -0.10773645092141683,
+   "change_against_one_level_for_towns": [
+    -0.2370000000000001,
+    0.806
+   ]
+  },
+  "dryness of the climate, a straight line": {
+   "site_error": 1.7207499074941168,
+   "by_network": {
+    "Ada County (Boise), Idaho": 3.231,
+    "Collier County, Florida": 1.721,
+    "Columbus, Ohio": 1.284,
+    "Hernando County, Florida": 4.258,
+    "Lee County, Florida": 0.927,
+    "Manatee County, Florida": 0.778,
+    "Maryland statewide": 1.189,
+    "Norfolk County, Massachusetts": 5.537,
+    "Orange County, Florida": 5.664,
+    "Riverside County, California": 1.249,
+    "Salt Lake City, Utah": 6.723,
+    "South Bend, Indiana": 2.409,
+    "Suffolk, Virginia": 1.61
+   },
+   "network_error": 1.7207499074941168,
+   "ranking_within_a_network": null,
+   "change_against_one_level_for_towns": [
+    -0.5399999999999998,
+    1.9340000000000002
+   ]
+  },
+  "the model's own level, a straight line": {
+   "site_error": 2.4681114845070224,
+   "by_network": {
+    "Ada County (Boise), Idaho": 4.073,
+    "Collier County, Florida": 3.972,
+    "Columbus, Ohio": 2.756,
+    "Hernando County, Florida": 2.468,
+    "Lee County, Florida": 1.37,
+    "Manatee County, Florida": 2.657,
+    "Maryland statewide": 1.353,
+    "Norfolk County, Massachusetts": 1.574,
+    "Orange County, Florida": 3.752,
+    "Riverside County, California": 1.528,
+    "Salt Lake City, Utah": 5.147,
+    "South Bend, Indiana": 1.253,
+    "Suffolk, Virginia": 1.294
+   },
+   "network_error": 2.4681114845070224,
+   "ranking_within_a_network": 0.1851524734774909,
+   "change_against_one_level_for_towns": [
+    -0.5860000000000001,
+    1.7239999999999998
+   ]
+  },
+  "the model's own level": {
+   "site_error": 2.2321583400957845,
+   "by_network": {
+    "Ada County (Boise), Idaho": 3.311,
+    "Collier County, Florida": 2.463,
+    "Columbus, Ohio": 2.232,
+    "Hernando County, Florida": 2.69,
+    "Lee County, Florida": 0.731,
+    "Manatee County, Florida": 1.348,
+    "Maryland statewide": 1.737,
+    "Norfolk County, Massachusetts": 1.877,
+    "Orange County, Florida": 2.356,
+    "Riverside County, California": 2.536,
+    "Salt Lake City, Utah": 6.404,
+    "South Bend, Indiana": 2.039,
+    "Suffolk, Virginia": 1.328
+   },
+   "network_error": 1.8362053983401512,
+   "ranking_within_a_network": 0.11540639862995519,
+   "change_against_one_level_for_towns": [
+    -0.15100000000000002,
+    0.73
+   ]
+  },
+  "the model's own level and land cover": {
+   "site_error": 2.0156935073734177,
+   "by_network": {
+    "Ada County (Boise), Idaho": 2.538,
+    "Collier County, Florida": 2.016,
+    "Columbus, Ohio": 1.99,
+    "Hernando County, Florida": 2.076,
+    "Lee County, Florida": 1.174,
+    "Manatee County, Florida": 2.155,
+    "Maryland statewide": 1.079,
+    "Norfolk County, Massachusetts": 1.67,
+    "Orange County, Florida": 3.55,
+    "Riverside County, California": 1.792,
+    "Salt Lake City, Utah": 5.266,
+    "South Bend, Indiana": 2.036,
+    "Suffolk, Virginia": 1.716
+   },
+   "network_error": 1.6465846615600597,
+   "ranking_within_a_network": 0.233201581027668,
+   "change_against_one_level_for_towns": [
+    -0.3680000000000001,
+    0.5289999999999999
+   ]
+  },
+  "all of them": {
+   "site_error": 1.9550209299637755,
+   "by_network": {
+    "Ada County (Boise), Idaho": 2.947,
+    "Collier County, Florida": 1.58,
+    "Columbus, Ohio": 1.104,
+    "Hernando County, Florida": 1.96,
+    "Lee County, Florida": 0.6,
+    "Manatee County, Florida": 1.955,
+    "Maryland statewide": 0.923,
+    "Norfolk County, Massachusetts": 4.786,
+    "Orange County, Florida": 3.747,
+    "Riverside County, California": 1.626,
+    "Salt Lake City, Utah": 5.291,
+    "South Bend, Indiana": 2.115,
+    "Suffolk, Virginia": 0.835
+   },
+   "network_error": 1.6238824537771879,
+   "ranking_within_a_network": 0.37792207792207794,
+   "change_against_one_level_for_towns": [
+    -0.5340000000000003,
+    0.919
+   ]
+  }
+ },
+ "scorecard": {
+  "town trap sites / level error at a site as packaged, doublings": [
+   2.5932426692725405,
+   false
+  ],
+  "town trap sites / level error at a site, one level for towns": [
+   1.788654893705078,
+   false
+  ],
+  "town trap sites / level error at a site, from land cover": [
+   1.7069817083285468,
+   false
+  ],
+  "town trap sites / level error of a network, one level for towns": [
+   1.6044554483554252,
+   false
+  ]
+ }
+}

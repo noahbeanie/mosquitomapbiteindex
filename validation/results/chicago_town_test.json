@@ -1,0 +1,2292 @@
+{
+ "weeks": 368,
+ "seasons": 20,
+ "scores": {
+  "learned model": {
+   "weeks": 368,
+   "years": 20,
+   "all_weeks": 0.42194637620741665,
+   "within_season_median": 0.6463265377409,
+   "within_season_lowest": -0.4264705882352942,
+   "between_years": -0.09473684210526315,
+   "years_compared": 20,
+   "beyond_the_calendar": -0.008240857639763005
+  },
+  "hand-built chain": {
+   "weeks": 368,
+   "years": 20,
+   "all_weeks": 0.21830878535827974,
+   "within_season_median": 0.38183560117367066,
+   "within_season_lowest": -0.4302020973229372,
+   "between_years": -0.28721804511278193,
+   "years_compared": 20,
+   "beyond_the_calendar": 0.025059355022750147
+  },
+  "temperature alone": {
+   "weeks": 368,
+   "years": 20,
+   "all_weeks": 0.5068618241616015,
+   "within_season_median": 0.6223555211558307,
+   "within_season_lowest": -0.3813611998223483,
+   "between_years": 0.15488721804511277,
+   "years_compared": 20,
+   "beyond_the_calendar": 0.1717147294069574
+  },
+  "learned model, one week earlier": {
+   "weeks": 368,
+   "years": 20,
+   "all_weeks": 0.3285102175188465,
+   "within_season_median": 0.44638001316150144,
+   "within_season_lowest": -0.3774509803921569,
+   "between_years": -0.1263157894736842,
+   "years_compared": 20,
+   "beyond_the_calendar": -0.10088162525453646
+  },
+  "hand-built chain, one week earlier": {
+   "weeks": 368,
+   "years": 20,
+   "all_weeks": 0.19088373133013084,
+   "within_season_median": 0.30198658410732715,
+   "within_season_lowest": -0.4073750472609037,
+   "between_years": -0.2992481203007519,
+   "years_compared": 20,
+   "beyond_the_calendar": -0.06973619699748751
+  },
+  "temperature alone, one week earlier": {
+   "weeks": 368,
+   "years": 20,
+   "all_weeks": 0.3760114051180141,
+   "within_season_median": 0.44814241486068107,
+   "within_season_lowest": -0.31637038441853976,
+   "between_years": 0.0706766917293233,
+   "years_compared": 20,
+   "beyond_the_calendar": -0.0862145490333234
+  },
+  "calendar alone (other years' normal for the week)": {
+   "weeks": 349,
+   "years": 20,
+   "all_weeks": 0.4648790858493146,
+   "within_season_median": 0.6922084623323014,
+   "within_season_lowest": -0.30637254901960786,
+   "between_years": -0.9488721804511278,
+   "years_compared": 20,
+   "beyond_the_calendar": -0.9979160723694825
+  }
+ },
+ "between_traps": {
+  "long_running_traps": 79,
+  "weekly_catch_p10": 6.116304347826087,
+  "weekly_catch_p90": 26.97759670487107,
+  "ratio": 4.410767543714481
+ },
+ "weekly": [
+  {
+   "year": 2007,
+   "week": 21,
+   "observed_per_trap": 0.33,
+   "learned_catch": 0.026
+  },
+  {
+   "year": 2007,
+   "week": 22,
+   "observed_per_trap": 1.13,
+   "learned_catch": 0.027
+  },
+  {
+   "year": 2007,
+   "week": 23,
+   "observed_per_trap": 0.74,
+   "learned_catch": 0.027
+  },
+  {
+   "year": 2007,
+   "week": 24,
+   "observed_per_trap": 1.37,
+   "learned_catch": 0.044
+  },
+  {
+   "year": 2007,
+   "week": 25,
+   "observed_per_trap": 1.45,
+   "learned_catch": 0.097
+  },
+  {
+   "year": 2007,
+   "week": 26,
+   "observed_per_trap": 5.22,
+   "learned_catch": 0.11
+  },
+  {
+   "year": 2007,
+   "week": 27,
+   "observed_per_trap": 9.67,
+   "learned_catch": 0.158
+  },
+  {
+   "year": 2007,
+   "week": 28,
+   "observed_per_trap": 12.22,
+   "learned_catch": 0.134
+  },
+  {
+   "year": 2007,
+   "week": 29,
+   "observed_per_trap": 17.64,
+   "learned_catch": 0.177
+  },
+  {
+   "year": 2007,
+   "week": 30,
+   "observed_per_trap": 26.5,
+   "learned_catch": 0.206
+  },
+  {
+   "year": 2007,
+   "week": 31,
+   "observed_per_trap": 24.7,
+   "learned_catch": 0.247
+  },
+  {
+   "year": 2007,
+   "week": 32,
+   "observed_per_trap": 54.34,
+   "learned_catch": 0.162
+  },
+  {
+   "year": 2007,
+   "week": 33,
+   "observed_per_trap": 25.66,
+   "learned_catch": 0.128
+  },
+  {
+   "year": 2007,
+   "week": 34,
+   "observed_per_trap": 24.99,
+   "learned_catch": 0.158
+  },
+  {
+   "year": 2007,
+   "week": 35,
+   "observed_per_trap": 5.12,
+   "learned_catch": 0.105
+  },
+  {
+   "year": 2007,
+   "week": 36,
+   "observed_per_trap": 5.94,
+   "learned_catch": 0.059
+  },
+  {
+   "year": 2007,
+   "week": 37,
+   "observed_per_trap": 4.89,
+   "learned_catch": 0.041
+  },
+  {
+   "year": 2007,
+   "week": 38,
+   "observed_per_trap": 6.08,
+   "learned_catch": 0.061
+  },
+  {
+   "year": 2007,
+   "week": 39,
+   "observed_per_trap": 13.76,
+   "learned_catch": 0.076
+  },
+  {
+   "year": 2008,
+   "week": 23,
+   "observed_per_trap": 2.09,
+   "learned_catch": 0.041
+  },
+  {
+   "year": 2008,
+   "week": 24,
+   "observed_per_trap": 2.58,
+   "learned_catch": 0.024
+  },
+  {
+   "year": 2008,
+   "week": 25,
+   "observed_per_trap": 4.41,
+   "learned_catch": 0.018
+  },
+  {
+   "year": 2008,
+   "week": 26,
+   "observed_per_trap": 5.26,
+   "learned_catch": 0.049
+  },
+  {
+   "year": 2008,
+   "week": 27,
+   "observed_per_trap": 4.49,
+   "learned_catch": 0.073
+  },
+  {
+   "year": 2008,
+   "week": 28,
+   "observed_per_trap": 10.65,
+   "learned_catch": 0.12
+  },
+  {
+   "year": 2008,
+   "week": 29,
+   "observed_per_trap": 30.62,
+   "learned_catch": 0.162
+  },
+  {
+   "year": 2008,
+   "week": 30,
+   "observed_per_trap": 12.34,
+   "learned_catch": 0.14
+  },
+  {
+   "year": 2008,
+   "week": 31,
+   "observed_per_trap": 22.1,
+   "learned_catch": 0.141
+  },
+  {
+   "year": 2008,
+   "week": 32,
+   "observed_per_trap": 27.3,
+   "learned_catch": 0.193
+  },
+  {
+   "year": 2008,
+   "week": 33,
+   "observed_per_trap": 31.59,
+   "learned_catch": 0.105
+  },
+  {
+   "year": 2008,
+   "week": 34,
+   "observed_per_trap": 34.93,
+   "learned_catch": 0.096
+  },
+  {
+   "year": 2008,
+   "week": 35,
+   "observed_per_trap": 34.45,
+   "learned_catch": 0.081
+  },
+  {
+   "year": 2008,
+   "week": 36,
+   "observed_per_trap": 33.6,
+   "learned_catch": 0.069
+  },
+  {
+   "year": 2008,
+   "week": 37,
+   "observed_per_trap": 9.99,
+   "learned_catch": 0.052
+  },
+  {
+   "year": 2008,
+   "week": 38,
+   "observed_per_trap": 3.92,
+   "learned_catch": 0.05
+  },
+  {
+   "year": 2008,
+   "week": 39,
+   "observed_per_trap": 6.42,
+   "learned_catch": 0.067
+  },
+  {
+   "year": 2009,
+   "week": 20,
+   "observed_per_trap": 2.21,
+   "learned_catch": 0.023
+  },
+  {
+   "year": 2009,
+   "week": 21,
+   "observed_per_trap": 11.76,
+   "learned_catch": 0.024
+  },
+  {
+   "year": 2009,
+   "week": 22,
+   "observed_per_trap": 2.97,
+   "learned_catch": 0.02
+  },
+  {
+   "year": 2009,
+   "week": 23,
+   "observed_per_trap": 18.01,
+   "learned_catch": 0.028
+  },
+  {
+   "year": 2009,
+   "week": 24,
+   "observed_per_trap": 33.4,
+   "learned_catch": 0.048
+  },
+  {
+   "year": 2009,
+   "week": 25,
+   "observed_per_trap": 19.78,
+   "learned_catch": 0.093
+  },
+  {
+   "year": 2009,
+   "week": 26,
+   "observed_per_trap": 8.36,
+   "learned_catch": 0.033
+  },
+  {
+   "year": 2009,
+   "week": 27,
+   "observed_per_trap": 27.3,
+   "learned_catch": 0.034
+  },
+  {
+   "year": 2009,
+   "week": 28,
+   "observed_per_trap": 21.44,
+   "learned_catch": 0.04
+  },
+  {
+   "year": 2009,
+   "week": 29,
+   "observed_per_trap": 30.86,
+   "learned_catch": 0.058
+  },
+  {
+   "year": 2009,
+   "week": 30,
+   "observed_per_trap": 10.98,
+   "learned_catch": 0.077
+  },
+  {
+   "year": 2009,
+   "week": 31,
+   "observed_per_trap": 8.6,
+   "learned_catch": 0.087
+  },
+  {
+   "year": 2009,
+   "week": 32,
+   "observed_per_trap": 5.3,
+   "learned_catch": 0.103
+  },
+  {
+   "year": 2009,
+   "week": 33,
+   "observed_per_trap": 6.93,
+   "learned_catch": 0.095
+  },
+  {
+   "year": 2009,
+   "week": 34,
+   "observed_per_trap": 1.99,
+   "learned_catch": 0.08
+  },
+  {
+   "year": 2009,
+   "week": 35,
+   "observed_per_trap": 1.28,
+   "learned_catch": 0.029
+  },
+  {
+   "year": 2009,
+   "week": 36,
+   "observed_per_trap": 6.27,
+   "learned_catch": 0.045
+  },
+  {
+   "year": 2009,
+   "week": 37,
+   "observed_per_trap": 8.09,
+   "learned_catch": 0.03
+  },
+  {
+   "year": 2009,
+   "week": 38,
+   "observed_per_trap": 8.06,
+   "learned_catch": 0.043
+  },
+  {
+   "year": 2009,
+   "week": 39,
+   "observed_per_trap": 2.27,
+   "learned_catch": 0.008
+  },
+  {
+   "year": 2009,
+   "week": 47,
+   "observed_per_trap": 0.0,
+   "learned_catch": 0.003
+  },
+  {
+   "year": 2010,
+   "week": 22,
+   "observed_per_trap": 0.78,
+   "learned_catch": 0.055
+  },
+  {
+   "year": 2010,
+   "week": 23,
+   "observed_per_trap": 1.29,
+   "learned_catch": 0.03
+  },
+  {
+   "year": 2010,
+   "week": 24,
+   "observed_per_trap": 6.99,
+   "learned_catch": 0.057
+  },
+  {
+   "year": 2010,
+   "week": 25,
+   "observed_per_trap": 17.74,
+   "learned_catch": 0.361
+  },
+  {
+   "year": 2010,
+   "week": 26,
+   "observed_per_trap": 10.55,
+   "learned_catch": 0.359
+  },
+  {
+   "year": 2010,
+   "week": 27,
+   "observed_per_trap": 44.52,
+   "learned_catch": 0.087
+  },
+  {
+   "year": 2010,
+   "week": 28,
+   "observed_per_trap": 29.4,
+   "learned_catch": 0.221
+  },
+  {
+   "year": 2010,
+   "week": 29,
+   "observed_per_trap": 24.91,
+   "learned_catch": 0.389
+  },
+  {
+   "year": 2010,
+   "week": 30,
+   "observed_per_trap": 13.59,
+   "learned_catch": 0.355
+  },
+  {
+   "year": 2010,
+   "week": 31,
+   "observed_per_trap": 9.52,
+   "learned_catch": 0.303
+  },
+  {
+   "year": 2010,
+   "week": 32,
+   "observed_per_trap": 14.52,
+   "learned_catch": 0.386
+  },
+  {
+   "year": 2010,
+   "week": 33,
+   "observed_per_trap": 8.77,
+   "learned_catch": 0.314
+  },
+  {
+   "year": 2010,
+   "week": 34,
+   "observed_per_trap": 11.95,
+   "learned_catch": 0.262
+  },
+  {
+   "year": 2010,
+   "week": 35,
+   "observed_per_trap": 9.11,
+   "learned_catch": 0.266
+  },
+  {
+   "year": 2010,
+   "week": 36,
+   "observed_per_trap": 9.42,
+   "learned_catch": 0.123
+  },
+  {
+   "year": 2010,
+   "week": 37,
+   "observed_per_trap": 4.6,
+   "learned_catch": 0.078
+  },
+  {
+   "year": 2010,
+   "week": 38,
+   "observed_per_trap": 5.12,
+   "learned_catch": 0.079
+  },
+  {
+   "year": 2010,
+   "week": 39,
+   "observed_per_trap": 1.42,
+   "learned_catch": 0.021
+  },
+  {
+   "year": 2011,
+   "week": 20,
+   "observed_per_trap": 0.1,
+   "learned_catch": 0.011
+  },
+  {
+   "year": 2011,
+   "week": 21,
+   "observed_per_trap": 0.04,
+   "learned_catch": 0.02
+  },
+  {
+   "year": 2011,
+   "week": 22,
+   "observed_per_trap": 1.42,
+   "learned_catch": 0.052
+  },
+  {
+   "year": 2011,
+   "week": 23,
+   "observed_per_trap": 3.29,
+   "learned_catch": 0.089
+  },
+  {
+   "year": 2011,
+   "week": 24,
+   "observed_per_trap": 9.13,
+   "learned_catch": 0.041
+  },
+  {
+   "year": 2011,
+   "week": 25,
+   "observed_per_trap": 9.4,
+   "learned_catch": 0.056
+  },
+  {
+   "year": 2011,
+   "week": 26,
+   "observed_per_trap": 21.6,
+   "learned_catch": 0.072
+  },
+  {
+   "year": 2011,
+   "week": 27,
+   "observed_per_trap": 23.23,
+   "learned_catch": 0.072
+  },
+  {
+   "year": 2011,
+   "week": 28,
+   "observed_per_trap": 27.74,
+   "learned_catch": 0.061
+  },
+  {
+   "year": 2011,
+   "week": 29,
+   "observed_per_trap": 27.21,
+   "learned_catch": 0.098
+  },
+  {
+   "year": 2011,
+   "week": 30,
+   "observed_per_trap": 15.64,
+   "learned_catch": 0.185
+  },
+  {
+   "year": 2011,
+   "week": 31,
+   "observed_per_trap": 11.83,
+   "learned_catch": 0.2
+  },
+  {
+   "year": 2011,
+   "week": 32,
+   "observed_per_trap": 9.16,
+   "learned_catch": 0.264
+  },
+  {
+   "year": 2011,
+   "week": 33,
+   "observed_per_trap": 6.54,
+   "learned_catch": 0.238
+  },
+  {
+   "year": 2011,
+   "week": 34,
+   "observed_per_trap": 5.44,
+   "learned_catch": 0.212
+  },
+  {
+   "year": 2011,
+   "week": 35,
+   "observed_per_trap": 9.67,
+   "learned_catch": 0.117
+  },
+  {
+   "year": 2011,
+   "week": 36,
+   "observed_per_trap": 8.16,
+   "learned_catch": 0.093
+  },
+  {
+   "year": 2011,
+   "week": 37,
+   "observed_per_trap": 9.12,
+   "learned_catch": 0.064
+  },
+  {
+   "year": 2011,
+   "week": 38,
+   "observed_per_trap": 8.09,
+   "learned_catch": 0.019
+  },
+  {
+   "year": 2011,
+   "week": 39,
+   "observed_per_trap": 2.04,
+   "learned_catch": 0.008
+  },
+  {
+   "year": 2012,
+   "week": 22,
+   "observed_per_trap": 0.0,
+   "learned_catch": 0.032
+  },
+  {
+   "year": 2012,
+   "week": 23,
+   "observed_per_trap": 2.59,
+   "learned_catch": 0.037
+  },
+  {
+   "year": 2012,
+   "week": 24,
+   "observed_per_trap": 4.04,
+   "learned_catch": 0.051
+  },
+  {
+   "year": 2012,
+   "week": 25,
+   "observed_per_trap": 6.71,
+   "learned_catch": 0.093
+  },
+  {
+   "year": 2012,
+   "week": 26,
+   "observed_per_trap": 16.47,
+   "learned_catch": 0.091
+  },
+  {
+   "year": 2012,
+   "week": 27,
+   "observed_per_trap": 61.49,
+   "learned_catch": 0.104
+  },
+  {
+   "year": 2012,
+   "week": 28,
+   "observed_per_trap": 37.91,
+   "learned_catch": 0.115
+  },
+  {
+   "year": 2012,
+   "week": 29,
+   "observed_per_trap": 67.3,
+   "learned_catch": 0.108
+  },
+  {
+   "year": 2012,
+   "week": 30,
+   "observed_per_trap": 55.73,
+   "learned_catch": 0.145
+  },
+  {
+   "year": 2012,
+   "week": 31,
+   "observed_per_trap": 52.42,
+   "learned_catch": 0.154
+  },
+  {
+   "year": 2012,
+   "week": 32,
+   "observed_per_trap": 20.99,
+   "learned_catch": 0.233
+  },
+  {
+   "year": 2012,
+   "week": 33,
+   "observed_per_trap": 21.41,
+   "learned_catch": 0.264
+  },
+  {
+   "year": 2012,
+   "week": 34,
+   "observed_per_trap": 11.42,
+   "learned_catch": 0.185
+  },
+  {
+   "year": 2012,
+   "week": 35,
+   "observed_per_trap": 9.92,
+   "learned_catch": 0.18
+  },
+  {
+   "year": 2012,
+   "week": 36,
+   "observed_per_trap": 11.42,
+   "learned_catch": 0.192
+  },
+  {
+   "year": 2012,
+   "week": 37,
+   "observed_per_trap": 10.92,
+   "learned_catch": 0.13
+  },
+  {
+   "year": 2012,
+   "week": 38,
+   "observed_per_trap": 3.18,
+   "learned_catch": 0.06
+  },
+  {
+   "year": 2012,
+   "week": 39,
+   "observed_per_trap": 6.3,
+   "learned_catch": 0.016
+  },
+  {
+   "year": 2012,
+   "week": 42,
+   "observed_per_trap": 0.0,
+   "learned_catch": 0.007
+  },
+  {
+   "year": 2013,
+   "week": 23,
+   "observed_per_trap": 4.09,
+   "learned_catch": 0.027
+  },
+  {
+   "year": 2013,
+   "week": 24,
+   "observed_per_trap": 19.2,
+   "learned_catch": 0.03
+  },
+  {
+   "year": 2013,
+   "week": 25,
+   "observed_per_trap": 15.0,
+   "learned_catch": 0.043
+  },
+  {
+   "year": 2013,
+   "week": 26,
+   "observed_per_trap": 15.66,
+   "learned_catch": 0.029
+  },
+  {
+   "year": 2013,
+   "week": 27,
+   "observed_per_trap": 21.01,
+   "learned_catch": 0.033
+  },
+  {
+   "year": 2013,
+   "week": 28,
+   "observed_per_trap": 55.13,
+   "learned_catch": 0.043
+  },
+  {
+   "year": 2013,
+   "week": 29,
+   "observed_per_trap": 47.85,
+   "learned_catch": 0.056
+  },
+  {
+   "year": 2013,
+   "week": 30,
+   "observed_per_trap": 22.64,
+   "learned_catch": 0.09
+  },
+  {
+   "year": 2013,
+   "week": 31,
+   "observed_per_trap": 32.32,
+   "learned_catch": 0.087
+  },
+  {
+   "year": 2013,
+   "week": 32,
+   "observed_per_trap": 36.64,
+   "learned_catch": 0.093
+  },
+  {
+   "year": 2013,
+   "week": 33,
+   "observed_per_trap": 22.37,
+   "learned_catch": 0.091
+  },
+  {
+   "year": 2013,
+   "week": 34,
+   "observed_per_trap": 23.71,
+   "learned_catch": 0.069
+  },
+  {
+   "year": 2013,
+   "week": 35,
+   "observed_per_trap": 30.4,
+   "learned_catch": 0.09
+  },
+  {
+   "year": 2013,
+   "week": 36,
+   "observed_per_trap": 28.85,
+   "learned_catch": 0.082
+  },
+  {
+   "year": 2013,
+   "week": 37,
+   "observed_per_trap": 25.3,
+   "learned_catch": 0.06
+  },
+  {
+   "year": 2013,
+   "week": 38,
+   "observed_per_trap": 11.69,
+   "learned_catch": 0.053
+  },
+  {
+   "year": 2013,
+   "week": 39,
+   "observed_per_trap": 5.62,
+   "learned_catch": 0.025
+  },
+  {
+   "year": 2014,
+   "week": 20,
+   "observed_per_trap": 0.0,
+   "learned_catch": 0.01
+  },
+  {
+   "year": 2014,
+   "week": 23,
+   "observed_per_trap": 21.0,
+   "learned_catch": 0.027
+  },
+  {
+   "year": 2014,
+   "week": 24,
+   "observed_per_trap": 23.37,
+   "learned_catch": 0.024
+  },
+  {
+   "year": 2014,
+   "week": 25,
+   "observed_per_trap": 30.07,
+   "learned_catch": 0.027
+  },
+  {
+   "year": 2014,
+   "week": 26,
+   "observed_per_trap": 17.99,
+   "learned_catch": 0.03
+  },
+  {
+   "year": 2014,
+   "week": 27,
+   "observed_per_trap": 21.23,
+   "learned_catch": 0.047
+  },
+  {
+   "year": 2014,
+   "week": 28,
+   "observed_per_trap": 33.27,
+   "learned_catch": 0.057
+  },
+  {
+   "year": 2014,
+   "week": 29,
+   "observed_per_trap": 14.23,
+   "learned_catch": 0.067
+  },
+  {
+   "year": 2014,
+   "week": 30,
+   "observed_per_trap": 6.53,
+   "learned_catch": 0.075
+  },
+  {
+   "year": 2014,
+   "week": 31,
+   "observed_per_trap": 45.35,
+   "learned_catch": 0.086
+  },
+  {
+   "year": 2014,
+   "week": 32,
+   "observed_per_trap": 48.7,
+   "learned_catch": 0.088
+  },
+  {
+   "year": 2014,
+   "week": 33,
+   "observed_per_trap": 49.04,
+   "learned_catch": 0.085
+  },
+  {
+   "year": 2014,
+   "week": 34,
+   "observed_per_trap": 54.98,
+   "learned_catch": 0.064
+  },
+  {
+   "year": 2014,
+   "week": 35,
+   "observed_per_trap": 40.83,
+   "learned_catch": 0.05
+  },
+  {
+   "year": 2014,
+   "week": 36,
+   "observed_per_trap": 26.49,
+   "learned_catch": 0.051
+  },
+  {
+   "year": 2014,
+   "week": 37,
+   "observed_per_trap": 11.37,
+   "learned_catch": 0.036
+  },
+  {
+   "year": 2014,
+   "week": 38,
+   "observed_per_trap": 8.91,
+   "learned_catch": 0.013
+  },
+  {
+   "year": 2014,
+   "week": 39,
+   "observed_per_trap": 7.56,
+   "learned_catch": 0.012
+  },
+  {
+   "year": 2014,
+   "week": 40,
+   "observed_per_trap": 3.99,
+   "learned_catch": 0.008
+  },
+  {
+   "year": 2015,
+   "week": 22,
+   "observed_per_trap": 3.32,
+   "learned_catch": 0.02
+  },
+  {
+   "year": 2015,
+   "week": 23,
+   "observed_per_trap": 8.09,
+   "learned_catch": 0.03
+  },
+  {
+   "year": 2015,
+   "week": 24,
+   "observed_per_trap": 12.41,
+   "learned_catch": 0.022
+  },
+  {
+   "year": 2015,
+   "week": 25,
+   "observed_per_trap": 7.04,
+   "learned_catch": 0.036
+  },
+  {
+   "year": 2015,
+   "week": 26,
+   "observed_per_trap": 11.24,
+   "learned_catch": 0.03
+  },
+  {
+   "year": 2015,
+   "week": 27,
+   "observed_per_trap": 16.33,
+   "learned_catch": 0.033
+  },
+  {
+   "year": 2015,
+   "week": 28,
+   "observed_per_trap": 16.82,
+   "learned_catch": 0.057
+  },
+  {
+   "year": 2015,
+   "week": 29,
+   "observed_per_trap": 17.11,
+   "learned_catch": 0.078
+  },
+  {
+   "year": 2015,
+   "week": 30,
+   "observed_per_trap": 23.87,
+   "learned_catch": 0.06
+  },
+  {
+   "year": 2015,
+   "week": 31,
+   "observed_per_trap": 17.9,
+   "learned_catch": 0.085
+  },
+  {
+   "year": 2015,
+   "week": 32,
+   "observed_per_trap": 17.12,
+   "learned_catch": 0.099
+  },
+  {
+   "year": 2015,
+   "week": 33,
+   "observed_per_trap": 12.66,
+   "learned_catch": 0.076
+  },
+  {
+   "year": 2015,
+   "week": 34,
+   "observed_per_trap": 16.21,
+   "learned_catch": 0.075
+  },
+  {
+   "year": 2015,
+   "week": 35,
+   "observed_per_trap": 10.04,
+   "learned_catch": 0.048
+  },
+  {
+   "year": 2015,
+   "week": 36,
+   "observed_per_trap": 4.51,
+   "learned_catch": 0.048
+  },
+  {
+   "year": 2015,
+   "week": 37,
+   "observed_per_trap": 7.1,
+   "learned_catch": 0.046
+  },
+  {
+   "year": 2015,
+   "week": 38,
+   "observed_per_trap": 3.21,
+   "learned_catch": 0.025
+  },
+  {
+   "year": 2015,
+   "week": 39,
+   "observed_per_trap": 2.32,
+   "learned_catch": 0.013
+  },
+  {
+   "year": 2016,
+   "week": 22,
+   "observed_per_trap": 0.0,
+   "learned_catch": 0.033
+  },
+  {
+   "year": 2016,
+   "week": 23,
+   "observed_per_trap": 1.64,
+   "learned_catch": 0.03
+  },
+  {
+   "year": 2016,
+   "week": 24,
+   "observed_per_trap": 13.39,
+   "learned_catch": 0.023
+  },
+  {
+   "year": 2016,
+   "week": 25,
+   "observed_per_trap": 26.81,
+   "learned_catch": 0.041
+  },
+  {
+   "year": 2016,
+   "week": 26,
+   "observed_per_trap": 11.36,
+   "learned_catch": 0.055
+  },
+  {
+   "year": 2016,
+   "week": 27,
+   "observed_per_trap": 17.06,
+   "learned_catch": 0.04
+  },
+  {
+   "year": 2016,
+   "week": 28,
+   "observed_per_trap": 10.18,
+   "learned_catch": 0.05
+  },
+  {
+   "year": 2016,
+   "week": 29,
+   "observed_per_trap": 16.53,
+   "learned_catch": 0.068
+  },
+  {
+   "year": 2016,
+   "week": 30,
+   "observed_per_trap": 65.67,
+   "learned_catch": 0.078
+  },
+  {
+   "year": 2016,
+   "week": 31,
+   "observed_per_trap": 41.24,
+   "learned_catch": 0.079
+  },
+  {
+   "year": 2016,
+   "week": 32,
+   "observed_per_trap": 43.76,
+   "learned_catch": 0.126
+  },
+  {
+   "year": 2016,
+   "week": 33,
+   "observed_per_trap": 42.76,
+   "learned_catch": 0.103
+  },
+  {
+   "year": 2016,
+   "week": 34,
+   "observed_per_trap": 14.51,
+   "learned_catch": 0.068
+  },
+  {
+   "year": 2016,
+   "week": 35,
+   "observed_per_trap": 22.65,
+   "learned_catch": 0.063
+  },
+  {
+   "year": 2016,
+   "week": 36,
+   "observed_per_trap": 40.96,
+   "learned_catch": 0.099
+  },
+  {
+   "year": 2016,
+   "week": 37,
+   "observed_per_trap": 19.28,
+   "learned_catch": 0.134
+  },
+  {
+   "year": 2016,
+   "week": 38,
+   "observed_per_trap": 23.67,
+   "learned_catch": 0.149
+  },
+  {
+   "year": 2016,
+   "week": 39,
+   "observed_per_trap": 9.02,
+   "learned_catch": 0.062
+  },
+  {
+   "year": 2017,
+   "week": 23,
+   "observed_per_trap": 6.63,
+   "learned_catch": 0.03
+  },
+  {
+   "year": 2017,
+   "week": 24,
+   "observed_per_trap": 6.42,
+   "learned_catch": 0.028
+  },
+  {
+   "year": 2017,
+   "week": 25,
+   "observed_per_trap": 3.02,
+   "learned_catch": 0.03
+  },
+  {
+   "year": 2017,
+   "week": 26,
+   "observed_per_trap": 4.88,
+   "learned_catch": 0.079
+  },
+  {
+   "year": 2017,
+   "week": 27,
+   "observed_per_trap": 5.23,
+   "learned_catch": 0.108
+  },
+  {
+   "year": 2017,
+   "week": 28,
+   "observed_per_trap": 16.43,
+   "learned_catch": 0.057
+  },
+  {
+   "year": 2017,
+   "week": 29,
+   "observed_per_trap": 15.19,
+   "learned_catch": 0.12
+  },
+  {
+   "year": 2017,
+   "week": 30,
+   "observed_per_trap": 7.99,
+   "learned_catch": 0.194
+  },
+  {
+   "year": 2017,
+   "week": 31,
+   "observed_per_trap": 17.94,
+   "learned_catch": 0.167
+  },
+  {
+   "year": 2017,
+   "week": 32,
+   "observed_per_trap": 12.19,
+   "learned_catch": 0.106
+  },
+  {
+   "year": 2017,
+   "week": 33,
+   "observed_per_trap": 15.88,
+   "learned_catch": 0.079
+  },
+  {
+   "year": 2017,
+   "week": 34,
+   "observed_per_trap": 8.35,
+   "learned_catch": 0.069
+  },
+  {
+   "year": 2017,
+   "week": 35,
+   "observed_per_trap": 5.3,
+   "learned_catch": 0.047
+  },
+  {
+   "year": 2017,
+   "week": 36,
+   "observed_per_trap": 5.1,
+   "learned_catch": 0.025
+  },
+  {
+   "year": 2017,
+   "week": 37,
+   "observed_per_trap": 3.37,
+   "learned_catch": 0.028
+  },
+  {
+   "year": 2017,
+   "week": 38,
+   "observed_per_trap": 2.43,
+   "learned_catch": 0.077
+  },
+  {
+   "year": 2017,
+   "week": 39,
+   "observed_per_trap": 7.89,
+   "learned_catch": 0.065
+  },
+  {
+   "year": 2018,
+   "week": 23,
+   "observed_per_trap": 14.09,
+   "learned_catch": 0.047
+  },
+  {
+   "year": 2018,
+   "week": 24,
+   "observed_per_trap": 16.88,
+   "learned_catch": 0.035
+  },
+  {
+   "year": 2018,
+   "week": 25,
+   "observed_per_trap": 17.02,
+   "learned_catch": 0.09
+  },
+  {
+   "year": 2018,
+   "week": 26,
+   "observed_per_trap": 26.6,
+   "learned_catch": 0.314
+  },
+  {
+   "year": 2018,
+   "week": 27,
+   "observed_per_trap": 9.3,
+   "learned_catch": 0.771
+  },
+  {
+   "year": 2018,
+   "week": 28,
+   "observed_per_trap": 15.91,
+   "learned_catch": 0.25
+  },
+  {
+   "year": 2018,
+   "week": 29,
+   "observed_per_trap": 14.32,
+   "learned_catch": 0.236
+  },
+  {
+   "year": 2018,
+   "week": 30,
+   "observed_per_trap": 12.8,
+   "learned_catch": 0.156
+  },
+  {
+   "year": 2018,
+   "week": 31,
+   "observed_per_trap": 12.43,
+   "learned_catch": 0.128
+  },
+  {
+   "year": 2018,
+   "week": 32,
+   "observed_per_trap": 18.73,
+   "learned_catch": 0.146
+  },
+  {
+   "year": 2018,
+   "week": 33,
+   "observed_per_trap": 17.11,
+   "learned_catch": 0.091
+  },
+  {
+   "year": 2018,
+   "week": 34,
+   "observed_per_trap": 5.59,
+   "learned_catch": 0.074
+  },
+  {
+   "year": 2018,
+   "week": 35,
+   "observed_per_trap": 5.67,
+   "learned_catch": 0.076
+  },
+  {
+   "year": 2018,
+   "week": 36,
+   "observed_per_trap": 6.54,
+   "learned_catch": 0.104
+  },
+  {
+   "year": 2018,
+   "week": 37,
+   "observed_per_trap": 2.04,
+   "learned_catch": 0.077
+  },
+  {
+   "year": 2018,
+   "week": 38,
+   "observed_per_trap": 5.16,
+   "learned_catch": 0.076
+  },
+  {
+   "year": 2018,
+   "week": 39,
+   "observed_per_trap": 2.42,
+   "learned_catch": 0.041
+  },
+  {
+   "year": 2019,
+   "week": 23,
+   "observed_per_trap": 16.04,
+   "learned_catch": 0.027
+  },
+  {
+   "year": 2019,
+   "week": 24,
+   "observed_per_trap": 32.47,
+   "learned_catch": 0.029
+  },
+  {
+   "year": 2019,
+   "week": 25,
+   "observed_per_trap": 19.41,
+   "learned_catch": 0.041
+  },
+  {
+   "year": 2019,
+   "week": 26,
+   "observed_per_trap": 18.75,
+   "learned_catch": 0.116
+  },
+  {
+   "year": 2019,
+   "week": 27,
+   "observed_per_trap": 7.8,
+   "learned_catch": 0.088
+  },
+  {
+   "year": 2019,
+   "week": 28,
+   "observed_per_trap": 16.82,
+   "learned_catch": 0.071
+  },
+  {
+   "year": 2019,
+   "week": 29,
+   "observed_per_trap": 10.0,
+   "learned_catch": 0.15
+  },
+  {
+   "year": 2019,
+   "week": 30,
+   "observed_per_trap": 10.84,
+   "learned_catch": 0.098
+  },
+  {
+   "year": 2019,
+   "week": 31,
+   "observed_per_trap": 12.2,
+   "learned_catch": 0.09
+  },
+  {
+   "year": 2019,
+   "week": 32,
+   "observed_per_trap": 15.9,
+   "learned_catch": 0.113
+  },
+  {
+   "year": 2019,
+   "week": 33,
+   "observed_per_trap": 25.9,
+   "learned_catch": 0.084
+  },
+  {
+   "year": 2019,
+   "week": 34,
+   "observed_per_trap": 28.8,
+   "learned_catch": 0.071
+  },
+  {
+   "year": 2019,
+   "week": 35,
+   "observed_per_trap": 19.91,
+   "learned_catch": 0.049
+  },
+  {
+   "year": 2019,
+   "week": 36,
+   "observed_per_trap": 10.67,
+   "learned_catch": 0.039
+  },
+  {
+   "year": 2019,
+   "week": 37,
+   "observed_per_trap": 32.13,
+   "learned_catch": 0.038
+  },
+  {
+   "year": 2019,
+   "week": 38,
+   "observed_per_trap": 15.89,
+   "learned_catch": 0.052
+  },
+  {
+   "year": 2019,
+   "week": 39,
+   "observed_per_trap": 14.62,
+   "learned_catch": 0.046
+  },
+  {
+   "year": 2020,
+   "week": 20,
+   "observed_per_trap": 0.0,
+   "learned_catch": 0.007
+  },
+  {
+   "year": 2020,
+   "week": 21,
+   "observed_per_trap": 0.0,
+   "learned_catch": 0.014
+  },
+  {
+   "year": 2020,
+   "week": 23,
+   "observed_per_trap": 0.0,
+   "learned_catch": 0.044
+  },
+  {
+   "year": 2020,
+   "week": 24,
+   "observed_per_trap": 10.51,
+   "learned_catch": 0.057
+  },
+  {
+   "year": 2020,
+   "week": 25,
+   "observed_per_trap": 10.94,
+   "learned_catch": 0.028
+  },
+  {
+   "year": 2020,
+   "week": 26,
+   "observed_per_trap": 8.54,
+   "learned_catch": 0.028
+  },
+  {
+   "year": 2020,
+   "week": 27,
+   "observed_per_trap": 11.18,
+   "learned_catch": 0.066
+  },
+  {
+   "year": 2020,
+   "week": 28,
+   "observed_per_trap": 18.66,
+   "learned_catch": 0.08
+  },
+  {
+   "year": 2020,
+   "week": 29,
+   "observed_per_trap": 22.19,
+   "learned_catch": 0.077
+  },
+  {
+   "year": 2020,
+   "week": 30,
+   "observed_per_trap": 15.53,
+   "learned_catch": 0.104
+  },
+  {
+   "year": 2020,
+   "week": 31,
+   "observed_per_trap": 30.12,
+   "learned_catch": 0.201
+  },
+  {
+   "year": 2020,
+   "week": 32,
+   "observed_per_trap": 13.05,
+   "learned_catch": 0.129
+  },
+  {
+   "year": 2020,
+   "week": 33,
+   "observed_per_trap": 27.6,
+   "learned_catch": 0.123
+  },
+  {
+   "year": 2020,
+   "week": 34,
+   "observed_per_trap": 22.79,
+   "learned_catch": 0.083
+  },
+  {
+   "year": 2020,
+   "week": 35,
+   "observed_per_trap": 29.25,
+   "learned_catch": 0.089
+  },
+  {
+   "year": 2020,
+   "week": 36,
+   "observed_per_trap": 15.68,
+   "learned_catch": 0.082
+  },
+  {
+   "year": 2020,
+   "week": 37,
+   "observed_per_trap": 2.41,
+   "learned_catch": 0.068
+  },
+  {
+   "year": 2020,
+   "week": 38,
+   "observed_per_trap": 5.58,
+   "learned_catch": 0.035
+  },
+  {
+   "year": 2020,
+   "week": 39,
+   "observed_per_trap": 3.6,
+   "learned_catch": 0.022
+  },
+  {
+   "year": 2020,
+   "week": 40,
+   "observed_per_trap": 1.59,
+   "learned_catch": 0.006
+  },
+  {
+   "year": 2021,
+   "week": 19,
+   "observed_per_trap": 0.0,
+   "learned_catch": 0.004
+  },
+  {
+   "year": 2021,
+   "week": 20,
+   "observed_per_trap": 0.0,
+   "learned_catch": 0.027
+  },
+  {
+   "year": 2021,
+   "week": 21,
+   "observed_per_trap": 0.0,
+   "learned_catch": 0.025
+  },
+  {
+   "year": 2021,
+   "week": 22,
+   "observed_per_trap": 0.49,
+   "learned_catch": 0.027
+  },
+  {
+   "year": 2021,
+   "week": 23,
+   "observed_per_trap": 22.03,
+   "learned_catch": 0.027
+  },
+  {
+   "year": 2021,
+   "week": 24,
+   "observed_per_trap": 19.34,
+   "learned_catch": 0.068
+  },
+  {
+   "year": 2021,
+   "week": 25,
+   "observed_per_trap": 2.86,
+   "learned_catch": 0.054
+  },
+  {
+   "year": 2021,
+   "week": 26,
+   "observed_per_trap": 5.61,
+   "learned_catch": 0.053
+  },
+  {
+   "year": 2021,
+   "week": 27,
+   "observed_per_trap": 30.77,
+   "learned_catch": 0.065
+  },
+  {
+   "year": 2021,
+   "week": 28,
+   "observed_per_trap": 44.53,
+   "learned_catch": 0.149
+  },
+  {
+   "year": 2021,
+   "week": 29,
+   "observed_per_trap": 36.18,
+   "learned_catch": 0.21
+  },
+  {
+   "year": 2021,
+   "week": 30,
+   "observed_per_trap": 24.57,
+   "learned_catch": 0.071
+  },
+  {
+   "year": 2021,
+   "week": 31,
+   "observed_per_trap": 34.09,
+   "learned_catch": 0.083
+  },
+  {
+   "year": 2021,
+   "week": 32,
+   "observed_per_trap": 37.94,
+   "learned_catch": 0.131
+  },
+  {
+   "year": 2021,
+   "week": 33,
+   "observed_per_trap": 29.25,
+   "learned_catch": 0.104
+  },
+  {
+   "year": 2021,
+   "week": 34,
+   "observed_per_trap": 15.71,
+   "learned_catch": 0.141
+  },
+  {
+   "year": 2021,
+   "week": 35,
+   "observed_per_trap": 10.15,
+   "learned_catch": 0.1
+  },
+  {
+   "year": 2021,
+   "week": 36,
+   "observed_per_trap": 2.32,
+   "learned_catch": 0.072
+  },
+  {
+   "year": 2021,
+   "week": 37,
+   "observed_per_trap": 20.39,
+   "learned_catch": 0.097
+  },
+  {
+   "year": 2021,
+   "week": 38,
+   "observed_per_trap": 14.32,
+   "learned_catch": 0.091
+  },
+  {
+   "year": 2021,
+   "week": 39,
+   "observed_per_trap": 10.13,
+   "learned_catch": 0.114
+  },
+  {
+   "year": 2022,
+   "week": 23,
+   "observed_per_trap": 5.0,
+   "learned_catch": 0.034
+  },
+  {
+   "year": 2022,
+   "week": 24,
+   "observed_per_trap": 28.97,
+   "learned_catch": 0.032
+  },
+  {
+   "year": 2022,
+   "week": 25,
+   "observed_per_trap": 4.65,
+   "learned_catch": 0.049
+  },
+  {
+   "year": 2022,
+   "week": 26,
+   "observed_per_trap": 4.78,
+   "learned_catch": 0.073
+  },
+  {
+   "year": 2022,
+   "week": 27,
+   "observed_per_trap": 1.33,
+   "learned_catch": 0.087
+  },
+  {
+   "year": 2022,
+   "week": 28,
+   "observed_per_trap": 4.73,
+   "learned_catch": 0.074
+  },
+  {
+   "year": 2022,
+   "week": 29,
+   "observed_per_trap": 6.9,
+   "learned_catch": 0.075
+  },
+  {
+   "year": 2022,
+   "week": 30,
+   "observed_per_trap": 4.34,
+   "learned_catch": 0.079
+  },
+  {
+   "year": 2022,
+   "week": 31,
+   "observed_per_trap": 16.15,
+   "learned_catch": 0.079
+  },
+  {
+   "year": 2022,
+   "week": 32,
+   "observed_per_trap": 9.56,
+   "learned_catch": 0.093
+  },
+  {
+   "year": 2022,
+   "week": 33,
+   "observed_per_trap": 6.82,
+   "learned_catch": 0.094
+  },
+  {
+   "year": 2022,
+   "week": 34,
+   "observed_per_trap": 8.44,
+   "learned_catch": 0.087
+  },
+  {
+   "year": 2022,
+   "week": 35,
+   "observed_per_trap": 9.51,
+   "learned_catch": 0.078
+  },
+  {
+   "year": 2022,
+   "week": 36,
+   "observed_per_trap": 9.87,
+   "learned_catch": 0.068
+  },
+  {
+   "year": 2022,
+   "week": 37,
+   "observed_per_trap": 4.57,
+   "learned_catch": 0.081
+  },
+  {
+   "year": 2022,
+   "week": 38,
+   "observed_per_trap": 3.46,
+   "learned_catch": 0.094
+  },
+  {
+   "year": 2022,
+   "week": 39,
+   "observed_per_trap": 0.49,
+   "learned_catch": 0.02
+  },
+  {
+   "year": 2022,
+   "week": 40,
+   "observed_per_trap": 1.61,
+   "learned_catch": 0.005
+  },
+  {
+   "year": 2023,
+   "week": 23,
+   "observed_per_trap": 4.05,
+   "learned_catch": 0.017
+  },
+  {
+   "year": 2023,
+   "week": 24,
+   "observed_per_trap": 13.77,
+   "learned_catch": 0.015
+  },
+  {
+   "year": 2023,
+   "week": 25,
+   "observed_per_trap": 6.94,
+   "learned_catch": 0.021
+  },
+  {
+   "year": 2023,
+   "week": 26,
+   "observed_per_trap": 12.42,
+   "learned_catch": 0.026
+  },
+  {
+   "year": 2023,
+   "week": 27,
+   "observed_per_trap": 15.14,
+   "learned_catch": 0.08
+  },
+  {
+   "year": 2023,
+   "week": 28,
+   "observed_per_trap": 14.68,
+   "learned_catch": 0.154
+  },
+  {
+   "year": 2023,
+   "week": 29,
+   "observed_per_trap": 29.71,
+   "learned_catch": 0.28
+  },
+  {
+   "year": 2023,
+   "week": 30,
+   "observed_per_trap": 37.37,
+   "learned_catch": 0.448
+  },
+  {
+   "year": 2023,
+   "week": 31,
+   "observed_per_trap": 18.63,
+   "learned_catch": 0.332
+  },
+  {
+   "year": 2023,
+   "week": 32,
+   "observed_per_trap": 43.64,
+   "learned_catch": 0.456
+  },
+  {
+   "year": 2023,
+   "week": 33,
+   "observed_per_trap": 11.18,
+   "learned_catch": 0.343
+  },
+  {
+   "year": 2023,
+   "week": 34,
+   "observed_per_trap": 22.85,
+   "learned_catch": 0.452
+  },
+  {
+   "year": 2023,
+   "week": 35,
+   "observed_per_trap": 15.97,
+   "learned_catch": 0.071
+  },
+  {
+   "year": 2023,
+   "week": 36,
+   "observed_per_trap": 14.46,
+   "learned_catch": 0.099
+  },
+  {
+   "year": 2023,
+   "week": 37,
+   "observed_per_trap": 11.64,
+   "learned_catch": 0.065
+  },
+  {
+   "year": 2023,
+   "week": 38,
+   "observed_per_trap": 13.21,
+   "learned_catch": 0.05
+  },
+  {
+   "year": 2023,
+   "week": 39,
+   "observed_per_trap": 6.86,
+   "learned_catch": 0.039
+  },
+  {
+   "year": 2024,
+   "week": 23,
+   "observed_per_trap": 7.61,
+   "learned_catch": 0.027
+  },
+  {
+   "year": 2024,
+   "week": 24,
+   "observed_per_trap": 10.8,
+   "learned_catch": 0.022
+  },
+  {
+   "year": 2024,
+   "week": 25,
+   "observed_per_trap": 13.22,
+   "learned_catch": 0.065
+  },
+  {
+   "year": 2024,
+   "week": 26,
+   "observed_per_trap": 16.28,
+   "learned_catch": 0.089
+  },
+  {
+   "year": 2024,
+   "week": 27,
+   "observed_per_trap": 14.38,
+   "learned_catch": 0.087
+  },
+  {
+   "year": 2024,
+   "week": 28,
+   "observed_per_trap": 16.67,
+   "learned_catch": 0.123
+  },
+  {
+   "year": 2024,
+   "week": 29,
+   "observed_per_trap": 17.1,
+   "learned_catch": 0.092
+  },
+  {
+   "year": 2024,
+   "week": 30,
+   "observed_per_trap": 12.49,
+   "learned_catch": 0.095
+  },
+  {
+   "year": 2024,
+   "week": 31,
+   "observed_per_trap": 34.53,
+   "learned_catch": 0.112
+  },
+  {
+   "year": 2024,
+   "week": 32,
+   "observed_per_trap": 24.44,
+   "learned_catch": 0.118
+  },
+  {
+   "year": 2024,
+   "week": 33,
+   "observed_per_trap": 23.23,
+   "learned_catch": 0.102
+  },
+  {
+   "year": 2024,
+   "week": 34,
+   "observed_per_trap": 9.71,
+   "learned_catch": 0.077
+  },
+  {
+   "year": 2024,
+   "week": 35,
+   "observed_per_trap": 11.16,
+   "learned_catch": 0.092
+  },
+  {
+   "year": 2024,
+   "week": 36,
+   "observed_per_trap": 10.2,
+   "learned_catch": 0.078
+  },
+  {
+   "year": 2024,
+   "week": 37,
+   "observed_per_trap": 10.51,
+   "learned_catch": 0.081
+  },
+  {
+   "year": 2024,
+   "week": 38,
+   "observed_per_trap": 9.0,
+   "learned_catch": 0.075
+  },
+  {
+   "year": 2024,
+   "week": 39,
+   "observed_per_trap": 2.94,
+   "learned_catch": 0.067
+  },
+  {
+   "year": 2024,
+   "week": 40,
+   "observed_per_trap": 2.2,
+   "learned_catch": 0.038
+  },
+  {
+   "year": 2025,
+   "week": 23,
+   "observed_per_trap": 6.74,
+   "learned_catch": 0.013
+  },
+  {
+   "year": 2025,
+   "week": 24,
+   "observed_per_trap": 19.72,
+   "learned_catch": 0.016
+  },
+  {
+   "year": 2025,
+   "week": 25,
+   "observed_per_trap": 12.6,
+   "learned_catch": 0.028
+  },
+  {
+   "year": 2025,
+   "week": 26,
+   "observed_per_trap": 15.37,
+   "learned_catch": 0.061
+  },
+  {
+   "year": 2025,
+   "week": 27,
+   "observed_per_trap": 20.64,
+   "learned_catch": 0.081
+  },
+  {
+   "year": 2025,
+   "week": 28,
+   "observed_per_trap": 24.33,
+   "learned_catch": 0.133
+  },
+  {
+   "year": 2025,
+   "week": 29,
+   "observed_per_trap": 21.44,
+   "learned_catch": 0.152
+  },
+  {
+   "year": 2025,
+   "week": 30,
+   "observed_per_trap": 30.79,
+   "learned_catch": 0.101
+  },
+  {
+   "year": 2025,
+   "week": 31,
+   "observed_per_trap": 34.17,
+   "learned_catch": 0.12
+  },
+  {
+   "year": 2025,
+   "week": 32,
+   "observed_per_trap": 20.54,
+   "learned_catch": 0.061
+  },
+  {
+   "year": 2025,
+   "week": 33,
+   "observed_per_trap": 21.68,
+   "learned_catch": 0.182
+  },
+  {
+   "year": 2025,
+   "week": 34,
+   "observed_per_trap": 6.56,
+   "learned_catch": 0.157
+  },
+  {
+   "year": 2025,
+   "week": 35,
+   "observed_per_trap": 9.26,
+   "learned_catch": 0.065
+  },
+  {
+   "year": 2025,
+   "week": 36,
+   "observed_per_trap": 16.96,
+   "learned_catch": 0.04
+  },
+  {
+   "year": 2025,
+   "week": 37,
+   "observed_per_trap": 27.64,
+   "learned_catch": 0.023
+  },
+  {
+   "year": 2025,
+   "week": 38,
+   "observed_per_trap": 14.19,
+   "learned_catch": 0.044
+  },
+  {
+   "year": 2025,
+   "week": 39,
+   "observed_per_trap": 7.78,
+   "learned_catch": 0.062
+  },
+  {
+   "year": 2025,
+   "week": 40,
+   "observed_per_trap": 12.04,
+   "learned_catch": 0.067
+  },
+  {
+   "year": 2025,
+   "week": 51,
+   "observed_per_trap": 0.0,
+   "learned_catch": 0.001
+  },
+  {
+   "year": 2026,
+   "week": 22,
+   "observed_per_trap": 8.88,
+   "learned_catch": 0.024
+  },
+  {
+   "year": 2026,
+   "week": 23,
+   "observed_per_trap": 7.89,
+   "learned_catch": 0.034
+  },
+  {
+   "year": 2026,
+   "week": 24,
+   "observed_per_trap": 8.28,
+   "learned_catch": 0.03
+  },
+  {
+   "year": 2026,
+   "week": 25,
+   "observed_per_trap": 13.3,
+   "learned_catch": 0.03
+  },
+  {
+   "year": 2026,
+   "week": 26,
+   "observed_per_trap": 15.15,
+   "learned_catch": 0.092
+  },
+  {
+   "year": 2026,
+   "week": 27,
+   "observed_per_trap": 15.87,
+   "learned_catch": 0.112
+  },
+  {
+   "year": 2026,
+   "week": 28,
+   "observed_per_trap": 25.79,
+   "learned_catch": 0.08
+  },
+  {
+   "year": 2026,
+   "week": 29,
+   "observed_per_trap": 26.17,
+   "learned_catch": 0.101
+  },
+  {
+   "year": 2026,
+   "week": 30,
+   "observed_per_trap": 28.34,
+   "learned_catch": 0.142
+  },
+  {
+   "year": 2026,
+   "week": 31,
+   "observed_per_trap": 21.09,
+   "learned_catch": 0.078
+  },
+  {
+   "year": 2026,
+   "week": 32,
+   "observed_per_trap": 11.02,
+   "learned_catch": 0.182
+  },
+  {
+   "year": 2026,
+   "week": 33,
+   "observed_per_trap": 13.55,
+   "learned_catch": 0.161
+  },
+  {
+   "year": 2026,
+   "week": 34,
+   "observed_per_trap": 10.13,
+   "learned_catch": 0.146
+  },
+  {
+   "year": 2026,
+   "week": 35,
+   "observed_per_trap": 13.01,
+   "learned_catch": 0.156
+  },
+  {
+   "year": 2026,
+   "week": 36,
+   "observed_per_trap": 8.01,
+   "learned_catch": 0.109
+  },
+  {
+   "year": 2026,
+   "week": 37,
+   "observed_per_trap": 14.54,
+   "learned_catch": 0.196
+  },
+  {
+   "year": 2026,
+   "week": 38,
+   "observed_per_trap": 2.83,
+   "learned_catch": 0.258
+  },
+  {
+   "year": 2026,
+   "week": 39,
+   "observed_per_trap": 3.79,
+   "learned_catch": 0.129
+  }
+ ]
+}

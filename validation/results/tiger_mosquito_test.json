@@ -1,0 +1,475 @@
+{
+ "when": {
+  "mosquitoes": {
+   "Guangzhou people, June-July": 1942.0,
+   "Guangzhou people, April-November": 1008.0,
+   "New Jersey people, summer": 700.0,
+   "Florida people": 202.0,
+   "Brownsville traps, tiger mosquito": 424.0,
+   "Catalonia, bites reported": 4654.408519826001
+  },
+  "in_use": {
+   "yellow fever curve": {
+    "Guangzhou people, June-July": 0.7318020676701443,
+    "Guangzhou people, April-November": 0.6916351589856038,
+    "New Jersey people, summer": 0.41954200582189827,
+    "Florida people": 0.6034066981817489,
+    "New Jersey people, autumn": 0.37074086305358644,
+    "New Jersey rotating trap": 0.5774919021079068,
+    "Brownsville traps, tiger mosquito": 0.7789640870679249,
+    "Catalonia, bites reported": 0.7842129076392752
+   },
+   "no curve": {
+    "Guangzhou people, June-July": 0.7575621401767132,
+    "Guangzhou people, April-November": 0.8227180392576513,
+    "New Jersey people, summer": 0.8141465391672973,
+    "Florida people": 0.8724837749407255,
+    "New Jersey people, autumn": 0.7220182198644817,
+    "New Jersey rotating trap": 0.715966839232453,
+    "Brownsville traps, tiger mosquito": 0.7032881570561037,
+    "Catalonia, bites reported": 0.6674330157917583
+   }
+  },
+  "fitted_elsewhere": {
+   "laboratory curve": {
+    "other_continent": {
+     "Guangzhou people, June-July": 0.811147465636012,
+     "Guangzhou people, April-November": 0.7866852329180438,
+     "New Jersey people, summer": 0.7056255842898609,
+     "Florida people": 0.855871295947014
+    },
+    "other_state": {
+     "New Jersey people, summer": 0.8522946222382375,
+     "Florida people": 0.9619128344415883
+    },
+    "curve_from_guangzhou": {
+     "day": 0.23,
+     "night": 0.33,
+     "dusk": [
+      0.77,
+      -1.67,
+      1.36
+     ],
+     "dawn": [
+      0.73,
+      0.7,
+      1.78
+     ]
+    },
+    "curve_from_the_two_states": {
+     "day": 0.46,
+     "night": 0.3,
+     "dusk": [
+      0.03,
+      -0.74,
+      0.8
+     ],
+     "dawn": [
+      0.54,
+      0.92,
+      1.33
+     ]
+    }
+   },
+   "measured on people": {
+    "other_continent": {
+     "Guangzhou people, June-July": 0.8379569258888151,
+     "Guangzhou people, April-November": 0.7795133163270953,
+     "New Jersey people, summer": 0.7008936314319989,
+     "Florida people": 0.8606305752622161
+    },
+    "other_state": {
+     "New Jersey people, summer": 0.8553165285472768,
+     "Florida people": 0.9125631232556572
+    },
+    "curve_from_guangzhou": {
+     "day": 0.27,
+     "night": 0.25,
+     "dusk": [
+      0.73,
+      -1.81,
+      1.38
+     ],
+     "dawn": [
+      0.46,
+      0.67,
+      1.79
+     ]
+    },
+    "curve_from_the_two_states": {
+     "day": 0.48,
+     "night": 0.28,
+     "dusk": [
+      0.03,
+      -0.74,
+      0.8
+     ],
+     "dawn": [
+      0.52,
+      0.92,
+      1.33
+     ]
+    }
+   }
+  },
+  "tiger_curve": {
+   "laboratory curve": {
+    "fit": {
+     "day": 0.33,
+     "night": 0.33,
+     "dusk": [
+      0.67,
+      -1.91,
+      0.88
+     ],
+     "dawn": [
+      0.59,
+      0.51,
+      1.55
+     ]
+    },
+    "scores": {
+     "Guangzhou people, June-July": 0.8863705925528619,
+     "Guangzhou people, April-November": 0.8637416869929517,
+     "New Jersey people, summer": 0.8226827054755074,
+     "Florida people": 0.9337495436901638,
+     "New Jersey people, autumn": 0.650354805899878,
+     "New Jersey rotating trap": 0.7015942037698479,
+     "Brownsville traps, tiger mosquito": 0.7048968774284036,
+     "Catalonia, bites reported": 0.7129332101486361
+    }
+   },
+   "measured on people": {
+    "fit": {
+     "day": 0.34,
+     "night": 0.26,
+     "dusk": [
+      0.66,
+      -2.05,
+      0.88
+     ],
+     "dawn": [
+      0.38,
+      0.34,
+      1.44
+     ]
+    },
+    "scores": {
+     "Guangzhou people, June-July": 0.9017734340890757,
+     "Guangzhou people, April-November": 0.8692396151043382,
+     "New Jersey people, summer": 0.8381909267607496,
+     "Florida people": 0.9118602190528349,
+     "New Jersey people, autumn": 0.7083482415516815,
+     "New Jersey rotating trap": 0.7238902785623351,
+     "Brownsville traps, tiger mosquito": 0.6928723815025382,
+     "Catalonia, bites reported": 0.7402206783293506
+    }
+   }
+  },
+  "packaged": {
+   "yellow fever, lab": {
+    "Guangzhou people, June-July": 0.7318020676701443,
+    "Guangzhou people, April-November": 0.6916351589856038,
+    "New Jersey people, summer": 0.41954200582189827,
+    "Florida people": 0.6034066981817489,
+    "New Jersey people, autumn": 0.37074086305358644,
+    "New Jersey rotating trap": 0.5774919021079068,
+    "Brownsville traps, tiger mosquito": 0.7789640870679249,
+    "Catalonia, bites reported": 0.7842129076392752
+   },
+   "no curve": {
+    "Guangzhou people, June-July": 0.7766773797120745,
+    "Guangzhou people, April-November": 0.805871005429069,
+    "New Jersey people, summer": 0.8005971291867263,
+    "Florida people": 0.863528505257206,
+    "New Jersey people, autumn": 0.7276344292570232,
+    "New Jersey rotating trap": 0.6911093228012504,
+    "Brownsville traps, tiger mosquito": 0.6770995623503848,
+    "Catalonia, bites reported": 0.6479557858738652
+   },
+   "tiger, lab": {
+    "Guangzhou people, June-July": 0.8863705925528619,
+    "Guangzhou people, April-November": 0.8637416869929517,
+    "New Jersey people, summer": 0.8226827054755074,
+    "Florida people": 0.9337495436901638,
+    "New Jersey people, autumn": 0.650354805899878,
+    "New Jersey rotating trap": 0.7015942037698479,
+    "Brownsville traps, tiger mosquito": 0.7048968774284036,
+    "Catalonia, bites reported": 0.7129332101486361
+   },
+   "tiger, on people": {
+    "Guangzhou people, June-July": 0.9017734340890757,
+    "Guangzhou people, April-November": 0.8692396151043382,
+    "New Jersey people, summer": 0.8381909267607496,
+    "Florida people": 0.9118602190528349,
+    "New Jersey people, autumn": 0.7083482415516815,
+    "New Jersey rotating trap": 0.7238902785623351,
+    "Brownsville traps, tiger mosquito": 0.6928723815025382,
+    "Catalonia, bites reported": 0.7402206783293506
+   }
+  },
+  "daily_total_tiger_over_yellow_fever": 2.265608498315714,
+  "levels_yellow fever": {
+   "midday": 0.060000943100587324,
+   "small_hours": 0.05138838958437818,
+   "peak": 1.0090384090320665
+  },
+  "levels_tiger": {
+   "midday": 0.34001823573314816,
+   "small_hours": 0.26878042543580455,
+   "peak": 0.9997119105488615
+  },
+  "guangzhou_share_caught_at_night": 0.30895983522142123
+ },
+ "scorecard": {
+  "tiger mosquito on people, curve fitted on the other continent / overlap (median of 4)": [
+   0.8087351211079552,
+   true
+  ],
+  "tiger mosquito, series not fitted to / overlap (median)": [
+   0.7161192600570083,
+   true
+  ],
+  "tiger mosquito on people in a New Jersey autumn / overlap": [
+   0.7083482415516815,
+   true
+  ],
+  "container Aedes present or not, county table against network catches / share right": [
+   0.8333333333333334,
+   true
+  ]
+ },
+ "before": {
+  "tiger mosquito on people, yellow fever curve / overlap (median of 4)": 0.6475209285836763,
+  "tiger mosquito, series not fitted to, yellow fever curve / overlap (median)": 0.6782279945879158
+ },
+ "where": {
+  "networks": 24,
+  "caught_container_aedes": 14,
+  "table_either_where_caught": 0.9997615,
+  "table_either_where_not": 0.30899999999999994,
+  "presence_rank_correlation": 0.7752803590221194,
+  "species_networks": 13,
+  "species_rank_correlation": 0.9132521176179341,
+  "species_mean_error": 0.18081863452030184,
+  "rows": [
+   {
+    "network": "Ada County (Boise), Idaho",
+    "share_container": 0.0,
+    "share_tiger": null,
+    "table_yellow_fever": 0.0,
+    "table_tiger": 0.0,
+    "table_either": 0.0,
+    "table_share_tiger": 0.0
+   },
+   {
+    "network": "Collier County, Florida",
+    "share_container": 0.0005382773629581936,
+    "share_tiger": 0.7215640823619015,
+    "table_yellow_fever": 0.841,
+    "table_tiger": 1.0,
+    "table_either": 1.0,
+    "table_share_tiger": 0.5431830526887561
+   },
+   {
+    "network": "Columbus, Ohio",
+    "share_container": 0.0019074524683465996,
+    "share_tiger": 1.0,
+    "table_yellow_fever": 0.0,
+    "table_tiger": 0.987,
+    "table_either": 0.987,
+    "table_share_tiger": 1.0
+   },
+   {
+    "network": "Florida Keys",
+    "share_container": 0.0,
+    "share_tiger": null,
+    "table_yellow_fever": 0.841,
+    "table_tiger": 0.997,
+    "table_either": 0.999523,
+    "table_share_tiger": 0.5424374319912949
+   },
+   {
+    "network": "Fort Worth, Texas",
+    "share_container": 1.0,
+    "share_tiger": 0.5067642492792194,
+    "table_yellow_fever": 0.574,
+    "table_tiger": 0.989,
+    "table_either": 0.995314,
+    "table_share_tiger": 0.6327575175943698
+   },
+   {
+    "network": "Hernando County, Florida",
+    "share_container": 0.005664282640326249,
+    "share_tiger": 0.9167872648335745,
+    "table_yellow_fever": 0.841,
+    "table_tiger": 1.0,
+    "table_either": 1.0,
+    "table_share_tiger": 0.5431830526887561
+   },
+   {
+    "network": "Indianapolis, Indiana",
+    "share_container": 0.0027542319676876603,
+    "share_tiger": 1.0,
+    "table_yellow_fever": 0.0,
+    "table_tiger": 0.997,
+    "table_either": 0.997,
+    "table_share_tiger": 1.0
+   },
+   {
+    "network": "Iowa statewide",
+    "share_container": 0.0,
+    "share_tiger": null,
+    "table_yellow_fever": 0.0,
+    "table_tiger": 0.2,
+    "table_either": 0.19999999999999996,
+    "table_share_tiger": 1.0
+   },
+   {
+    "network": "Las Vegas, Nevada",
+    "share_container": 0.0,
+    "share_tiger": null,
+    "table_yellow_fever": 0.0,
+    "table_tiger": 0.0,
+    "table_either": 0.0,
+    "table_share_tiger": 0.0
+   },
+   {
+    "network": "Lee County, Florida",
+    "share_container": 0.004991298710533904,
+    "share_tiger": 0.4457215278384757,
+    "table_yellow_fever": 0.841,
+    "table_tiger": 0.997,
+    "table_either": 0.999523,
+    "table_share_tiger": 0.5424374319912949
+   },
+   {
+    "network": "Manatee County, Florida",
+    "share_container": 0.0003553557705269671,
+    "share_tiger": 0.19941002949852507,
+    "table_yellow_fever": 0.841,
+    "table_tiger": 0.997,
+    "table_either": 0.999523,
+    "table_share_tiger": 0.5424374319912949
+   },
+   {
+    "network": "Maryland statewide",
+    "share_container": 0.0768470827027828,
+    "share_tiger": 0.9994156489218723,
+    "table_yellow_fever": 0.403,
+    "table_tiger": 1.0,
+    "table_either": 1.0,
+    "table_share_tiger": 0.7127583749109052
+   },
+   {
+    "network": "Montana statewide",
+    "share_container": 0.0,
+    "share_tiger": null,
+    "table_yellow_fever": 0.0,
+    "table_tiger": 0.0,
+    "table_either": 0.0,
+    "table_share_tiger": 0.0
+   },
+   {
+    "network": "Norfolk County, Massachusetts",
+    "share_container": 0.0,
+    "share_tiger": null,
+    "table_yellow_fever": 0.0,
+    "table_tiger": 0.955,
+    "table_either": 0.955,
+    "table_share_tiger": 1.0
+   },
+   {
+    "network": "North Dakota statewide",
+    "share_container": 0.0,
+    "share_tiger": null,
+    "table_yellow_fever": 0.0,
+    "table_tiger": 0.0,
+    "table_either": 0.0,
+    "table_share_tiger": 0.0
+   },
+   {
+    "network": "Orange County, Florida",
+    "share_container": 0.0015345475103985785,
+    "share_tiger": 0.6710526315789473,
+    "table_yellow_fever": 0.841,
+    "table_tiger": 1.0,
+    "table_either": 1.0,
+    "table_share_tiger": 0.5431830526887561
+   },
+   {
+    "network": "Riverside County, California",
+    "share_container": 2.502632842429383e-05,
+    "share_tiger": null,
+    "table_yellow_fever": 0.546,
+    "table_tiger": 0.665,
+    "table_either": 0.84791,
+    "table_share_tiger": 0.5491329479768786
+   },
+   {
+    "network": "Salt Lake City, Utah",
+    "share_container": 0.0,
+    "share_tiger": null,
+    "table_yellow_fever": 0.0,
+    "table_tiger": 0.418,
+    "table_either": 0.4179999999999999,
+    "table_share_tiger": 1.0
+   },
+   {
+    "network": "South Bend, Indiana",
+    "share_container": 1.3608821237926424e-05,
+    "share_tiger": null,
+    "table_yellow_fever": 0.0,
+    "table_tiger": 0.807,
+    "table_either": 0.807,
+    "table_share_tiger": 1.0
+   },
+   {
+    "network": "South Walton County, Florida",
+    "share_container": 0.011171211443898078,
+    "share_tiger": 1.0,
+    "table_yellow_fever": 0.0,
+    "table_tiger": 1.0,
+    "table_either": 1.0,
+    "table_share_tiger": 1.0
+   },
+   {
+    "network": "St Augustine, Florida",
+    "share_container": 0.046134535501129365,
+    "share_tiger": 0.9387164118795879,
+    "table_yellow_fever": 0.841,
+    "table_tiger": 1.0,
+    "table_either": 1.0,
+    "table_share_tiger": 0.5431830526887561
+   },
+   {
+    "network": "Suffolk, Virginia",
+    "share_container": 0.03663017586943682,
+    "share_tiger": 0.9999912795514201,
+    "table_yellow_fever": 0.574,
+    "table_tiger": 1.0,
+    "table_either": 1.0,
+    "table_share_tiger": 0.6353240152477764
+   },
+   {
+    "network": "Toledo, Ohio",
+    "share_container": 0.0,
+    "share_tiger": null,
+    "table_yellow_fever": 0.0,
+    "table_tiger": 0.807,
+    "table_either": 0.807,
+    "table_share_tiger": 1.0
+   },
+   {
+    "network": "Western Cook County, Illinois",
+    "share_container": 0.00038674250791237343,
+    "share_tiger": 1.0,
+    "table_yellow_fever": 0.038,
+    "table_tiger": 0.615,
+    "table_either": 0.62963,
+    "table_share_tiger": 0.9418070444104134
+   }
+  ],
+  "presence_right": 20
+ }
+}

@@ -1,0 +1,260 @@
+{
+ "within_sites": {
+  "floodwater": {
+   "trap_locations": 215,
+   "sites": 20,
+   "spread_doublings": 1.2542225263221032,
+   "held_out_rank_correlation": 0.1079308652399972,
+   "held_out_variance_explained": -0.083864522235362,
+   "class_effect_doublings": {
+    "deciduousForest": [
+     0.09,
+     58
+    ],
+    "evergreenForest": [
+     -0.52,
+     32
+    ],
+    "grasslandHerbaceous": [
+     -0.09,
+     24
+    ],
+    "mixedForest": [
+     0.07,
+     15
+    ],
+    "pastureHay": [
+     0.14,
+     14
+    ],
+    "shrubScrub": [
+     0.36,
+     30
+    ],
+    "woodyWetlands": [
+     -0.09,
+     36
+    ]
+   }
+  },
+  "snowmelt": {
+   "trap_locations": 128,
+   "sites": 13,
+   "spread_doublings": 0.819620505546375,
+   "held_out_rank_correlation": 0.07262892255626145,
+   "held_out_variance_explained": -0.046397476002053795,
+   "class_effect_doublings": {
+    "deciduousForest": [
+     -0.11,
+     27
+    ],
+    "dwarfScrub": [
+     -0.29,
+     8
+    ],
+    "evergreenForest": [
+     0.09,
+     33
+    ],
+    "mixedForest": [
+     0.27,
+     15
+    ],
+    "sedgeHerbaceous": [
+     0.13,
+     8
+    ],
+    "shrubScrub": [
+     -0.18,
+     21
+    ],
+    "woodyWetlands": [
+     0.19,
+     13
+    ]
+   }
+  },
+  "marsh": {
+   "trap_locations": 192,
+   "sites": 19,
+   "spread_doublings": 0.8563605802490142,
+   "held_out_rank_correlation": -0.10265223319277375,
+   "held_out_variance_explained": -0.06646875050094181,
+   "class_effect_doublings": {
+    "deciduousForest": [
+     -0.04,
+     54
+    ],
+    "evergreenForest": [
+     -0.03,
+     39
+    ],
+    "grasslandHerbaceous": [
+     0.07,
+     17
+    ],
+    "mixedForest": [
+     -0.23,
+     16
+    ],
+    "pastureHay": [
+     0.3,
+     8
+    ],
+    "shrubScrub": [
+     0.19,
+     13
+    ],
+    "woodyWetlands": [
+     0.01,
+     37
+    ]
+   }
+  },
+  "culex": {
+   "trap_locations": 172,
+   "sites": 17,
+   "spread_doublings": 1.1039163840221138,
+   "held_out_rank_correlation": -0.029010612508722756,
+   "held_out_variance_explained": -0.0629441447501824,
+   "class_effect_doublings": {
+    "deciduousForest": [
+     0.02,
+     55
+    ],
+    "evergreenForest": [
+     -0.15,
+     19
+    ],
+    "grasslandHerbaceous": [
+     -0.21,
+     24
+    ],
+    "mixedForest": [
+     0.28,
+     13
+    ],
+    "pastureHay": [
+     0.3,
+     9
+    ],
+    "shrubScrub": [
+     -0.23,
+     12
+    ],
+    "woodyWetlands": [
+     -0.02,
+     34
+    ]
+   }
+  }
+ },
+ "between_sites": {
+  "floodwater": {
+   "weather and climate": {
+    "sites": 39,
+    "within_site": 0.6474629759529873,
+    "warm_season": 0.4340219143286434,
+    "between_sites": 0.782509482625581,
+    "level_error_doublings_median": 1.0673822320402204,
+    "level_error_doublings_p90": 1.7290272877387642
+   },
+   "+ land-cover mix": {
+    "sites": 39,
+    "within_site": 0.716450019036436,
+    "warm_season": 0.4750243675118813,
+    "between_sites": 0.7638225049115558,
+    "level_error_doublings_median": 1.0229766190953287,
+    "level_error_doublings_p90": 2.361101097082158
+   }
+  },
+  "snowmelt": {
+   "weather and climate": {
+    "sites": 30,
+    "within_site": 0.7015348369457903,
+    "warm_season": 0.6283783506414031,
+    "between_sites": 0.8024899603332905,
+    "level_error_doublings_median": 0.4357292639762204,
+    "level_error_doublings_p90": 1.9401537642431852
+   },
+   "+ land-cover mix": {
+    "sites": 30,
+    "within_site": 0.6891834051900898,
+    "warm_season": 0.6197157185840794,
+    "between_sites": 0.8045975347695126,
+    "level_error_doublings_median": 0.3944515639954663,
+    "level_error_doublings_p90": 2.04529008289546
+   }
+  },
+  "marsh": {
+   "weather and climate": {
+    "sites": 44,
+    "within_site": 0.4589939527223507,
+    "warm_season": 0.2700953463624539,
+    "between_sites": 0.6674889762339741,
+    "level_error_doublings_median": 0.950935447869141,
+    "level_error_doublings_p90": 2.6027776888966643
+   },
+   "+ land-cover mix": {
+    "sites": 44,
+    "within_site": 0.4816871215504637,
+    "warm_season": 0.2751927346062298,
+    "between_sites": 0.6795769222140036,
+    "level_error_doublings_median": 0.8534556839388978,
+    "level_error_doublings_p90": 2.599853821198211
+   }
+  },
+  "culex": {
+   "weather and climate": {
+    "sites": 38,
+    "within_site": 0.6958576901833471,
+    "warm_season": 0.4553994986948414,
+    "between_sites": 0.826667489368954,
+    "level_error_doublings_median": 0.7007150731139165,
+    "level_error_doublings_p90": 2.542664619241143
+   },
+   "+ land-cover mix": {
+    "sites": 38,
+    "within_site": 0.718114971189834,
+    "warm_season": 0.5240437663908393,
+    "between_sites": 0.8493015514846214,
+    "level_error_doublings_median": 0.6971182298066911,
+    "level_error_doublings_p90": 1.9116056925493212
+   }
+  }
+ },
+ "scorecard": {
+  "floodwater: land-cover class, rank corr. inside held-out sites": [
+   0.1079308652399972,
+   true
+  ],
+  "snowmelt: land-cover class, rank corr. inside held-out sites": [
+   0.07262892255626145,
+   true
+  ],
+  "marsh: land-cover class, rank corr. inside held-out sites": [
+   -0.10265223319277375,
+   true
+  ],
+  "culex: land-cover class, rank corr. inside held-out sites": [
+   -0.029010612508722756,
+   true
+  ],
+  "floodwater: gain in ranking places from land-cover mix": [
+   -0.018686977714025166,
+   true
+  ],
+  "snowmelt: gain in ranking places from land-cover mix": [
+   0.002107574436222115,
+   true
+  ],
+  "marsh: gain in ranking places from land-cover mix": [
+   0.01208794598002949,
+   true
+  ],
+  "culex: gain in ranking places from land-cover mix": [
+   0.02263406211566743,
+   true
+  ]
+ }
+}

@@ -1,0 +1,517 @@
+{
+ "site_nights": 6078,
+ "sites": 46,
+ "scores": {
+  "floodwater": {
+   "mechanistic model": {
+    "all sites": {
+     "sites": 39,
+     "within_site": 0.6482861601857852,
+     "warm_season": 0.40393075037334986,
+     "between_sites": 0.5831200471488703,
+     "level_error_doublings_median": 4.518209013977485,
+     "level_error_doublings_p90": 6.627753881884521
+    },
+    "south of 32 N": {
+     "sites": 7,
+     "within_site": 0.5612515760984195,
+     "warm_season": 0.44043104743919165,
+     "between_sites": 0.6428571428571429,
+     "level_error_doublings_median": 2.0031655110476887,
+     "level_error_doublings_p90": 5.556444509354396
+    },
+    "32-40 N": {
+     "sites": 15,
+     "within_site": 0.6528471612669053,
+     "warm_season": 0.39426376859959056,
+     "between_sites": 0.698529411764706,
+     "level_error_doublings_median": 4.503334139513274,
+     "level_error_doublings_p90": 6.356535268343912
+    },
+    "40-50 N": {
+     "sites": 14,
+     "within_site": 0.712067143549187,
+     "warm_season": 0.3035451355657522,
+     "between_sites": 0.538235294117647,
+     "level_error_doublings_median": 4.434932303003223,
+     "level_error_doublings_p90": 6.58706360438538
+    },
+    "north of 50 N": {
+     "sites": 3,
+     "within_site": 0.36610604832250065,
+     "warm_season": NaN,
+     "between_sites": 0.8720815992723809,
+     "level_error_doublings_median": 6.122331131566181,
+     "level_error_doublings_p90": 6.644190817828462
+    }
+   },
+   "learned, weather only": {
+    "all sites": {
+     "sites": 39,
+     "within_site": 0.6249736262392465,
+     "warm_season": 0.3149963012782121,
+     "between_sites": 0.762527367842267,
+     "level_error_doublings_median": 0.8444489994936357,
+     "level_error_doublings_p90": 1.8811915087685973
+    }
+   },
+   "learned, with climate": {
+    "all sites": {
+     "sites": 39,
+     "within_site": 0.6742537304178867,
+     "warm_season": 0.48341659667866155,
+     "between_sites": 0.7427919458340555,
+     "level_error_doublings_median": 1.0768899262727074,
+     "level_error_doublings_p90": 1.9425599224896308
+    }
+   },
+   "learned model": {
+    "all sites": {
+     "sites": 39,
+     "within_site": 0.6474629759529873,
+     "warm_season": 0.4340219143286434,
+     "between_sites": 0.782509482625581,
+     "level_error_doublings_median": 1.0673822320402204,
+     "level_error_doublings_p90": 1.7290272877387642
+    },
+    "south of 32 N": {
+     "sites": 7,
+     "within_site": 0.6071746083338905,
+     "warm_season": 0.5467440435731743,
+     "between_sites": 0.4761904761904762,
+     "level_error_doublings_median": 1.32489129958041,
+     "level_error_doublings_p90": 1.6815981728773095
+    },
+    "32-40 N": {
+     "sites": 15,
+     "within_site": 0.679377964915466,
+     "warm_season": 0.405316078071683,
+     "between_sites": 0.6348039215686275,
+     "level_error_doublings_median": 1.1772998091858269,
+     "level_error_doublings_p90": 2.1615032001045877
+    },
+    "40-50 N": {
+     "sites": 14,
+     "within_site": 0.7438431420119807,
+     "warm_season": 0.2974358974358974,
+     "between_sites": 0.8176470588235294,
+     "level_error_doublings_median": 0.5658922756514654,
+     "level_error_doublings_p90": 1.660080255356173
+    },
+    "north of 50 N": {
+     "sites": 3,
+     "within_site": 0.5731939343017931,
+     "warm_season": NaN,
+     "between_sites": 0.6668859288553501,
+     "level_error_doublings_median": 0.5503973436603847,
+     "level_error_doublings_p90": 1.4031834416758129
+    }
+   },
+   "learned model, with the river": {
+    "all sites": {
+     "sites": 39,
+     "within_site": 0.6848594784639832,
+     "warm_season": 0.5281963214984366,
+     "between_sites": 0.7862098742521205,
+     "level_error_doublings_median": 1.0168628860570834,
+     "level_error_doublings_p90": 1.7267635202677902
+    },
+    "south of 32 N": {
+     "sites": 7,
+     "within_site": 0.6173639680620803,
+     "warm_season": 0.5871259199027682,
+     "between_sites": 0.4523809523809524,
+     "level_error_doublings_median": 1.2718153084063273,
+     "level_error_doublings_p90": 1.776469798813693
+    },
+    "32-40 N": {
+     "sites": 15,
+     "within_site": 0.6896321068630451,
+     "warm_season": 0.4937936505303917,
+     "between_sites": 0.6446078431372549,
+     "level_error_doublings_median": 1.1028633749943881,
+     "level_error_doublings_p90": 2.129359918559023
+    },
+    "40-50 N": {
+     "sites": 14,
+     "within_site": 0.7354678359783087,
+     "warm_season": 0.3946886446886446,
+     "between_sites": 0.8058823529411765,
+     "level_error_doublings_median": 0.6334599905301448,
+     "level_error_doublings_p90": 1.6330436668697579
+    },
+    "north of 50 N": {
+     "sites": 3,
+     "within_site": 0.6656934845462623,
+     "warm_season": NaN,
+     "between_sites": 0.6668859288553501,
+     "level_error_doublings_median": 0.6097555566901296,
+     "level_error_doublings_p90": 1.4949556264689212
+    }
+   }
+  },
+  "snowmelt": {
+   "mechanistic model": {
+    "all sites": {
+     "sites": 29,
+     "within_site": 0.4772585659469085,
+     "warm_season": 0.2908823830237813,
+     "between_sites": -0.3882895961322208,
+     "level_error_doublings_median": 6.399361814174415,
+     "level_error_doublings_p90": 6.674005389779039
+    },
+    "south of 32 N": {
+     "sites": 4,
+     "within_site": 0.04277160770602888,
+     "warm_season": -0.0019266407410216558,
+     "between_sites": 0.6849174907329854,
+     "level_error_doublings_median": 6.575587156138097,
+     "level_error_doublings_p90": 6.696061825546381
+    },
+    "32-40 N": {
+     "sites": 7,
+     "within_site": 0.36955278913642,
+     "warm_season": 0.2908823830237813,
+     "between_sites": 0.29282650882791006,
+     "level_error_doublings_median": 6.564978051857743,
+     "level_error_doublings_p90": 6.681322541127232
+    },
+    "40-50 N": {
+     "sites": 14,
+     "within_site": 0.538838895652275,
+     "warm_season": 0.32635531360157943,
+     "between_sites": 0.23823529411764705,
+     "level_error_doublings_median": 4.261190442003693,
+     "level_error_doublings_p90": 6.611586550389694
+    },
+    "north of 50 N": {
+     "sites": 4,
+     "within_site": 0.6769022970964857,
+     "warm_season": 0.39805409094096184,
+     "between_sites": -0.49999999999999994,
+     "level_error_doublings_median": 1.7774524213674956,
+     "level_error_doublings_p90": 4.0205467884291295
+    }
+   },
+   "learned, weather only": {
+    "all sites": {
+     "sites": 30,
+     "within_site": 0.6141446444739416,
+     "warm_season": 0.5297459893048129,
+     "between_sites": 0.7566192226037496,
+     "level_error_doublings_median": 0.4935054493647434,
+     "level_error_doublings_p90": 1.793669433970146
+    }
+   },
+   "learned, with climate": {
+    "all sites": {
+     "sites": 30,
+     "within_site": 0.6788538779730333,
+     "warm_season": 0.61633451498914,
+     "between_sites": 0.7928819004034541,
+     "level_error_doublings_median": 0.35007788549269625,
+     "level_error_doublings_p90": 1.933607261585683
+    }
+   },
+   "learned model": {
+    "all sites": {
+     "sites": 30,
+     "within_site": 0.7015348369457903,
+     "warm_season": 0.6283783506414031,
+     "between_sites": 0.8024899603332905,
+     "level_error_doublings_median": 0.4357292639762204,
+     "level_error_doublings_p90": 1.9401537642431852
+    },
+    "south of 32 N": {
+     "sites": 4,
+     "within_site": 0.2383452494019354,
+     "warm_season": 0.23411093430177832,
+     "between_sites": 0.7610194341477615,
+     "level_error_doublings_median": 0.08627901341971822,
+     "level_error_doublings_p90": 0.2588021949141815
+    },
+    "32-40 N": {
+     "sites": 7,
+     "within_site": 0.5181418674470816,
+     "warm_season": 0.538724272097312,
+     "between_sites": 0.5335398254067854,
+     "level_error_doublings_median": 0.17433451217520998,
+     "level_error_doublings_p90": 0.9356224449395744
+    },
+    "40-50 N": {
+     "sites": 14,
+     "within_site": 0.7793441959538724,
+     "warm_season": 0.7695675971538041,
+     "between_sites": 0.6470588235294118,
+     "level_error_doublings_median": 1.226637927078726,
+     "level_error_doublings_p90": 2.616354361408565
+    },
+    "north of 50 N": {
+     "sites": 5,
+     "within_site": 0.8621314442206739,
+     "warm_season": 0.7715659536834737,
+     "between_sites": -0.8999999999999998,
+     "level_error_doublings_median": 1.3486266889396714,
+     "level_error_doublings_p90": 1.7736304929322895
+    }
+   }
+  },
+  "marsh": {
+   "mechanistic model": {
+    "all sites": {
+     "sites": 44,
+     "within_site": 0.38528573874311334,
+     "warm_season": 0.13392129851334755,
+     "between_sites": 0.3727527831800923,
+     "level_error_doublings_median": 5.429299963641909,
+     "level_error_doublings_p90": 6.50151347425377
+    },
+    "south of 32 N": {
+     "sites": 7,
+     "within_site": 0.22765336647139997,
+     "warm_season": 0.17288781933632422,
+     "between_sites": 0.4523809523809524,
+     "level_error_doublings_median": 3.9385389509677564,
+     "level_error_doublings_p90": 6.667374419420507
+    },
+    "32-40 N": {
+     "sites": 17,
+     "within_site": 0.4863561896298448,
+     "warm_season": 0.10692272746581263,
+     "between_sites": 0.5000000000000001,
+     "level_error_doublings_median": 5.464292913279234,
+     "level_error_doublings_p90": 6.381558790854768
+    },
+    "40-50 N": {
+     "sites": 16,
+     "within_site": 0.47772800926335035,
+     "warm_season": 0.2993558353844975,
+     "between_sites": 0.6058823529411764,
+     "level_error_doublings_median": 5.734552702456445,
+     "level_error_doublings_p90": 6.472338742268751
+    },
+    "north of 50 N": {
+     "sites": 4,
+     "within_site": 0.13881864053135226,
+     "warm_season": 0.06295884315906564,
+     "between_sites": 0.7,
+     "level_error_doublings_median": 4.588747988497337,
+     "level_error_doublings_p90": 6.554817731782416
+    }
+   },
+   "learned, weather only": {
+    "all sites": {
+     "sites": 44,
+     "within_site": 0.4239935802548094,
+     "warm_season": 0.23309872506970994,
+     "between_sites": 0.6696475380161221,
+     "level_error_doublings_median": 0.8051570811144397,
+     "level_error_doublings_p90": 3.3054900121997566
+    }
+   },
+   "learned, with climate": {
+    "all sites": {
+     "sites": 44,
+     "within_site": 0.5018034623665081,
+     "warm_season": 0.2596272987477227,
+     "between_sites": 0.6516389654336293,
+     "level_error_doublings_median": 0.7762204652569668,
+     "level_error_doublings_p90": 3.8295077895301057
+    }
+   },
+   "learned model": {
+    "all sites": {
+     "sites": 44,
+     "within_site": 0.439546061970466,
+     "warm_season": 0.28320542172770646,
+     "between_sites": 0.7068981470566211,
+     "level_error_doublings_median": 0.8085026482810176,
+     "level_error_doublings_p90": 2.8980706843765636
+    },
+    "south of 32 N": {
+     "sites": 7,
+     "within_site": 0.3115901233155539,
+     "warm_season": 0.13696027416443884,
+     "between_sites": 0.6190476190476191,
+     "level_error_doublings_median": 3.467458892057497,
+     "level_error_doublings_p90": 4.611152620161164
+    },
+    "32-40 N": {
+     "sites": 17,
+     "within_site": 0.4926170650919004,
+     "warm_season": 0.2676222340009904,
+     "between_sites": 0.6299019607843138,
+     "level_error_doublings_median": 0.617510580898265,
+     "level_error_doublings_p90": 1.2690119306474532
+    },
+    "40-50 N": {
+     "sites": 16,
+     "within_site": 0.6172021791211795,
+     "warm_season": 0.5363673638786748,
+     "between_sites": 0.7617647058823529,
+     "level_error_doublings_median": 0.7079502416882387,
+     "level_error_doublings_p90": 2.695291434338702
+    },
+    "north of 50 N": {
+     "sites": 4,
+     "within_site": 0.7964676810893371,
+     "warm_season": -0.14260289210233593,
+     "between_sites": 0.8999999999999998,
+     "level_error_doublings_median": 0.7534123522904358,
+     "level_error_doublings_p90": 0.8102208716728554
+    }
+   }
+  },
+  "culex": {
+   "mechanistic model": {
+    "all sites": {
+     "sites": 38,
+     "within_site": 0.5541279518950519,
+     "warm_season": 0.26952242366087775,
+     "between_sites": 0.6195072314765102,
+     "level_error_doublings_median": 6.128489312519857,
+     "level_error_doublings_p90": 6.662637598094532
+    },
+    "south of 32 N": {
+     "sites": 8,
+     "within_site": 0.36998280287114355,
+     "warm_season": 0.18562459396374764,
+     "between_sites": 0.4761904761904762,
+     "level_error_doublings_median": 3.2809087500396945,
+     "level_error_doublings_p90": 6.551552201066782
+    },
+    "32-40 N": {
+     "sites": 17,
+     "within_site": 0.5799300807504953,
+     "warm_season": 0.17119875300353685,
+     "between_sites": 0.5000000000000001,
+     "level_error_doublings_median": 5.166174444544725,
+     "level_error_doublings_p90": 6.517186071581134
+    },
+    "40-50 N": {
+     "sites": 13,
+     "within_site": 0.616101946898206,
+     "warm_season": 0.4061977805329834,
+     "between_sites": 0.22352941176470587,
+     "level_error_doublings_median": 6.367047806951849,
+     "level_error_doublings_p90": 6.680584911045146
+    },
+    "north of 50 N": {
+     "sites": 0,
+     "within_site": NaN,
+     "warm_season": NaN,
+     "between_sites": 0.9746794344808964,
+     "level_error_doublings_median": 6.666958184108054,
+     "level_error_doublings_p90": 6.671843722194893
+    }
+   },
+   "learned, weather only": {
+    "all sites": {
+     "sites": 38,
+     "within_site": 0.6162380724773882,
+     "warm_season": 0.37683638775433637,
+     "between_sites": 0.8248789667494597,
+     "level_error_doublings_median": 0.5417412728180435,
+     "level_error_doublings_p90": 2.1917430078135975
+    }
+   },
+   "learned, with climate": {
+    "all sites": {
+     "sites": 38,
+     "within_site": 0.6643867644803501,
+     "warm_season": 0.4912176111474318,
+     "between_sites": 0.8276542604693645,
+     "level_error_doublings_median": 0.6060273011208923,
+     "level_error_doublings_p90": 2.359804007803056
+    }
+   },
+   "learned model": {
+    "all sites": {
+     "sites": 38,
+     "within_site": 0.6635877198629425,
+     "warm_season": 0.4510207056769964,
+     "between_sites": 0.839187147705413,
+     "level_error_doublings_median": 0.6036953979679456,
+     "level_error_doublings_p90": 2.157218566397221
+    },
+    "south of 32 N": {
+     "sites": 8,
+     "within_site": 0.5985732650190706,
+     "warm_season": 0.4477870165600199,
+     "between_sites": 0.7380952380952381,
+     "level_error_doublings_median": 1.6844190867008302,
+     "level_error_doublings_p90": 2.6163015984394473
+    },
+    "32-40 N": {
+     "sites": 17,
+     "within_site": 0.6780549962911169,
+     "warm_season": 0.44305628024402355,
+     "between_sites": 0.6470588235294119,
+     "level_error_doublings_median": 0.8895565004058421,
+     "level_error_doublings_p90": 2.291885583030938
+    },
+    "40-50 N": {
+     "sites": 13,
+     "within_site": 0.6652420508023079,
+     "warm_season": 0.4830406428928927,
+     "between_sites": 0.8441176470588234,
+     "level_error_doublings_median": 0.3144936541946116,
+     "level_error_doublings_p90": 1.0363333997942832
+    },
+    "north of 50 N": {
+     "sites": 0,
+     "within_site": NaN,
+     "warm_season": NaN,
+     "between_sites": 0.7181848464596079,
+     "level_error_doublings_median": 0.03122058486208514,
+     "level_error_doublings_p90": 0.18666175981041838
+    }
+   }
+  },
+  "standing-water total": {
+   "learned model": {
+    "all sites": {
+     "sites": 45,
+     "within_site": 0.6853206610966731,
+     "warm_season": 0.40870713349037036,
+     "between_sites": 0.723959296947271,
+     "level_error_doublings_median": 1.0199969676562328,
+     "level_error_doublings_p90": 2.6296877190261587
+    },
+    "south of 32 N": {
+     "sites": 8,
+     "within_site": 0.40962704158763896,
+     "warm_season": 0.30043303252241715,
+     "between_sites": 0.7142857142857144,
+     "level_error_doublings_median": 2.601728224915325,
+     "level_error_doublings_p90": 3.9764766343620663
+    },
+    "32-40 N": {
+     "sites": 17,
+     "within_site": 0.6820873467707366,
+     "warm_season": 0.39801461936701765,
+     "between_sites": 0.6593137254901962,
+     "level_error_doublings_median": 0.9520134286406371,
+     "level_error_doublings_p90": 1.7480073910891718
+    },
+    "40-50 N": {
+     "sites": 16,
+     "within_site": 0.7497104927422877,
+     "warm_season": 0.5845611114303857,
+     "between_sites": 0.7294117647058823,
+     "level_error_doublings_median": 0.9530290843853686,
+     "level_error_doublings_p90": 1.994074552426826
+    },
+    "north of 50 N": {
+     "sites": 4,
+     "within_site": 0.799150311752548,
+     "warm_season": -0.14438264738598441,
+     "between_sites": 0.8999999999999998,
+     "level_error_doublings_median": 0.7800962811723383,
+     "level_error_doublings_p90": 0.8380064736025843
+    }
+   }
+  }
+ },
+ "sites_with_a_river_record": 41
+}

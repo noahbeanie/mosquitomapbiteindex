@@ -1,0 +1,232 @@
+{
+ "noise_ceiling": {
+  "floodwater": {
+   "sites": 38,
+   "median_ceiling": 0.9790522559469026,
+   "low_quartile": 0.9360609531723852,
+   "high_quartile": 0.9845429112339514
+  },
+  "snowmelt": {
+   "sites": 30,
+   "median_ceiling": 0.9464699662678955,
+   "low_quartile": 0.8342648144071179,
+   "high_quartile": 0.9901919952859497
+  },
+  "marsh": {
+   "sites": 44,
+   "median_ceiling": 0.899462419828327,
+   "low_quartile": 0.7678040634018442,
+   "high_quartile": 0.9634968595509172
+  },
+  "culex": {
+   "sites": 38,
+   "median_ceiling": 0.9389714094153927,
+   "low_quartile": 0.8692112574050744,
+   "high_quartile": 0.9779480193512444
+  }
+ },
+ "site_nights": 6078,
+ "weather_features": [
+  "t_night",
+  "gdd10",
+  "wet_days_28",
+  "since_5mm",
+  "since_25mm",
+  "since_snow",
+  "snowpack",
+  "snow_90",
+  "et0_28",
+  "day_length",
+  "day_length_change",
+  "t_3",
+  "t_7",
+  "t_14",
+  "t_30",
+  "t_60",
+  "p_3",
+  "p_7",
+  "p_14",
+  "p_28",
+  "p_56",
+  "p_90",
+  "balance_28"
+ ],
+ "scores": {
+  "floodwater": {
+   "packaged mechanistic model": {
+    "within_site": 0.6482861601857852,
+    "warm_season": 0.40393075037334986,
+    "between_sites": 0.5831200471488703,
+    "sites": 39
+   },
+   "temperature alone": {
+    "within_site": 0.5675102153974686,
+    "warm_season": 0.021245591228217654,
+    "between_sites": 0.6001418486309527,
+    "sites": 39
+   },
+   "trees: weather, timing only": {
+    "within_site": 0.6716462197644418,
+    "warm_season": 0.3714021094334317,
+    "between_sites": 0.44022325717066496,
+    "sites": 39
+   },
+   "trees: weather + mechanistic outputs, timing only": {
+    "within_site": 0.6761885865000041,
+    "warm_season": 0.3939909756593535,
+    "between_sites": 0.43602947999392,
+    "sites": 39
+   },
+   "trees: weather + site climate": {
+    "within_site": 0.6716834105306373,
+    "warm_season": 0.4685151936973544,
+    "between_sites": 0.7436553705469149,
+    "sites": 39
+   },
+   "trees: weather + site climate + mechanistic outputs": {
+    "within_site": 0.6742537304178867,
+    "warm_season": 0.48341659667866155,
+    "between_sites": 0.7427919458340555,
+    "sites": 39
+   },
+   "trees: site climate only": {
+    "within_site": NaN,
+    "warm_season": NaN,
+    "between_sites": 0.6307317527436804,
+    "sites": 26
+   }
+  },
+  "snowmelt": {
+   "packaged mechanistic model": {
+    "within_site": 0.4772585659469085,
+    "warm_season": 0.2908823830237813,
+    "between_sites": -0.3882895961322208,
+    "sites": 29
+   },
+   "temperature alone": {
+    "within_site": 0.3658879762714659,
+    "warm_season": 0.18278596948048917,
+    "between_sites": -0.551006740105254,
+    "sites": 30
+   },
+   "trees: weather, timing only": {
+    "within_site": 0.6746029924704695,
+    "warm_season": 0.6193940086005006,
+    "between_sites": 0.029753992040783207,
+    "sites": 30
+   },
+   "trees: weather + mechanistic outputs, timing only": {
+    "within_site": 0.7042591308818291,
+    "warm_season": 0.6395270650198054,
+    "between_sites": 0.052503398455298694,
+    "sites": 30
+   },
+   "trees: weather + site climate": {
+    "within_site": 0.6788538779730333,
+    "warm_season": 0.61633451498914,
+    "between_sites": 0.7928819004034541,
+    "sites": 30
+   },
+   "trees: weather + site climate + mechanistic outputs": {
+    "within_site": 0.6820562454149032,
+    "warm_season": 0.5808753779369675,
+    "between_sites": 0.7566812100871677,
+    "sites": 30
+   },
+   "trees: site climate only": {
+    "within_site": NaN,
+    "warm_season": NaN,
+    "between_sites": 0.7571151224710959,
+    "sites": 15
+   }
+  },
+  "marsh": {
+   "packaged mechanistic model": {
+    "within_site": 0.36883680357325244,
+    "warm_season": 0.1462733375840739,
+    "between_sites": 0.27506244423944604,
+    "sites": 44
+   },
+   "temperature alone": {
+    "within_site": 0.3813262561216101,
+    "warm_season": 0.05802655994978333,
+    "between_sites": 0.13808628086370398,
+    "sites": 44
+   },
+   "trees: weather, timing only": {
+    "within_site": 0.47857680798789454,
+    "warm_season": 0.23437158223682883,
+    "between_sites": 0.3939683618389195,
+    "sites": 44
+   },
+   "trees: weather + mechanistic outputs, timing only": {
+    "within_site": 0.4993299156079307,
+    "warm_season": 0.23088587012880052,
+    "between_sites": 0.3581979094490364,
+    "sites": 44
+   },
+   "trees: weather + site climate": {
+    "within_site": 0.48579930547086003,
+    "warm_season": 0.2395668224239373,
+    "between_sites": 0.6448549141183066,
+    "sites": 44
+   },
+   "trees: weather + site climate + mechanistic outputs": {
+    "within_site": 0.46574874591399545,
+    "warm_season": 0.23943282624513162,
+    "between_sites": 0.6462733975751468,
+    "sites": 44
+   },
+   "trees: site climate only": {
+    "within_site": NaN,
+    "warm_season": NaN,
+    "between_sites": 0.4293071018723731,
+    "sites": 32
+   }
+  },
+  "culex": {
+   "packaged mechanistic model": {
+    "within_site": 0.5676525858499593,
+    "warm_season": 0.24978062831606954,
+    "between_sites": 0.6122297946109821,
+    "sites": 38
+   },
+   "temperature alone": {
+    "within_site": 0.6193220930766024,
+    "warm_season": 0.2484184957408591,
+    "between_sites": 0.802306577827568,
+    "sites": 38
+   },
+   "trees: weather, timing only": {
+    "within_site": 0.6715293248718284,
+    "warm_season": 0.44466860541514724,
+    "between_sites": 0.4759937095605481,
+    "sites": 38
+   },
+   "trees: weather + mechanistic outputs, timing only": {
+    "within_site": 0.6931667253212809,
+    "warm_season": 0.46252813569142703,
+    "between_sites": 0.45638163393988807,
+    "sites": 38
+   },
+   "trees: weather + site climate": {
+    "within_site": 0.7046700193719313,
+    "warm_season": 0.48030680245100865,
+    "between_sites": 0.8503499957788077,
+    "sites": 38
+   },
+   "trees: weather + site climate + mechanistic outputs": {
+    "within_site": 0.7031838614610275,
+    "warm_season": 0.5151376611742537,
+    "between_sites": 0.8419624414253177,
+    "sites": 38
+   },
+   "trees: site climate only": {
+    "within_site": NaN,
+    "warm_season": NaN,
+    "between_sites": 0.7653643347559473,
+    "sites": 25
+   }
+  }
+ }
+}

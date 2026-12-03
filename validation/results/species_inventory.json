@@ -1,0 +1,1469 @@
+{
+ "networks": 22,
+ "named_species": 120,
+ "species_needed": {
+  "0.5": 7,
+  "0.9": 23,
+  "0.95": 32
+ },
+ "share_by_group": {
+  "floodwater": 0.36798682033798197,
+  "culex": 0.3468388606608441,
+  "marsh": 0.20018290907881497,
+  "other": 0.06460799245105515,
+  "snowmelt": 0.013350566179986955,
+  "container": 0.007032851291316537
+ },
+ "species": [
+  {
+   "species": "Aedes vexans",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.14247165655670987,
+   "networks_present": 13,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 0.6604801648466881,
+   "running_share": 0.14247165655670987
+  },
+  {
+   "species": "Culex nigripalpus",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 0.1198000413910988,
+   "networks_present": 7,
+   "largest_in": "Manatee County, Florida",
+   "largest_share": 0.7095430250580677,
+   "running_share": 0.2622716979478087
+  },
+  {
+   "species": "Culex tarsalis",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 0.06020206176476608,
+   "networks_present": 7,
+   "largest_in": "Las Vegas, Nevada",
+   "largest_share": 0.41721958925750396,
+   "running_share": 0.32247375971257475
+  },
+  {
+   "species": "Coquillettidia perturbans",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.058928535232932726,
+   "networks_present": 9,
+   "largest_in": "Norfolk County, Massachusetts",
+   "largest_share": 0.5335782160824084,
+   "running_share": 0.3814022949455075
+  },
+  {
+   "species": "Aedes trivittatus",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.055395152430427426,
+   "networks_present": 5,
+   "largest_in": "Columbus, Ohio",
+   "largest_share": 0.4849388139315971,
+   "running_share": 0.4367974473759349
+  },
+  {
+   "species": "Anopheles crucians",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.047593202827137415,
+   "networks_present": 9,
+   "largest_in": "Orange County, Florida",
+   "largest_share": 0.2368856762104753,
+   "running_share": 0.4843906502030723
+  },
+  {
+   "species": "Culex erythrothorax",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 0.04697294468617768,
+   "networks_present": 3,
+   "largest_in": "Riverside County, California",
+   "largest_share": 0.8431681182733425,
+   "running_share": 0.53136359488925
+  },
+  {
+   "species": "Deinocerites cancer",
+   "group": "other",
+   "bite_weight": 0.0,
+   "mean_share": 0.045454545454545456,
+   "networks_present": 1,
+   "largest_in": "Florida Keys",
+   "largest_share": 1.0,
+   "running_share": 0.5768181403437954
+  },
+  {
+   "species": "Culex pipiens",
+   "group": "culex",
+   "bite_weight": 0.03,
+   "mean_share": 0.044760749377776216,
+   "networks_present": 9,
+   "largest_in": "Iowa statewide",
+   "largest_share": 0.28939881018364555,
+   "running_share": 0.6215788897215716
+  },
+  {
+   "species": "Culiseta melanura",
+   "group": "marsh",
+   "bite_weight": 0.02,
+   "mean_share": 0.039976589671083036,
+   "networks_present": 6,
+   "largest_in": "Suffolk, Virginia",
+   "largest_share": 0.6106682090240113,
+   "running_share": 0.6615554793926547
+  },
+  {
+   "species": "Aedes atlanticus",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.027362901078328315,
+   "networks_present": 4,
+   "largest_in": "St Augustine, Florida",
+   "largest_share": 0.4627411900139173,
+   "running_share": 0.688918380470983
+  },
+  {
+   "species": "Aedes dorsalis",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.02524801106246788,
+   "networks_present": 2,
+   "largest_in": "Salt Lake City, Utah",
+   "largest_share": 0.4454866524892314,
+   "running_share": 0.7141663915334509
+  },
+  {
+   "species": "Culex erraticus",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 0.021995373342716392,
+   "networks_present": 7,
+   "largest_in": "Maryland statewide",
+   "largest_share": 0.20499038622507773,
+   "running_share": 0.7361617648761672
+  },
+  {
+   "species": "Aedes spp.",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.02180211500070337,
+   "networks_present": 3,
+   "largest_in": "North Dakota statewide",
+   "largest_share": 0.4208251745707291,
+   "running_share": 0.7579638798768706
+  },
+  {
+   "species": "Aedes taeniorhynchus",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.020093906782556084,
+   "networks_present": 4,
+   "largest_in": "Lee County, Florida",
+   "largest_share": 0.25073557206297786,
+   "running_share": 0.7780577866594267
+  },
+  {
+   "species": "Culex quinquefasciatus",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 0.019185240061557602,
+   "networks_present": 5,
+   "largest_in": "Orange County, Florida",
+   "largest_share": 0.2042361587852845,
+   "running_share": 0.7972430267209843
+  },
+  {
+   "species": "Psorophora columbiae",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.019089675228244143,
+   "networks_present": 7,
+   "largest_in": "Manatee County, Florida",
+   "largest_share": 0.09713882348797517,
+   "running_share": 0.8163327019492285
+  },
+  {
+   "species": "Psorophora ferox",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.018773954105825216,
+   "networks_present": 7,
+   "largest_in": "Norfolk County, Massachusetts",
+   "largest_share": 0.1589000049432853,
+   "running_share": 0.8351066560550536
+  },
+  {
+   "species": "Aedes infirmatus",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.01586402313706306,
+   "networks_present": 4,
+   "largest_in": "Hernando County, Florida",
+   "largest_share": 0.1874354075976324,
+   "running_share": 0.8509706791921167
+  },
+  {
+   "species": "Culex salinarius",
+   "group": "culex",
+   "bite_weight": 1.2,
+   "mean_share": 0.014716559642116654,
+   "networks_present": 5,
+   "largest_in": "Maryland statewide",
+   "largest_share": 0.08901884234871917,
+   "running_share": 0.8656872388342333
+  },
+  {
+   "species": "spp.",
+   "group": "other",
+   "bite_weight": 0.0,
+   "mean_share": 0.013568145772719057,
+   "networks_present": 1,
+   "largest_in": "North Dakota statewide",
+   "largest_share": 0.2874214621748674,
+   "running_share": 0.8792553846069523
+  },
+  {
+   "species": "Culex spp.",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 0.011191732286299381,
+   "networks_present": 3,
+   "largest_in": "Maryland statewide",
+   "largest_share": 0.11142552046848259,
+   "running_share": 0.8904471168932516
+  },
+  {
+   "species": "Anopheles punctipennis",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.010089160979367214,
+   "networks_present": 5,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 0.0640817066193194,
+   "running_share": 0.9005362778726188
+  },
+  {
+   "species": "Aedes canadensis",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 0.009414383345445027,
+   "networks_present": 3,
+   "largest_in": "Norfolk County, Massachusetts",
+   "largest_share": 0.09479319956042787,
+   "running_share": 0.9099506612180638
+  },
+  {
+   "species": "Anopheles walkeri",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.00872543082108288,
+   "networks_present": 2,
+   "largest_in": "Toledo, Ohio",
+   "largest_share": 0.17536053048149672,
+   "running_share": 0.9186760920391467
+  },
+  {
+   "species": "Anopheles quadrimaculatus",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.007894591152783815,
+   "networks_present": 8,
+   "largest_in": "Toledo, Ohio",
+   "largest_share": 0.03141008862132147,
+   "running_share": 0.9265706831919305
+  },
+  {
+   "species": "Uranotaenia sapphirina",
+   "group": "marsh",
+   "bite_weight": 0.0,
+   "mean_share": 0.005316132028291247,
+   "networks_present": 3,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 0.04250123356742269,
+   "running_share": 0.9318868152202218
+  },
+  {
+   "species": "Culex restuans",
+   "group": "culex",
+   "bite_weight": 0.03,
+   "mean_share": 0.004705622347486602,
+   "networks_present": 4,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 0.027392323308010415,
+   "running_share": 0.9365924375677084
+  },
+  {
+   "species": "Mansonia titillans",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.004478326007369427,
+   "networks_present": 3,
+   "largest_in": "Collier County, Florida",
+   "largest_share": 0.07231309156369631,
+   "running_share": 0.9410707635750778
+  },
+  {
+   "species": "Psorophora signipennis",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.004472991688467671,
+   "networks_present": 1,
+   "largest_in": "Las Vegas, Nevada",
+   "largest_share": 0.09518167456556083,
+   "running_share": 0.9455437552635455
+  },
+  {
+   "species": "Aedes nigromaculis",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.004427849581500774,
+   "networks_present": 2,
+   "largest_in": "Montana statewide",
+   "largest_share": 0.07189570891077184,
+   "running_share": 0.9499716048450463
+  },
+  {
+   "species": "Unknown unknown",
+   "group": "other",
+   "bite_weight": 0.0,
+   "mean_share": 0.004411686263060608,
+   "networks_present": 1,
+   "largest_in": "Collier County, Florida",
+   "largest_share": 0.09705709778733337,
+   "running_share": 0.9543832911081069
+  },
+  {
+   "species": "Aedes albopictus",
+   "group": "container",
+   "bite_weight": 1.0,
+   "mean_share": 0.004225210245745008,
+   "networks_present": 3,
+   "largest_in": "Columbus, Ohio",
+   "largest_share": 0.03624097897709445,
+   "running_share": 0.9586085013538519
+  },
+  {
+   "species": "Aedes melanimon",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.004051327626326497,
+   "networks_present": 1,
+   "largest_in": "Montana statewide",
+   "largest_share": 0.08781429106304542,
+   "running_share": 0.9626598289801784
+  },
+  {
+   "species": "Culiseta inornata",
+   "group": "marsh",
+   "bite_weight": 0.31,
+   "mean_share": 0.003536393092146105,
+   "networks_present": 2,
+   "largest_in": "Ada County (Boise), Idaho",
+   "largest_share": 0.034621717438922485,
+   "running_share": 0.9661962220723246
+  },
+  {
+   "species": "Aedes sticticus",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.003102391384223729,
+   "networks_present": 2,
+   "largest_in": "Montana statewide",
+   "largest_share": 0.0478274871639118,
+   "running_share": 0.9692986134565483
+  },
+  {
+   "species": "Anopheles freeborni",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.0027329091345014147,
+   "networks_present": 2,
+   "largest_in": "Las Vegas, Nevada",
+   "largest_share": 0.030687203791469195,
+   "running_share": 0.9720315225910497
+  },
+  {
+   "species": "Aedes cinereus",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.0019970705341239414,
+   "networks_present": 3,
+   "largest_in": "Norfolk County, Massachusetts",
+   "largest_share": 0.011977960552583248,
+   "running_share": 0.9740285931251736
+  },
+  {
+   "species": "Anopheles atropos",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.00165971424484246,
+   "networks_present": 1,
+   "largest_in": "Lee County, Florida",
+   "largest_share": 0.034402842448591715,
+   "running_share": 0.9756883073700161
+  },
+  {
+   "species": "Culiseta spp.",
+   "group": "marsh",
+   "bite_weight": 0.31,
+   "mean_share": 0.0015384669066216016,
+   "networks_present": 1,
+   "largest_in": "North Dakota statewide",
+   "largest_share": 0.031223730902763498,
+   "running_share": 0.9772267742766377
+  },
+  {
+   "species": "Aedes japonicus",
+   "group": "container",
+   "bite_weight": 1.0,
+   "mean_share": 0.0013554179347792118,
+   "networks_present": 1,
+   "largest_in": "Columbus, Ohio",
+   "largest_share": 0.019532475682459995,
+   "running_share": 0.978582192211417
+  },
+  {
+   "species": "Aedes triseriatus",
+   "group": "container",
+   "bite_weight": 1.0,
+   "mean_share": 0.0013507531181179934,
+   "networks_present": 0,
+   "largest_in": "Maryland statewide",
+   "largest_share": 0.006454150501492857,
+   "running_share": 0.9799329453295349
+  },
+  {
+   "species": "Anopheles spp.",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.0012137580808488262,
+   "networks_present": 1,
+   "largest_in": "North Dakota statewide",
+   "largest_share": 0.024231182261086892,
+   "running_share": 0.9811467034103837
+  },
+  {
+   "species": "Anopheles sp.",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.0009934931476643153,
+   "networks_present": 1,
+   "largest_in": "Collier County, Florida",
+   "largest_share": 0.021035921916470895,
+   "running_share": 0.982140196558048
+  },
+  {
+   "species": "Culicidae",
+   "group": "other",
+   "bite_weight": 0.0,
+   "mean_share": 0.0009756305022520534,
+   "networks_present": 1,
+   "largest_in": "South Bend, Indiana",
+   "largest_share": 0.021462513616342768,
+   "running_share": 0.9831158270603
+  },
+  {
+   "species": "Psorophora ciliata",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.0009358322700768882,
+   "networks_present": 0,
+   "largest_in": "St Augustine, Florida",
+   "largest_share": 0.006333224515042697,
+   "running_share": 0.9840516593303769
+  },
+  {
+   "species": "Culex territans",
+   "group": "culex",
+   "bite_weight": 0.0,
+   "mean_share": 0.0009203387936779439,
+   "networks_present": 0,
+   "largest_in": "Toledo, Ohio",
+   "largest_share": 0.008064415610315472,
+   "running_share": 0.9849719981240548
+  },
+  {
+   "species": "Aedes aurifer",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 0.0008795489269823035,
+   "networks_present": 1,
+   "largest_in": "South Bend, Indiana",
+   "largest_share": 0.012108678149124608,
+   "running_share": 0.9858515470510371
+  },
+  {
+   "species": "Culex stigmatosoma",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 0.000851114449719624,
+   "networks_present": 0,
+   "largest_in": "Riverside County, California",
+   "largest_share": 0.009443317261920195,
+   "running_share": 0.9867026615007567
+  },
+  {
+   "species": "Aedes increpitus",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 0.0008042352453406339,
+   "networks_present": 1,
+   "largest_in": "Montana statewide",
+   "largest_share": 0.01677894698257015,
+   "running_share": 0.9875068967460974
+  },
+  {
+   "species": "Culiseta incidens",
+   "group": "marsh",
+   "bite_weight": 0.31,
+   "mean_share": 0.0007647402397495119,
+   "networks_present": 0,
+   "largest_in": "Ada County (Boise), Idaho",
+   "largest_share": 0.008946333536059756,
+   "running_share": 0.9882716369858469
+  },
+  {
+   "species": "Culex coronator",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 0.0007617901115215176,
+   "networks_present": 1,
+   "largest_in": "Hernando County, Florida",
+   "largest_share": 0.011860802127314295,
+   "running_share": 0.9890334270973684
+  },
+  {
+   "species": "Anopheles hermsi",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.0007500710117737056,
+   "networks_present": 1,
+   "largest_in": "Riverside County, California",
+   "largest_share": 0.016501562259021524,
+   "running_share": 0.9897834981091421
+  },
+  {
+   "species": "Mansonia genus",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.0006968012073591273,
+   "networks_present": 1,
+   "largest_in": "Collier County, Florida",
+   "largest_share": 0.015329626561900801,
+   "running_share": 0.9904802993165013
+  },
+  {
+   "species": "Aedes idahoensis",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.0006409058656715956,
+   "networks_present": 1,
+   "largest_in": "Montana statewide",
+   "largest_share": 0.014099929044775103,
+   "running_share": 0.9911212051821728
+  },
+  {
+   "species": "Anopheles perplexens",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.0006065075627421436,
+   "networks_present": 0,
+   "largest_in": "Toledo, Ohio",
+   "largest_share": 0.006980019693626993,
+   "running_share": 0.991727712744915
+  },
+  {
+   "species": "Uranotaenia lowii",
+   "group": "marsh",
+   "bite_weight": 0.0,
+   "mean_share": 0.0005990719081287898,
+   "networks_present": 0,
+   "largest_in": "Orange County, Florida",
+   "largest_share": 0.0071679521867302025,
+   "running_share": 0.9923267846530438
+  },
+  {
+   "species": "Mansonia dyari",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.0004873983142160559,
+   "networks_present": 0,
+   "largest_in": "Orange County, Florida",
+   "largest_share": 0.005269959213342487,
+   "running_share": 0.9928141829672599
+  },
+  {
+   "species": "Aedes excrucians",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 0.00046366261064495327,
+   "networks_present": 0,
+   "largest_in": "Norfolk County, Massachusetts",
+   "largest_share": 0.0076734998079723785,
+   "running_share": 0.9932778455779048
+  },
+  {
+   "species": "Aedes cantator",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.00042124404240161356,
+   "networks_present": 0,
+   "largest_in": "Norfolk County, Massachusetts",
+   "largest_share": 0.007768562986961134,
+   "running_share": 0.9936990896203064
+  },
+  {
+   "species": "Aedes sollicitans",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.00041543962426221823,
+   "networks_present": 0,
+   "largest_in": "Lee County, Florida",
+   "largest_share": 0.0036417910734879533,
+   "running_share": 0.9941145292445687
+  },
+  {
+   "species": "Anopheles franciscanus",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.00040643623493645444,
+   "networks_present": 0,
+   "largest_in": "Las Vegas, Nevada",
+   "largest_share": 0.008925750394944709,
+   "running_share": 0.9945209654795051
+  },
+  {
+   "species": "Culex pilosus",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 0.0003813598766816291,
+   "networks_present": 0,
+   "largest_in": "Manatee County, Florida",
+   "largest_share": 0.008185901453730058,
+   "running_share": 0.9949023253561867
+  },
+  {
+   "species": "Aedes stimulans",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 0.00035222355114201216,
+   "networks_present": 0,
+   "largest_in": "Toledo, Ohio",
+   "largest_share": 0.004025975644716998,
+   "running_share": 0.9952545489073288
+  },
+  {
+   "species": "Aedes grossbecki",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 0.00035055139758154185,
+   "networks_present": 0,
+   "largest_in": "Toledo, Ohio",
+   "largest_share": 0.006880305126575179,
+   "running_share": 0.9956051003049103
+  },
+  {
+   "species": "Aedes fitchii",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 0.00032013039568052156,
+   "networks_present": 0,
+   "largest_in": "Montana statewide",
+   "largest_share": 0.006920098132908824,
+   "running_share": 0.9959252307005909
+  },
+  {
+   "species": "Mansonia spp.",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.00031581530960398524,
+   "networks_present": 0,
+   "largest_in": "Lee County, Florida",
+   "largest_share": 0.006947657278724822,
+   "running_share": 0.9962410460101949
+  },
+  {
+   "species": "Aedes abserratus",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 0.0003078725517999526,
+   "networks_present": 0,
+   "largest_in": "Norfolk County, Massachusetts",
+   "largest_share": 0.003939418137294046,
+   "running_share": 0.9965489185619949
+  },
+  {
+   "species": "Aedes thibaulti",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.000247276314558796,
+   "networks_present": 0,
+   "largest_in": "Norfolk County, Massachusetts",
+   "largest_share": 0.004110531859473806,
+   "running_share": 0.9967961948765537
+  },
+  {
+   "species": "Psorophora howardii",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.00023866039807918403,
+   "networks_present": 0,
+   "largest_in": "St Augustine, Florida",
+   "largest_share": 0.0022405113314204225,
+   "running_share": 0.9970348552746329
+  },
+  {
+   "species": "Culex Sp.",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 0.00023135797760610716,
+   "networks_present": 0,
+   "largest_in": "Collier County, Florida",
+   "largest_share": 0.0050898755073343575,
+   "running_share": 0.997266213252239
+  },
+  {
+   "species": "Psorophora spp.",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.00023129756076608818,
+   "networks_present": 0,
+   "largest_in": "Columbus, Ohio",
+   "largest_share": 0.004863508001255099,
+   "running_share": 0.9974975108130051
+  },
+  {
+   "species": "Uranotaenia spp.",
+   "group": "marsh",
+   "bite_weight": 0.0,
+   "mean_share": 0.00019719477759107097,
+   "networks_present": 0,
+   "largest_in": "Lee County, Florida",
+   "largest_share": 0.004337446509315002,
+   "running_share": 0.9976947055905961
+  },
+  {
+   "species": "Aedes sp.",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.00018260537448103084,
+   "networks_present": 0,
+   "largest_in": "South Bend, Indiana",
+   "largest_share": 0.003260028732456625,
+   "running_share": 0.9978773109650771
+  },
+  {
+   "species": "Culiseta particeps",
+   "group": "marsh",
+   "bite_weight": 0.31,
+   "mean_share": 0.00017314259105951342,
+   "networks_present": 0,
+   "largest_in": "Riverside County, California",
+   "largest_share": 0.003809137003309295,
+   "running_share": 0.9980504535561366
+  },
+  {
+   "species": "Anopheles bradleyi",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.00015985429213989877,
+   "networks_present": 0,
+   "largest_in": "St Augustine, Florida",
+   "largest_share": 0.0026528753801481073,
+   "running_share": 0.9982103078482766
+  },
+  {
+   "species": "Aedes flavescens",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 0.0001481943073487096,
+   "networks_present": 0,
+   "largest_in": "Montana statewide",
+   "largest_share": 0.003260274761671611,
+   "running_share": 0.9983585021556253
+  },
+  {
+   "species": "Psorophora cyanescens",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.0001406921091801658,
+   "networks_present": 0,
+   "largest_in": "Hernando County, Florida",
+   "largest_share": 0.00306911778522439,
+   "running_share": 0.9984991942648055
+  },
+  {
+   "species": "Aedes spencerii",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 0.00013673096268833077,
+   "networks_present": 0,
+   "largest_in": "Montana statewide",
+   "largest_share": 0.0029282776208267984,
+   "running_share": 0.9986359252274938
+  },
+  {
+   "species": "Aedes fulvus",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 0.00012995182184588643,
+   "networks_present": 0,
+   "largest_in": "Hernando County, Florida",
+   "largest_share": 0.002072650971839848,
+   "running_share": 0.9987658770493397
+  },
+  {
+   "species": "Anopheles earlei",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 0.00011098708138383087,
+   "networks_present": 0,
+   "largest_in": "Montana statewide",
+   "largest_share": 0.0023779164299310607,
+   "running_share": 0.9988768641307235
+  },
+  {
+   "species": "Culiseta minnesotae",
+   "group": "marsh",
+   "bite_weight": 0.31,
+   "mean_share": 0.00010284646288862715,
+   "networks_present": 0,
+   "largest_in": "Montana statewide",
+   "largest_share": 0.0018024198088136339,
+   "running_share": 0.9989797105936121
+  },
+  {
+   "species": "Orthopodomyia signifera",
+   "group": "other",
+   "bite_weight": 0.0,
+   "mean_share": 9.83829943868384e-05,
+   "networks_present": 0,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 0.000727584196491171,
+   "running_share": 0.9990780935879989
+  },
+  {
+   "species": "Culex thriambus",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 9.239718953546415e-05,
+   "networks_present": 0,
+   "largest_in": "Las Vegas, Nevada",
+   "largest_share": 0.0017772511848341231,
+   "running_share": 0.9991704907775344
+  },
+  {
+   "species": "Aedes aegypti",
+   "group": "container",
+   "bite_weight": 1.0,
+   "mean_share": 8.842863923339669e-05,
+   "networks_present": 0,
+   "largest_in": "Lee County, Florida",
+   "largest_share": 0.0007074380546848173,
+   "running_share": 0.9992589194167678
+  },
+  {
+   "species": "Coquillettidia spp.",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 7.71991066720052e-05,
+   "networks_present": 0,
+   "largest_in": "Lee County, Florida",
+   "largest_share": 0.0016983803467841144,
+   "running_share": 0.9993361185234398
+  },
+  {
+   "species": "Aedes campestris",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 7.630949272138126e-05,
+   "networks_present": 0,
+   "largest_in": "Montana statewide",
+   "largest_share": 0.0014023475444517465,
+   "running_share": 0.9994124280161613
+  },
+  {
+   "species": "Aedes",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 6.358617758697385e-05,
+   "networks_present": 0,
+   "largest_in": "Columbus, Ohio",
+   "largest_share": 0.0010982114841543772,
+   "running_share": 0.9994760141937482
+  },
+  {
+   "species": "Culex sp.",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 6.34078031659449e-05,
+   "networks_present": 0,
+   "largest_in": "South Bend, Indiana",
+   "largest_share": 0.0012313909982160619,
+   "running_share": 0.9995394219969141
+  },
+  {
+   "species": "BLANK",
+   "group": "other",
+   "bite_weight": 0.0,
+   "mean_share": 4.5999269705405386e-05,
+   "networks_present": 0,
+   "largest_in": "Ada County (Boise), Idaho",
+   "largest_share": 0.0010119839335189186,
+   "running_share": 0.9995854212666195
+  },
+  {
+   "species": "Aedes washinoi",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 4.0212744376129835e-05,
+   "networks_present": 0,
+   "largest_in": "Riverside County, California",
+   "largest_share": 0.0008846803762748563,
+   "running_share": 0.9996256340109957
+  },
+  {
+   "species": "Wyeomyia mitchellii",
+   "group": "other",
+   "bite_weight": 0.0,
+   "mean_share": 3.5774114269231684e-05,
+   "networks_present": 0,
+   "largest_in": "Hernando County, Florida",
+   "largest_share": 0.0007658559222869768,
+   "running_share": 0.9996614081252649
+  },
+  {
+   "species": "Aedes tormentor",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 3.5405514558240205e-05,
+   "networks_present": 0,
+   "largest_in": "Maryland statewide",
+   "largest_share": 0.0007671516083365976,
+   "running_share": 0.9996968136398232
+  },
+  {
+   "species": "Aedes communis",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 3.142038412010841e-05,
+   "networks_present": 0,
+   "largest_in": "Montana statewide",
+   "largest_share": 0.000676038342004184,
+   "running_share": 0.9997282340239433
+  },
+  {
+   "species": "Psorophora horrida",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 2.8090213089518104e-05,
+   "networks_present": 0,
+   "largest_in": "Iowa statewide",
+   "largest_share": 0.00040645900306691794,
+   "running_share": 0.9997563242370328
+  },
+  {
+   "species": "Aedes atlanticus-tormentor",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 2.6962186289737167e-05,
+   "networks_present": 0,
+   "largest_in": "Manatee County, Florida",
+   "largest_share": 0.0005931680983742177,
+   "running_share": 0.9997832864233225
+  },
+  {
+   "species": "Aedes cataphylla",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 2.218392136989999e-05,
+   "networks_present": 0,
+   "largest_in": "Montana statewide",
+   "largest_share": 0.0004880462701377998,
+   "running_share": 0.9998054703446924
+  },
+  {
+   "species": "Culiseta morsitans",
+   "group": "marsh",
+   "bite_weight": 0.31,
+   "mean_share": 1.8365794073734906e-05,
+   "networks_present": 0,
+   "largest_in": "Montana statewide",
+   "largest_share": 0.0003021488174565563,
+   "running_share": 0.9998238361387661
+  },
+  {
+   "species": "Anopheles barberi",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 1.656107682171601e-05,
+   "networks_present": 0,
+   "largest_in": "South Bend, Indiana",
+   "largest_share": 0.00016576417283677754,
+   "running_share": 0.9998403972155878
+  },
+  {
+   "species": "Psorophora sp.",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 1.651163302820016e-05,
+   "networks_present": 0,
+   "largest_in": "South Bend, Indiana",
+   "largest_share": 0.0003631024738329413,
+   "running_share": 0.999856908848616
+  },
+  {
+   "species": "Aedes provocans",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 1.5454358254037575e-05,
+   "networks_present": 0,
+   "largest_in": "Norfolk County, Massachusetts",
+   "largest_share": 0.0003384249171999711,
+   "running_share": 0.99987236320687
+  },
+  {
+   "species": "Aedes mitchellae",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 1.4271948670991604e-05,
+   "networks_present": 0,
+   "largest_in": "St Augustine, Florida",
+   "largest_share": 0.0003024003024003024,
+   "running_share": 0.999886635155541
+  },
+  {
+   "species": "Aedes intrudens",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 1.2954789590076482e-05,
+   "networks_present": 0,
+   "largest_in": "Columbus, Ohio",
+   "largest_share": 0.00015688735487919673,
+   "running_share": 0.9998995899451311
+  },
+  {
+   "species": "Aedes c.",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 1.2557891881574056e-05,
+   "networks_present": 0,
+   "largest_in": "South Bend, Indiana",
+   "largest_share": 0.0002762736213946292,
+   "running_share": 0.9999121478370127
+  },
+  {
+   "species": "Aedes implicatus",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 1.1044355703469524e-05,
+   "networks_present": 0,
+   "largest_in": "Montana statewide",
+   "largest_share": 0.0002429758254763295,
+   "running_share": 0.9999231921927161
+  },
+  {
+   "species": "Coquillettidia sp.",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 1.0763907327063478e-05,
+   "networks_present": 0,
+   "largest_in": "South Bend, Indiana",
+   "largest_share": 0.0002368059611953965,
+   "running_share": 0.9999339561000431
+  },
+  {
+   "species": "Toxorhynchites rutilus",
+   "group": "other",
+   "bite_weight": 0.0,
+   "mean_share": 8.811910369898417e-06,
+   "networks_present": 0,
+   "largest_in": "Suffolk, Virginia",
+   "largest_share": 0.0001873262177348712,
+   "running_share": 0.999942768010413
+  },
+  {
+   "species": "Culiseta sp.",
+   "group": "marsh",
+   "bite_weight": 0.31,
+   "mean_share": 7.1759382180423175e-06,
+   "networks_present": 0,
+   "largest_in": "South Bend, Indiana",
+   "largest_share": 0.00015787064079693098,
+   "running_share": 0.9999499439486311
+  },
+  {
+   "species": "Aedes sierrensis",
+   "group": "container",
+   "bite_weight": 1.0,
+   "mean_share": 6.457078566957791e-06,
+   "networks_present": 0,
+   "largest_in": "Montana statewide",
+   "largest_share": 5.498375360994525e-05,
+   "running_share": 0.9999564010271981
+  },
+  {
+   "species": "Wyeomyia spp.",
+   "group": "other",
+   "bite_weight": 0.0,
+   "mean_share": 6.453695618460688e-06,
+   "networks_present": 0,
+   "largest_in": "Lee County, Florida",
+   "largest_share": 0.0001416318879025688,
+   "running_share": 0.9999628547228165
+  },
+  {
+   "species": "Aedes hendersoni",
+   "group": "container",
+   "bite_weight": 1.0,
+   "mean_share": 5.052556018481216e-06,
+   "networks_present": 0,
+   "largest_in": "Maryland statewide",
+   "largest_share": 4.875963612308883e-05,
+   "running_share": 0.999967907278835
+  },
+  {
+   "species": "Culex",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 4.1135757828946315e-06,
+   "networks_present": 0,
+   "largest_in": "Manatee County, Florida",
+   "largest_share": 9.049866722368189e-05,
+   "running_share": 0.9999720208546179
+  },
+  {
+   "species": "Aedes dupreei",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 4.083629471038927e-06,
+   "networks_present": 0,
+   "largest_in": "Hernando County, Florida",
+   "largest_share": 6.832915291779719e-05,
+   "running_share": 0.9999761044840889
+  },
+  {
+   "species": "Aedes punctor",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 3.641781083256114e-06,
+   "networks_present": 0,
+   "largest_in": "Montana statewide",
+   "largest_share": 8.011918383163451e-05,
+   "running_share": 0.9999797462651722
+  },
+  {
+   "species": "Aedes thelcter",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 3.5904064340083295e-06,
+   "networks_present": 0,
+   "largest_in": "Las Vegas, Nevada",
+   "largest_share": 7.898894154818325e-05,
+   "running_share": 0.9999833366716062
+  },
+  {
+   "species": "Culiseta impatiens",
+   "group": "marsh",
+   "bite_weight": 0.31,
+   "mean_share": 2.2700343693153e-06,
+   "networks_present": 0,
+   "largest_in": "South Bend, Indiana",
+   "largest_share": 3.9467660199232746e-05,
+   "running_share": 0.9999856067059756
+  },
+  {
+   "species": "Psorophora varipes",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 1.7307005898090017e-06,
+   "networks_present": 0,
+   "largest_in": "South Bend, Indiana",
+   "largest_share": 3.15741281593862e-05,
+   "running_share": 0.9999873374065654
+  },
+  {
+   "species": "Wyeomyia vanduzeei",
+   "group": "other",
+   "bite_weight": 0.0,
+   "mean_share": 1.592004302807123e-06,
+   "networks_present": 0,
+   "largest_in": "Hernando County, Florida",
+   "largest_share": 1.9929336267690845e-05,
+   "running_share": 0.9999889294108683
+  },
+  {
+   "species": "Aedes barbari",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 1.5425377300101145e-06,
+   "networks_present": 0,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 3.393583006022252e-05,
+   "running_share": 0.9999904719485982
+  },
+  {
+   "species": "Aedes atropalpus",
+   "group": "container",
+   "bite_weight": 1.0,
+   "mean_share": 1.5317188554880938e-06,
+   "networks_present": 0,
+   "largest_in": "South Bend, Indiana",
+   "largest_share": 1.57870640796931e-05,
+   "running_share": 0.9999920036674538
+  },
+  {
+   "species": "Culex quadrimaculatus",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 1.1723286748076872e-06,
+   "networks_present": 0,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 2.579123084576912e-05,
+   "running_share": 0.9999931759961286
+  },
+  {
+   "species": "Culex iolambdis",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 1.1403657961846893e-06,
+   "networks_present": 0,
+   "largest_in": "Manatee County, Florida",
+   "largest_share": 2.5088047516063164e-05,
+   "running_share": 0.9999943163619248
+  },
+  {
+   "species": "Culiseta restuans",
+   "group": "marsh",
+   "bite_weight": 0.31,
+   "mean_share": 9.872241472064735e-07,
+   "networks_present": 0,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 2.1718931238542416e-05,
+   "running_share": 0.999995303586072
+  },
+  {
+   "species": "Wyeomyia smithii",
+   "group": "other",
+   "bite_weight": 0.0,
+   "mean_share": 6.470563723276249e-07,
+   "networks_present": 0,
+   "largest_in": "Hernando County, Florida",
+   "largest_share": 1.4235240191207747e-05,
+   "running_share": 0.9999959506424444
+  },
+  {
+   "species": "Aedes schizopinax",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 5.95062268505901e-07,
+   "networks_present": 0,
+   "largest_in": "Montana statewide",
+   "largest_share": 1.3091369907129821e-05,
+   "running_share": 0.9999965457047129
+  },
+  {
+   "species": "Anopheles vexans",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 5.553135828036413e-07,
+   "networks_present": 0,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 1.2216898821680109e-05,
+   "running_share": 0.9999971010182956
+  },
+  {
+   "species": "Culiseta columbiae",
+   "group": "marsh",
+   "bite_weight": 0.31,
+   "mean_share": 5.553135828036413e-07,
+   "networks_present": 0,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 1.2216898821680109e-05,
+   "running_share": 0.9999976563318784
+  },
+  {
+   "species": "Psorophora punctipennis",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 3.702090552024276e-07,
+   "networks_present": 0,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 8.144599214453406e-06,
+   "running_share": 0.9999980265409336
+  },
+  {
+   "species": "Anopheles albopictus",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 3.085075460020229e-07,
+   "networks_present": 0,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 6.787166012044505e-06,
+   "running_share": 0.9999983350484796
+  },
+  {
+   "species": "Orthopodomyia spp.",
+   "group": "other",
+   "bite_weight": 0.0,
+   "mean_share": 2.9551294620053836e-07,
+   "networks_present": 0,
+   "largest_in": "Maryland statewide",
+   "largest_share": 6.501284816411843e-06,
+   "running_share": 0.9999986305614258
+  },
+  {
+   "species": "Culex declarator",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 2.198856682479378e-07,
+   "networks_present": 0,
+   "largest_in": "South Walton County, Florida",
+   "largest_share": 4.8374847014546315e-06,
+   "running_share": 0.999998850447094
+  },
+  {
+   "species": "Aedes punctipennis",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 1.851045276012138e-07,
+   "networks_present": 0,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 4.072299607226703e-06,
+   "running_share": 0.9999990355516216
+  },
+  {
+   "species": "Uranotaenia varipes",
+   "group": "marsh",
+   "bite_weight": 0.0,
+   "mean_share": 1.851045276012138e-07,
+   "networks_present": 0,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 4.072299607226703e-06,
+   "running_share": 0.9999992206561492
+  },
+  {
+   "species": "Anopheles",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 1.2340301840080918e-07,
+   "networks_present": 0,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 2.714866404817802e-06,
+   "running_share": 0.9999993440591676
+  },
+  {
+   "species": "Culiseta territans",
+   "group": "marsh",
+   "bite_weight": 0.31,
+   "mean_share": 1.2340301840080918e-07,
+   "networks_present": 0,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 2.714866404817802e-06,
+   "running_share": 0.9999994674621859
+  },
+  {
+   "species": "Psorophora mathesoni",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 1.213926610020458e-07,
+   "networks_present": 0,
+   "largest_in": "Suffolk, Virginia",
+   "largest_share": 2.6706385420450073e-06,
+   "running_share": 0.999999588854847
+  },
+  {
+   "species": "Aedes niphadopsis",
+   "group": "floodwater",
+   "bite_weight": 1.0,
+   "mean_share": 7.140747222070812e-08,
+   "networks_present": 0,
+   "largest_in": "Montana statewide",
+   "largest_share": 1.5709643888555787e-06,
+   "running_share": 0.9999996602623192
+  },
+  {
+   "species": "Culex peccator",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 6.170150920040459e-08,
+   "networks_present": 0,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 1.357433202408901e-06,
+   "running_share": 0.9999997219638285
+  },
+  {
+   "species": "Anopheles perturbans",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 6.170150920040459e-08,
+   "networks_present": 0,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 1.357433202408901e-06,
+   "running_share": 0.9999997836653377
+  },
+  {
+   "species": "Culex punctipennis",
+   "group": "culex",
+   "bite_weight": 0.31,
+   "mean_share": 6.170150920040459e-08,
+   "networks_present": 0,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 1.357433202408901e-06,
+   "running_share": 0.9999998453668469
+  },
+  {
+   "species": "Culiseta pipiens",
+   "group": "marsh",
+   "bite_weight": 0.31,
+   "mean_share": 6.170150920040459e-08,
+   "networks_present": 0,
+   "largest_in": "Indianapolis, Indiana",
+   "largest_share": 1.357433202408901e-06,
+   "running_share": 0.9999999070683562
+  },
+  {
+   "species": "Uranotaenia sp.",
+   "group": "marsh",
+   "bite_weight": 0.0,
+   "mean_share": 3.4875633514140786e-08,
+   "networks_present": 0,
+   "largest_in": "Collier County, Florida",
+   "largest_share": 7.672639373110973e-07,
+   "running_share": 0.9999999419439897
+  },
+  {
+   "species": "Wyeomyia sp.",
+   "group": "other",
+   "bite_weight": 0.0,
+   "mean_share": 2.790050681131263e-08,
+   "networks_present": 0,
+   "largest_in": "Collier County, Florida",
+   "largest_share": 6.138111498488778e-07,
+   "running_share": 0.9999999698444965
+  },
+  {
+   "species": "Aedes pullatus",
+   "group": "snowmelt",
+   "bite_weight": 1.0,
+   "mean_share": 2.380249074023604e-08,
+   "networks_present": 0,
+   "largest_in": "Montana statewide",
+   "largest_share": 5.236547962851929e-07,
+   "running_share": 0.9999999936469872
+  },
+  {
+   "species": "Anopheles georgianus",
+   "group": "marsh",
+   "bite_weight": 0.93,
+   "mean_share": 6.353012792115261e-09,
+   "networks_present": 0,
+   "largest_in": "Manatee County, Florida",
+   "largest_share": 1.3976628142653574e-07,
+   "running_share": 1.0
+  }
+ ]
+}

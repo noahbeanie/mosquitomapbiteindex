@@ -1,0 +1,167 @@
+# Mosquitoes caught landing or biting on a person: the only counts of bites, as opposed to trap catches, used here.
+#
+# wright1966: Aedes vexans taken biting in each 15-minute period of evening sessions at Ames, Iowa (42.0 N),
+#   12 May to 1 September 1965; period 4 begins at sunset. Bar heights read from Figure 2 of Wright RE and
+#   Knight KL 1966, Mosquito News 26(4):565-578 (scan at doi 10.5281/zenodo.15943531, CC BY-NC-SA 3.0).
+#   Read to about one mosquito; they sum to 299 where the paper's table gives 331 for all biting catches.
+#   "suction" is the unbaited suction trap beside the station (Figure 1), a measure of flight.
+# vaidyanathan1997: nightly means over 38 nights, June to September 1994-95, south-eastern Massachusetts (41.9 N).
+#   "human" is one collector from sunset to two hours after; "co2_trap" a flickering light trap with CO2 at a
+#   person's output, 20 m away, run from sunset to after sunrise. From the text and Table 1 of Vaidyanathan R
+#   and Edman JD 1997, J Am Mosq Control Assoc 13(4):345-355 (scan at doi 10.5281/zenodo.16157515, CC BY-NC-SA 3.0).
+# unlu2021: adult Aedes albopictus swept from the air around a standing collector for five minutes (two collectors
+#   a visit in New Jersey, one in Florida) in a shaded spot of a residential yard, in the hour centred on sunrise,
+#   solar noon, sunset and twelve hours after solar noon. Ten yards in Trenton, New Jersey (40.2 N), 25 July to
+#   22 October 2013; six in Edgewater, Florida (29.0 N), from mid-July. "nj_people" and "fl_people" are the totals
+#   in the text (808 and 202 mosquitoes; males are 37 % of the first and 17 % of the second). "nj_people_peak"
+#   (25 July to 19 September) and "nj_people_late" (22 September to 22 October) are the least-square means per
+#   collection of Table 1. "nj_rotator" is a CO2 and lure trap with a rotating set of bottles at two of the Trenton
+#   yards, 3 July to 22 October: least-square means of Table 4 for 05-11 h, 11-17 h, 17-23 h and 23-05 h.
+#   Unlu I et al. 2021, PLoS Negl Trop Dis 15(8):e0009438 (CC BY 4.0).
+# yin2019: female Aedes albopictus coming to a person sitting inside a double net in city parks and yards of
+#   Guangzhou, China (23.2 N), a quarter of an hour in every hour round the clock. "guangzhou_sites_2018" is the
+#   mean of four sites, June and July 2018; "guangzhou_months_2017" is the main site, April to November 2017. Both
+#   are the smoothed mean lines of Figures 4a and 3c (mosquitoes per person-hour), traced from the published
+#   images pixel by pixel against the axis ticks: good to about a tenth. The "_day" and "_night" series are the
+#   exact counts of Additional files 4 and 5 (Tables S2, S3), by month in 2017 and by site in 2018.
+#   Yin Q et al. 2019, Parasites & Vectors 12:474 (CC BY 4.0).
+# uelmen2023: mosquitoes landing on a collector's bare lower leg at 55 sites in the north-western suburbs of
+#   Chicago (42.0 N), in weeks 28 to 38 of 2018 and 2019, collected between 18:00 and 21:30 (and 05:00 to 08:30,
+#   which gave 8 of the 223). "landings" is the count by genus; "peak_minutes_from_sunset" is when the landings
+#   of each kind peaked, as the text gives it (negative is before sunset). From the text, Table 2 and Figure 5 of
+#   Uelmen JA et al. 2023, Parasites & Vectors 16:2 (CC BY 4.0). Thirty-four of the 46 Culex were Cx. salinarius.
+source,series,key,value
+wright1966,biting,1,15
+wright1966,biting,2,8
+wright1966,biting,3,6
+wright1966,biting,4,22
+wright1966,biting,5,58
+wright1966,biting,6,56
+wright1966,biting,7,47
+wright1966,biting,8,29
+wright1966,biting,9,18
+wright1966,biting,10,13
+wright1966,biting,11,15
+wright1966,biting,12,12
+wright1966,suction,1,6
+wright1966,suction,2,8
+wright1966,suction,3,11
+wright1966,suction,4,36
+wright1966,suction,5,41
+wright1966,suction,6,20
+wright1966,suction,7,17
+wright1966,suction,8,12
+wright1966,suction,9,8
+wright1966,suction,10,7
+wright1966,suction,11,7
+wright1966,suction,12,6
+vaidyanathan1997,human,Aedes,92
+vaidyanathan1997,co2_trap,Aedes,45
+vaidyanathan1997,human,Coquillettidia perturbans,26
+vaidyanathan1997,co2_trap,Coquillettidia perturbans,21
+vaidyanathan1997,human,Culex salinarius,8
+vaidyanathan1997,co2_trap,Culex salinarius,5
+unlu2021,nj_people,sunrise,172
+unlu2021,nj_people,noon,374
+unlu2021,nj_people,sunset,156
+unlu2021,nj_people,midnight,106
+unlu2021,nj_people_peak,sunrise,13.48
+unlu2021,nj_people_peak,noon,22.73
+unlu2021,nj_people_peak,sunset,8.07
+unlu2021,nj_people_peak,midnight,8.77
+unlu2021,nj_people_late,sunrise,0.39
+unlu2021,nj_people_late,noon,10.22
+unlu2021,nj_people_late,sunset,3.62
+unlu2021,nj_people_late,midnight,0.1
+unlu2021,fl_people,sunrise,68
+unlu2021,fl_people,noon,55
+unlu2021,fl_people,sunset,48
+unlu2021,fl_people,midnight,31
+unlu2021,nj_rotator,sunrise,21.69
+unlu2021,nj_rotator,noon,247.92
+unlu2021,nj_rotator,sunset,175.64
+unlu2021,nj_rotator,midnight,10.65
+yin2019,guangzhou_sites_2018,0,12.9
+yin2019,guangzhou_sites_2018,1,10.3
+yin2019,guangzhou_sites_2018,2,8.4
+yin2019,guangzhou_sites_2018,3,9.6
+yin2019,guangzhou_sites_2018,4,15.3
+yin2019,guangzhou_sites_2018,5,23.2
+yin2019,guangzhou_sites_2018,6,27.8
+yin2019,guangzhou_sites_2018,7,25.0
+yin2019,guangzhou_sites_2018,8,18.9
+yin2019,guangzhou_sites_2018,9,13.2
+yin2019,guangzhou_sites_2018,10,9.7
+yin2019,guangzhou_sites_2018,11,7.3
+yin2019,guangzhou_sites_2018,12,5.4
+yin2019,guangzhou_sites_2018,13,4.5
+yin2019,guangzhou_sites_2018,14,5.1
+yin2019,guangzhou_sites_2018,15,9.6
+yin2019,guangzhou_sites_2018,16,17.8
+yin2019,guangzhou_sites_2018,17,24.1
+yin2019,guangzhou_sites_2018,18,23.2
+yin2019,guangzhou_sites_2018,19,17.9
+yin2019,guangzhou_sites_2018,20,11.7
+yin2019,guangzhou_sites_2018,21,7.9
+yin2019,guangzhou_sites_2018,22,5.7
+yin2019,guangzhou_sites_2018,23,5.2
+yin2019,guangzhou_months_2017,0,4.9
+yin2019,guangzhou_months_2017,1,4.8
+yin2019,guangzhou_months_2017,2,4.4
+yin2019,guangzhou_months_2017,3,4.2
+yin2019,guangzhou_months_2017,4,4.1
+yin2019,guangzhou_months_2017,5,4.3
+yin2019,guangzhou_months_2017,6,5.1
+yin2019,guangzhou_months_2017,7,6.2
+yin2019,guangzhou_months_2017,8,5.6
+yin2019,guangzhou_months_2017,9,4.7
+yin2019,guangzhou_months_2017,10,4.4
+yin2019,guangzhou_months_2017,11,4.2
+yin2019,guangzhou_months_2017,12,4.5
+yin2019,guangzhou_months_2017,13,5.2
+yin2019,guangzhou_months_2017,14,6.1
+yin2019,guangzhou_months_2017,15,8.3
+yin2019,guangzhou_months_2017,16,11.7
+yin2019,guangzhou_months_2017,17,14.4
+yin2019,guangzhou_months_2017,18,12.9
+yin2019,guangzhou_months_2017,19,8.5
+yin2019,guangzhou_months_2017,20,4.4
+yin2019,guangzhou_months_2017,21,2.6
+yin2019,guangzhou_months_2017,22,2.3
+yin2019,guangzhou_months_2017,23,2.3
+yin2019,guangzhou_2017_day,4,45
+yin2019,guangzhou_2017_day,5,180
+yin2019,guangzhou_2017_day,6,220
+yin2019,guangzhou_2017_day,7,118
+yin2019,guangzhou_2017_day,8,28
+yin2019,guangzhou_2017_day,9,44
+yin2019,guangzhou_2017_day,10,60
+yin2019,guangzhou_2017_day,11,12
+yin2019,guangzhou_2017_night,4,10
+yin2019,guangzhou_2017_night,5,61
+yin2019,guangzhou_2017_night,6,92
+yin2019,guangzhou_2017_night,7,33
+yin2019,guangzhou_2017_night,8,31
+yin2019,guangzhou_2017_night,9,24
+yin2019,guangzhou_2017_night,10,41
+yin2019,guangzhou_2017_night,11,9
+yin2019,guangzhou_2018_day,main,487
+yin2019,guangzhou_2018_day,a,543
+yin2019,guangzhou_2018_day,b,160
+yin2019,guangzhou_2018_day,c,152
+yin2019,guangzhou_2018_night,main,108
+yin2019,guangzhou_2018_night,a,233
+yin2019,guangzhou_2018_night,b,144
+yin2019,guangzhou_2018_night,c,115
+uelmen2023,landings,Aedes,124
+uelmen2023,landings,Culex,46
+uelmen2023,landings,Anopheles,44
+uelmen2023,landings,Coquillettidia,8
+uelmen2023,landings,Psorophora,1
+uelmen2023,peak_minutes_from_sunset,Aedes,-30
+uelmen2023,peak_minutes_from_sunset,Psorophora,-120
+uelmen2023,peak_minutes_from_sunset,Culex,70
+uelmen2023,peak_minutes_from_sunset,Anopheles,70
+uelmen2023,peak_minutes_from_sunset,Aedes vexans,50
+uelmen2023,peak_minutes_from_sunset,Culex restuans,250
+uelmen2023,peak_minutes_from_sunset,Psorophora ferox,-120

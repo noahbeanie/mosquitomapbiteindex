@@ -1,0 +1,529 @@
+{
+ "sites": [
+  {
+   "site": "ABBY",
+   "latitude": 45.7568,
+   "floodwater_catch": 0.0002081081081081081,
+   "floodwater_model": 0.004175422560268368,
+   "culex_catch": 0.02745540540540541,
+   "culex_model": 0.058181232786653436,
+   "total_catch": 0.027663513513513517,
+   "total_model": 0.02182482937142263
+  },
+  {
+   "site": "BARR",
+   "latitude": 71.2562,
+   "floodwater_catch": 8.019049999999998,
+   "floodwater_model": 0.0,
+   "culex_catch": 0.0,
+   "culex_model": 0.00018004075294667844,
+   "total_catch": 8.019049999999998,
+   "total_model": 6.301426353133745e-05
+  },
+  {
+   "site": "BART",
+   "latitude": 44.0579,
+   "floodwater_catch": 1.5567075,
+   "floodwater_model": 0.019197671480151574,
+   "culex_catch": 0.09527999999999999,
+   "culex_model": 0.16423878298026076,
+   "total_catch": 1.6519875,
+   "total_model": 0.06420275906114431
+  },
+  {
+   "site": "BLAN",
+   "latitude": 39.0874,
+   "floodwater_catch": 0.8458592920353982,
+   "floodwater_model": 0.023284380116143005,
+   "culex_catch": 0.07957079646017698,
+   "culex_model": 0.10619172568227687,
+   "total_catch": 0.9254300884955752,
+   "total_model": 0.04531663702944696
+  },
+  {
+   "site": "BONA",
+   "latitude": 65.1676,
+   "floodwater_catch": 24.487060747663552,
+   "floodwater_model": 0.00270527483484121,
+   "culex_catch": 3.7718112149532703,
+   "culex_model": 0.03396461337213191,
+   "total_catch": 28.258871962616823,
+   "total_model": 0.012834460872440593
+  },
+  {
+   "site": "CLBJ",
+   "latitude": 33.3851,
+   "floodwater_catch": 1.7034879310344828,
+   "floodwater_model": 0.03158330292496071,
+   "culex_catch": 0.9521237068965518,
+   "culex_model": 0.10051018114739671,
+   "total_catch": 2.6556116379310346,
+   "total_model": 0.0462327194253251
+  },
+  {
+   "site": "CPER",
+   "latitude": 40.8358,
+   "floodwater_catch": 1.349627125506073,
+   "floodwater_model": 0.006114234581363128,
+   "culex_catch": 0.23036437246963562,
+   "culex_model": 0.042489256264255995,
+   "total_catch": 1.5799914979757086,
+   "total_model": 0.017011221795966692
+  },
+  {
+   "site": "DCFS",
+   "latitude": 47.1481,
+   "floodwater_catch": 14.39513469387755,
+   "floodwater_model": 0.012789416436965191,
+   "culex_catch": 6.0374285714285705,
+   "culex_model": 0.07661017036418265,
+   "total_catch": 20.432563265306122,
+   "total_model": 0.03128985538040174
+  },
+  {
+   "site": "DEJU",
+   "latitude": 63.8872,
+   "floodwater_catch": 4.7069222222222225,
+   "floodwater_model": 0.0032517291686006648,
+   "culex_catch": 0.7347962962962962,
+   "culex_model": 0.03483018289952736,
+   "total_catch": 5.441718518518519,
+   "total_model": 0.013328669223844807
+  },
+  {
+   "site": "DELA",
+   "latitude": 32.5345,
+   "floodwater_catch": 13.884716806722691,
+   "floodwater_model": 0.03884173708762323,
+   "culex_catch": 11.64668991596639,
+   "culex_model": 0.15644035494441413,
+   "total_catch": 25.53140672268908,
+   "total_model": 0.06834873221121307
+  },
+  {
+   "site": "DSNY",
+   "latitude": 28.0773,
+   "floodwater_catch": 17.64800888888889,
+   "floodwater_model": 0.07453925996421862,
+   "culex_catch": 87.06142148148147,
+   "culex_model": 0.29640298921327124,
+   "total_catch": 104.70943037037037,
+   "total_model": 0.12982978721212146
+  },
+  {
+   "site": "GRSM",
+   "latitude": 35.6808,
+   "floodwater_catch": 0.009044329896907215,
+   "floodwater_model": 0.021773871996427784,
+   "culex_catch": 0.025248453608247422,
+   "culex_model": 0.1589746532436257,
+   "total_catch": 0.034292783505154634,
+   "total_model": 0.06326198383401871
+  },
+  {
+   "site": "GUAN",
+   "latitude": 17.9693,
+   "floodwater_catch": 1.6886909465020576,
+   "floodwater_model": 0.03557723116741911,
+   "culex_catch": 0.9173728395061728,
+   "culex_model": 0.146443261322414,
+   "total_catch": 2.6060637860082303,
+   "total_model": 0.06370717237144158
+  },
+  {
+   "site": "HARV",
+   "latitude": 42.4467,
+   "floodwater_catch": 1.123965296803653,
+   "floodwater_model": 0.0181479919283759,
+   "culex_catch": 11.674557534246574,
+   "culex_model": 0.10696932566107455,
+   "total_catch": 12.798522831050228,
+   "total_model": 0.043791061156307654
+  },
+  {
+   "site": "HEAL",
+   "latitude": 63.8786,
+   "floodwater_catch": 7.665836111111111,
+   "floodwater_model": 0.0017086928993339154,
+   "culex_catch": 1.1622708333333334,
+   "culex_model": 0.02209995072386494,
+   "total_catch": 8.828106944444444,
+   "total_model": 0.008333025268119599
+  },
+  {
+   "site": "JERC",
+   "latitude": 31.1914,
+   "floodwater_catch": 5.282393984962406,
+   "floodwater_model": 0.03499321693023079,
+   "culex_catch": 0.7570654135338346,
+   "culex_model": 0.13886949309478172,
+   "total_catch": 6.03945939849624,
+   "total_model": 0.060851948508754375
+  },
+  {
+   "site": "JORN",
+   "latitude": 32.6029,
+   "floodwater_catch": 0.4369363636363637,
+   "floodwater_model": 0.011438011883250054,
+   "culex_catch": 0.015506060606060607,
+   "culex_model": 0.05230174219990212,
+   "total_catch": 0.4524424242424243,
+   "total_model": 0.02230891392910326
+  },
+  {
+   "site": "KONA",
+   "latitude": 39.1711,
+   "floodwater_catch": 4.941801639344263,
+   "floodwater_model": 0.03936820101809904,
+   "culex_catch": 1.9192327868852461,
+   "culex_model": 0.11886411653240962,
+   "total_catch": 6.861034426229509,
+   "total_model": 0.055381311142678025
+  },
+  {
+   "site": "KONZ",
+   "latitude": 39.0863,
+   "floodwater_catch": 0.42879568627450976,
+   "floodwater_model": 0.021410032132007772,
+   "culex_catch": 0.2887356862745098,
+   "culex_model": 0.08034172744832406,
+   "total_catch": 0.7175313725490196,
+   "total_model": 0.035613115853116134
+  },
+  {
+   "site": "LAJA",
+   "latitude": 18.0273,
+   "floodwater_catch": 0.7243508333333334,
+   "floodwater_model": 0.03760709488618719,
+   "culex_catch": 1.9735033333333334,
+   "culex_model": 0.1527956936728708,
+   "total_catch": 2.6978541666666667,
+   "total_model": 0.06664097599567029
+  },
+  {
+   "site": "LENO",
+   "latitude": 31.8166,
+   "floodwater_catch": 2.900376470588235,
+   "floodwater_model": 0.04261383108342265,
+   "culex_catch": 41.6536656862745,
+   "culex_model": 0.17503543557234752,
+   "total_catch": 44.554042156862735,
+   "total_model": 0.07617724332951956
+  },
+  {
+   "site": "MLBS",
+   "latitude": 37.4268,
+   "floodwater_catch": 0.030278571428571426,
+   "floodwater_model": 0.013909221364061293,
+   "culex_catch": 0.0166,
+   "culex_model": 0.09458392865484268,
+   "total_catch": 0.04687857142857142,
+   "total_model": 0.03797260250661639
+  },
+  {
+   "site": "MOAB",
+   "latitude": 38.2493,
+   "floodwater_catch": 0.6581342465753424,
+   "floodwater_model": 0.009492402736496604,
+   "culex_catch": 0.2690479452054794,
+   "culex_model": 0.06056399381202815,
+   "total_catch": 0.9271821917808218,
+   "total_model": 0.024519738791983662
+  },
+  {
+   "site": "NIWO",
+   "latitude": 40.0422,
+   "floodwater_catch": 2.392394623655914,
+   "floodwater_model": 6.150044253179984e-05,
+   "culex_catch": 0.111047311827957,
+   "culex_model": 0.009712310443113287,
+   "total_catch": 2.503441935483871,
+   "total_model": 0.0034208338099757803
+  },
+  {
+   "site": "NOGP",
+   "latitude": 46.7862,
+   "floodwater_catch": 5.852177464788731,
+   "floodwater_model": 0.011218966581160278,
+   "culex_catch": 0.9454535211267606,
+   "culex_model": 0.07265730113106858,
+   "total_catch": 6.797630985915492,
+   "total_model": 0.029356693699280095
+  },
+  {
+   "site": "OAES",
+   "latitude": 35.406,
+   "floodwater_catch": 2.0117098214285716,
+   "floodwater_model": 0.02222729248106698,
+   "culex_catch": 0.9952250000000001,
+   "culex_model": 0.07450510722533395,
+   "total_catch": 3.0069348214285716,
+   "total_model": 0.03385633989724032
+  },
+  {
+   "site": "ONAQ",
+   "latitude": 40.1843,
+   "floodwater_catch": 1.000904326923077,
+   "floodwater_model": 0.007197470564913332,
+   "culex_catch": 0.06179086538461538,
+   "culex_model": 0.0460657694139914,
+   "total_catch": 1.0626951923076924,
+   "total_model": 0.018642133992616657
+  },
+  {
+   "site": "ORNL",
+   "latitude": 35.9428,
+   "floodwater_catch": 0.061692682926829265,
+   "floodwater_model": 0.025143091592170395,
+   "culex_catch": 0.33992961672473865,
+   "culex_model": 0.134004169128684,
+   "total_catch": 0.4016222996515679,
+   "total_model": 0.05570154125229903
+  },
+  {
+   "site": "OSBS",
+   "latitude": 29.6959,
+   "floodwater_catch": 0.9917591549295773,
+   "floodwater_model": 0.05239145421875499,
+   "culex_catch": 23.901999999999997,
+   "culex_model": 0.18096260053454757,
+   "total_catch": 24.893759154929576,
+   "total_model": 0.08167391916365589
+  },
+  {
+   "site": "PUUM",
+   "latitude": 19.5636,
+   "floodwater_catch": 9.866666666666668e-05,
+   "floodwater_model": 0.014173379229159693,
+   "culex_catch": 0.012681333333333334,
+   "culex_model": 0.1901974434755028,
+   "total_catch": 0.012780000000000001,
+   "total_model": 0.07152978794663187
+  },
+  {
+   "site": "RMNP",
+   "latitude": 40.1793,
+   "floodwater_catch": 0.07279545454545454,
+   "floodwater_model": 0.0024175368349976666,
+   "culex_catch": 0.05354772727272727,
+   "culex_model": 0.045466515623420016,
+   "total_catch": 0.1263431818181818,
+   "total_model": 0.01675941836044619
+  },
+  {
+   "site": "SCBI",
+   "latitude": 38.8879,
+   "floodwater_catch": 0.022951632047477747,
+   "floodwater_model": 0.021013736956967153,
+   "culex_catch": 0.032875370919881304,
+   "culex_model": 0.08755530199011467,
+   "total_catch": 0.055827002967359055,
+   "total_model": 0.037999163631478636
+  },
+  {
+   "site": "SERC",
+   "latitude": 38.8831,
+   "floodwater_catch": 1.0748225225225223,
+   "floodwater_model": 0.047354934472406914,
+   "culex_catch": 3.986274774774774,
+   "culex_model": 0.19166009916723387,
+   "total_catch": 5.061097297297296,
+   "total_model": 0.08365526177387426
+  },
+  {
+   "site": "SJER",
+   "latitude": 37.0939,
+   "floodwater_catch": 0.0007516129032258063,
+   "floodwater_model": 0.007364607901244523,
+   "culex_catch": 0.1310510752688172,
+   "culex_model": 0.055973074251319255,
+   "total_catch": 0.13180268817204302,
+   "total_model": 0.022168188753397322
+  },
+  {
+   "site": "SOAP",
+   "latitude": 37.0318,
+   "floodwater_catch": 0.009085714285714287,
+   "floodwater_model": 0.00986187462288519,
+   "culex_catch": 0.07685714285714286,
+   "culex_model": 0.07879952596424997,
+   "total_catch": 0.08594285714285715,
+   "total_model": 0.0310314902054973
+  },
+  {
+   "site": "SRER",
+   "latitude": 31.8395,
+   "floodwater_catch": 0.5224065040650406,
+   "floodwater_model": 0.019568378641268883,
+   "culex_catch": 0.057885772357723575,
+   "culex_model": 0.07851218284387151,
+   "total_catch": 0.5802922764227643,
+   "total_model": 0.03432819651979914
+  },
+  {
+   "site": "STEI",
+   "latitude": 45.8018,
+   "floodwater_catch": 51.761971232876704,
+   "floodwater_model": 0.014887876389022172,
+   "culex_catch": 77.68507671232877,
+   "culex_model": 0.1080478236059727,
+   "total_catch": 129.44704794520547,
+   "total_model": 0.043027494998248206
+  },
+  {
+   "site": "STER",
+   "latitude": 40.4742,
+   "floodwater_catch": 0.7721381578947368,
+   "floodwater_model": 0.013460430827186351,
+   "culex_catch": 1.0566684210526316,
+   "culex_model": 0.0768629659248248,
+   "total_catch": 1.8288065789473684,
+   "total_model": 0.031613188863203905
+  },
+  {
+   "site": "TALL",
+   "latitude": 32.9151,
+   "floodwater_catch": 0.48289190140845073,
+   "floodwater_model": 0.035403349656558794,
+   "culex_catch": 0.530925704225352,
+   "culex_model": 0.15498569031687875,
+   "total_catch": 1.0138176056338026,
+   "total_model": 0.06663616399070314
+  },
+  {
+   "site": "TOOL",
+   "latitude": 68.6292,
+   "floodwater_catch": 65.18357721518987,
+   "floodwater_model": 0.00038657713591373126,
+   "culex_catch": 0.012354430379746836,
+   "culex_model": 0.010023477867139873,
+   "total_catch": 65.19593164556962,
+   "total_model": 0.0036435192510687613
+  },
+  {
+   "site": "TREE",
+   "latitude": 45.4926,
+   "floodwater_catch": 11.6175,
+   "floodwater_model": 0.01871839230545223,
+   "culex_catch": 16.143370666666666,
+   "culex_model": 0.1081015326786445,
+   "total_catch": 27.760870666666666,
+   "total_model": 0.04438697374443386
+  },
+  {
+   "site": "UKFS",
+   "latitude": 39.0446,
+   "floodwater_catch": 2.941034523809524,
+   "floodwater_model": 0.04504235236396935,
+   "culex_catch": 1.035775,
+   "culex_model": 0.15847952290292366,
+   "total_catch": 3.976809523809524,
+   "total_model": 0.07123265634341255
+  },
+  {
+   "site": "UNDE",
+   "latitude": 46.236,
+   "floodwater_catch": 60.966908900523556,
+   "floodwater_model": 0.009953551139772594,
+   "culex_catch": 44.91308481675392,
+   "culex_model": 0.0807300189493971,
+   "total_catch": 105.87999371727747,
+   "total_model": 0.03173924953120939
+  },
+  {
+   "site": "WOOD",
+   "latitude": 47.1369,
+   "floodwater_catch": 21.161724999999997,
+   "floodwater_model": 0.011155338788228532,
+   "culex_catch": 14.450613829787235,
+   "culex_model": 0.06927791757039271,
+   "total_catch": 35.612338829787234,
+   "total_model": 0.028151639725517433
+  },
+  {
+   "site": "WREF",
+   "latitude": 45.8255,
+   "floodwater_catch": 0.011154545454545457,
+   "floodwater_model": 0.004511072823569986,
+   "culex_catch": 0.018646464646464647,
+   "culex_model": 0.05748648740419251,
+   "total_catch": 0.029801010101010106,
+   "total_model": 0.021699146079716874
+  },
+  {
+   "site": "YELL",
+   "latitude": 44.9419,
+   "floodwater_catch": 1.5308793650793653,
+   "floodwater_model": 0.0004770754384415044,
+   "culex_catch": 0.019707936507936504,
+   "culex_model": 0.015656666204752277,
+   "total_catch": 1.5505873015873017,
+   "total_model": 0.005646809575117823
+  }
+ ],
+ "summary": {
+  "floodwater": {
+   "rank_correlation_across_sites": -0.02312673450508788,
+   "catch_min": 9.866666666666668e-05,
+   "catch_median": 1.4402532452927193,
+   "catch_max": 65.18357721518987
+  },
+  "culex": {
+   "rank_correlation_across_sites": 0.4176996608078939,
+   "catch_min": 0.0,
+   "catch_median": 0.6328610002608241,
+   "catch_max": 87.06142148148147
+  },
+  "total": {
+   "rank_correlation_across_sites": 0.10033919210607462,
+   "catch_min": 0.012780000000000001,
+   "catch_median": 2.6308377119696322,
+   "catch_max": 129.44704794520547
+  },
+  "most": [
+   [
+    "STEI",
+    129.4
+   ],
+   [
+    "UNDE",
+    105.9
+   ],
+   [
+    "DSNY",
+    104.7
+   ],
+   [
+    "TOOL",
+    65.2
+   ],
+   [
+    "LENO",
+    44.6
+   ]
+  ],
+  "fewest": [
+   [
+    "MLBS",
+    0.047
+   ],
+   [
+    "GRSM",
+    0.034
+   ],
+   [
+    "WREF",
+    0.03
+   ],
+   [
+    "ABBY",
+    0.028
+   ],
+   [
+    "PUUM",
+    0.013
+   ]
+  ],
+  "catch_vs_latitude": 0.2795559666975023
+ }
+}

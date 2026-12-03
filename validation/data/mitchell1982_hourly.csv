@@ -1,0 +1,34 @@
+# Hourly catches in a CO2-baited CDC miniature light trap, Lucas County (Toledo), Ohio, 41.6 N, 1980.
+# Transcribed from Tables 1 and 3 of Mitchell L. 1982, Time-segregated mosquito collections with a CDC
+# miniature light trap, Mosquito News 42(1):12-18 (scan at doi 10.5281/zenodo.16700154, CC BY-NC-SA 3.0).
+# Column totals match the paper's. Clock is Eastern Standard Time: the paper's sunsets (19:50 on 19 May,
+# 20:15 on 1 July, 18:40 on 21 September) fit that and not daylight time.
+# woodland: Oak Openings, ground level, 19 May to 21 September. tower: urban woodland, 5 ft, 26 June to 16 September.
+# nights = trap-nights behind each hour's total.
+series,hour_start,nights,Aedes canadensis,Aedes stimulans,Aedes sticticus,Aedes vexans,Aedes trivittatus,Culex pipiens
+woodland,18,16,89,34,88,16,12,
+woodland,19,21,116,24,120,5,88,
+woodland,20,21,113,16,75,15,119,
+woodland,21,21,75,23,46,116,183,
+woodland,22,21,19,3,8,108,63,
+woodland,23,21,16,8,11,77,45,
+woodland,0,21,14,0,8,80,33,
+woodland,1,21,6,7,4,78,22,
+woodland,2,21,7,4,4,91,26,
+woodland,3,21,2,4,5,80,15,
+woodland,4,21,0,0,5,155,21,
+woodland,5,21,3,1,5,138,23,
+woodland,6,5,0,0,0,81,26,
+tower,19,12,,,,,,2
+tower,20,21,,,,,,0
+tower,21,21,,,,,,5
+tower,22,21,,,,,,15
+tower,23,21,,,,,,23
+tower,0,21,,,,,,36
+tower,1,21,,,,,,27
+tower,2,21,,,,,,15
+tower,3,21,,,,,,17
+tower,4,21,,,,,,20
+tower,5,21,,,,,,17
+tower,6,21,,,,,,7
+tower,7,9,,,,,,1

@@ -1,0 +1,101 @@
+{
+ "districts": {
+  "Orange County (Orlando)": {
+   "nights": 127,
+   "years": "2015-2017",
+   "guilds": {
+    "floodwater": {
+     "mean_per_trap_night": 5.908554699893283,
+     "timing": 0.5891560031376195,
+     "temperature_alone": 0.32550081632661165,
+     "beyond_the_calendar": 0.6875482726228996,
+     "level_doublings": 2.8084519421813656
+    },
+    "marsh": {
+     "mean_per_trap_night": 14.031097343601282,
+     "timing": 0.38680477861490437,
+     "temperature_alone": 0.18751830895342883,
+     "beyond_the_calendar": 0.3989353929652438,
+     "level_doublings": 3.2736837305350592
+    },
+    "culex": {
+     "mean_per_trap_night": 7.360015690346399,
+     "timing": 0.5436250707062863,
+     "temperature_alone": 0.270831199416934,
+     "beyond_the_calendar": 0.6495564137355183,
+     "level_doublings": 3.465532201152217
+    }
+   },
+   "between_traps": {
+    "sites": 15,
+    "p10": 6.72103937007874,
+    "p90": 63.84783521259841
+   }
+  },
+  "Manatee County (Bradenton)": {
+   "nights": 427,
+   "years": "2014-2016",
+   "guilds": {
+    "floodwater": {
+     "mean_per_trap_night": 352.617769522899,
+     "timing": 0.32412226431851604,
+     "temperature_alone": 0.4495141336629673,
+     "beyond_the_calendar": -0.026434975188816094,
+     "level_doublings": -3.111578852115288
+    },
+    "marsh": {
+     "mean_per_trap_night": 59.47156698548967,
+     "timing": 0.42997558354194293,
+     "temperature_alone": -0.19571182500450343,
+     "beyond_the_calendar": 0.43755134467906937,
+     "level_doublings": -0.4587420774187407
+    },
+    "culex": {
+     "mean_per_trap_night": 275.8241356531746,
+     "timing": 0.5352457014854993,
+     "temperature_alone": -0.1587720510375233,
+     "beyond_the_calendar": 0.4495700922525386,
+     "level_doublings": -1.977782646073819
+    }
+   },
+   "between_traps": {
+    "sites": 56,
+    "p10": 41.04186444371799,
+    "p90": 983.6628482162723
+   }
+  }
+ },
+ "container": {
+  "hand-built chain": {
+   "timing": 0.5895663433703598,
+   "beyond_the_calendar": 0.2137652434792648
+  },
+  "the same, tiger's temperature curve": {
+   "timing": 0.5835064186705048,
+   "beyond_the_calendar": 0.3120021144670866
+  },
+  "temperature alone": {
+   "timing": 0.6707838200626488,
+   "beyond_the_calendar": -0.27145392098479576
+  },
+  "learned from European ovitraps": {
+   "timing": 0.5645262206113919,
+   "beyond_the_calendar": 0.31826933990289685
+  },
+  "nights": 89
+ },
+ "scorecard": {
+  "Florida districts / timing, median over guilds and districts": [
+   0.4826106425137211,
+   true
+  ],
+  "Florida districts / level error, doublings (median)": [
+   2.960015397148327,
+   false
+  ],
+  "St Augustine container Aedes / timing": [
+   0.5895663433703598,
+   true
+  ]
+ }
+}

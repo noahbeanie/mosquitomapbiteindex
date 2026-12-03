@@ -1,0 +1,142 @@
+{
+ "site_nights": 6078,
+ "sites": 46,
+ "scores": {
+  "packaged inputs": {
+   "floodwater": {
+    "within_site": 0.6474629759529873,
+    "warm_season": 0.4340219143286434,
+    "between_sites": 0.782509482625581
+   },
+   "snowmelt": {
+    "within_site": 0.7015348369457903,
+    "warm_season": 0.6283783506414031,
+    "between_sites": 0.8024899603332905
+   },
+   "culex": {
+    "within_site": 0.7127074095496236,
+    "warm_season": 0.3799252753467527,
+    "between_sites": 0.71495528831329
+   }
+  },
+  "+ humidity": {
+   "floodwater": {
+    "within_site": 0.6382321301462607,
+    "warm_season": 0.46908647290098837,
+    "between_sites": 0.786518240220999
+   },
+   "snowmelt": {
+    "within_site": 0.680404353777816,
+    "warm_season": 0.6109822540032191,
+    "between_sites": 0.8045975347695126
+   },
+   "culex": {
+    "within_site": 0.7100318372215709,
+    "warm_season": 0.38853551511779355,
+    "between_sites": 0.7012642614862782
+   }
+  },
+  "+ wind": {
+   "floodwater": {
+    "within_site": 0.6644019572017964,
+    "warm_season": 0.43908095342305864,
+    "between_sites": 0.7852847763454857
+   },
+   "snowmelt": {
+    "within_site": 0.7066031216554596,
+    "warm_season": 0.6316601168935733,
+    "between_sites": 0.8168090690029173
+   },
+   "culex": {
+    "within_site": 0.7232923946446309,
+    "warm_season": 0.4022779359677755,
+    "between_sites": 0.7230958988590811
+   }
+  },
+  "+ sunshine and cloud": {
+   "floodwater": {
+    "within_site": 0.6418316578275026,
+    "warm_season": 0.41063897081642037,
+    "between_sites": 0.7855314691205884
+   },
+   "snowmelt": {
+    "within_site": 0.6985723818305953,
+    "warm_season": 0.6174031525038293,
+    "between_sites": 0.8043495848358392
+   },
+   "culex": {
+    "within_site": 0.7268945360655181,
+    "warm_season": 0.4109938190152093,
+    "between_sites": 0.714831945729263
+   }
+  },
+  "+ soil moisture": {
+   "floodwater": {
+    "within_site": 0.6461539339773836,
+    "warm_season": 0.3941371480459991,
+    "between_sites": 0.8129760403507573
+   },
+   "snowmelt": {
+    "within_site": 0.6872010865053588,
+    "warm_season": 0.6170424967581648,
+    "between_sites": 0.7890386764315196
+   },
+   "culex": {
+    "within_site": 0.7032065092716357,
+    "warm_season": 0.42057273492078534,
+    "between_sites": 0.6932469935245142
+   }
+  },
+  "+ soil temperature": {
+   "floodwater": {
+    "within_site": 0.6569161236828206,
+    "warm_season": 0.45367148948824026,
+    "between_sites": 0.7830645413695619
+   },
+   "snowmelt": {
+    "within_site": 0.6938011158220208,
+    "warm_season": 0.611381556420934,
+    "between_sites": 0.7950514623230945
+   },
+   "culex": {
+    "within_site": 0.7243731356143559,
+    "warm_season": 0.3976324039251062,
+    "between_sites": 0.721245760098674
+   }
+  },
+  "+ humidity, wind and sunshine": {
+   "floodwater": {
+    "within_site": 0.6400981886583399,
+    "warm_season": 0.4525547659041983,
+    "between_sites": 0.7685096676385059
+   },
+   "snowmelt": {
+    "within_site": 0.6754935646598828,
+    "warm_season": 0.6111674087818513,
+    "between_sites": 0.8482987105794129
+   },
+   "culex": {
+    "within_site": 0.6965468105919672,
+    "warm_season": 0.4021144132939583,
+    "between_sites": 0.7277829170521122
+   }
+  },
+  "+ all of them": {
+   "floodwater": {
+    "within_site": 0.6636866288083012,
+    "warm_season": 0.4449909093482056,
+    "between_sites": 0.8097690342744229
+   },
+   "snowmelt": {
+    "within_site": 0.7064346888929998,
+    "warm_season": 0.6063797660723381,
+    "between_sites": 0.8141436072159305
+   },
+   "culex": {
+    "within_site": 0.7176746150824354,
+    "warm_season": 0.4054634146341463,
+    "between_sites": 0.7087881591119333
+   }
+  }
+ }
+}

@@ -1,0 +1,333 @@
+dataset,network,years,methods,latitude,longitude,collections,rows
+709,"Ada County (Boise), Idaho",2007,"EVS trap catch  (attractants:  carbon dioxide,visible light )",43.607,-116.334,602,4816
+708,"Ada County (Boise), Idaho",2008,"EVS trap catch  (attractants:  carbon dioxide,visible light )",43.619,-116.342,692,5536
+798,"Ada County (Boise), Idaho",2009,"EVS trap catch  (attractants:  carbon dioxide ); EVS trap catch  (attractants:  carbon dioxide,visible light )",43.614,-116.35,831,10803
+799,"Ada County (Boise), Idaho",2010,"EVS trap catch  (attractants:  carbon dioxide,visible light )",43.61,-116.353,798,6384
+800,"Ada County (Boise), Idaho",2011,"EVS trap catch  (attractants:  carbon dioxide ); EVS trap catch  (attractants:  carbon dioxide,visible light )",43.624,-116.335,1064,12768
+801,"Ada County (Boise), Idaho",2012,"EVS trap catch  (attractants:  carbon dioxide ); EVS trap catch  (attractants:  carbon dioxide,visible light )",43.631,-116.33,1482,19266
+802,"Ada County (Boise), Idaho",2013,"EVS trap catch  (attractants:  carbon dioxide ); EVS trap catch  (attractants:  carbon dioxide,visible light ); EVS trap catch  (attractants:  visible light )",43.642,-116.341,1819,21828
+803,"Ada County (Boise), Idaho",2014,"EVS trap catch  (attractants:  carbon dioxide ); EVS trap catch  (attractants:  carbon dioxide,octenol,visible light ); EVS trap catch  (attractants:  carbon dioxide,visible light ); EVS trap catch  (attractants:  visible light )",43.639,-116.352,1488,17856
+752,"Ada County (Boise), Idaho",2015,"EVS trap catch  (attractants:  carbon dioxide,visible light )",43.642,-116.358,1625,22750
+753,"Ada County (Boise), Idaho",2016,"EVS trap catch  (attractants:  carbon dioxide,visible light )",43.636,-116.356,1750,28000
+748,"Ada County (Boise), Idaho",2017,"EVS trap catch  (attractants:  carbon dioxide,visible light )",43.632,-116.35,1859,55800
+796,"Ada County (Boise), Idaho",2017,"EVS trap catch  (attractants:  carbon dioxide,visible light )",43.633,-116.349,1623,21099
+749,"Ada County (Boise), Idaho",2018,"EVS trap catch  (attractants:  carbon dioxide,visible light ); gravid trap catch",43.624,-116.35,2283,68550
+797,"Ada County (Boise), Idaho",2019,"BG-Sentinel trap  (attractants:  carbon dioxide,visible light ); EVS trap catch  (attractants:  carbon dioxide,visible light )",43.63,-116.347,1375,16512
+757,"Ada County (Boise), Idaho",2020,"EVS trap catch  (attractants:  carbon dioxide,visible light )",43.616,-116.347,1938,50388
+217,"Ada County (Boise), Idaho",2021 2022 2023,EVS co2;light; GRAVID co2;light,43.635,-115.489,5244,12900
+218,"Collier County, Florida",2016 2017 2018 2019 2010 2011 2012 2013 2014 2015,BG-SENT bg-lure;co2; CDCLIGHT co2;light; NJLT octenol,26.23,-81.62,40836,69739
+825,"Columbus, Ohio",2007,"CDC gravid trap  (attractants:  hay or grass infusion ); CDC light trap  (attractants:  carbon dioxide,visible light )",39.962,-83.122,48,265
+710,"Columbus, Ohio",2009,"CDC gravid trap  (attractants:  hay or grass infusion ); CDC gravid trap  (attractants:  organic infusion ); CDC light trap  (attractants:  carbon dioxide,visible light )",40.006,-83.028,874,5528
+721,"Columbus, Ohio",2011,"CDC gravid trap  (attractants:  hay or grass infusion ); CDC light trap  (attractants:  carbon dioxide,visible light )",39.992,-83.032,747,2275
+27017,"Columbus, Ohio",2012,CDC gravid trap  (attractants:  hay or grass infusion ),39.992,-83.036,761,761
+785,"Columbus, Ohio",2013,CDC gravid trap  (attractants:  hay or grass infusion ),39.997,-83.019,853,1704
+27020,"Columbus, Ohio",2014,CDC gravid trap  (attractants:  hay or grass infusion ),40.0,-83.011,955,955
+600,"Columbus, Ohio",2015,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide,octenol ); CDC gravid trap  (attractants:  hay or grass infusion ); CDC light trap  (attractants:  carbon dioxide,visible light )",40.0,-83.013,1200,23708
+27021,"Columbus, Ohio",2016,CDC gravid trap  (attractants:  hay or grass infusion ),39.997,-83.017,981,981
+786,"Columbus, Ohio",2017,CDC gravid trap  (attractants:  hay or grass infusion ),39.999,-83.01,1053,2105
+601,"Columbus, Ohio",2018,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide,octenol ); CDC gravid trap  (attractants:  hay or grass infusion ); CDC light trap  (attractants:  carbon dioxide,visible light )",39.996,-83.001,1236,31695
+780,Fargo-Moorhead,2011,new jersey trap catch  (attractants:  visible light ),46.888,-96.885,2147,30109
+776,Fargo-Moorhead,2012,new jersey trap catch  (attractants:  visible light ),46.898,-96.891,1743,24438
+781,Fargo-Moorhead,2013,new jersey trap catch  (attractants:  visible light ),46.899,-96.895,1812,25449
+782,Fargo-Moorhead,2014,new jersey trap catch  (attractants:  visible light ),46.891,-96.876,2710,37988
+783,Fargo-Moorhead,2015,new jersey trap catch  (attractants:  visible light ),46.888,-96.864,3179,44544
+769,Fargo-Moorhead,2016,new jersey trap catch  (attractants:  visible light ),46.886,-96.864,3039,42731
+453,Fargo-Moorhead,2017,new jersey trap catch  attractants:  visible light,46.891,-96.874,2770,38944
+770,Fargo-Moorhead,2017,new jersey trap catch  (attractants:  visible light ),46.891,-96.874,2770,38944
+621,Florida Keys,1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019,"ABC trap catch  (attractants:  carbon dioxide,visible light )",24.798,-80.881,1569,1569
+887,"Fort Worth, Texas",2015,"BG-Sentinel trap; CDC gravid trap  (attractants:  hay or grass infusion ); CDC light trap  (attractants:  carbon dioxide,visible light ); mosquito magnet pro catch  (attractants:  carbon dioxide,heat ); new jersey trap catch",32.775,-97.254,3972,255358
+620,"Fort Worth, Texas",2017,"BG-Sentinel trap; CDC gravid trap  (attractants:  hay or grass infusion ); baited light trap catch  (attractants:  carbon dioxide,visible light )",32.778,-97.266,6631,27612
+442,"Hernando County, Florida",2014,"CDC light trap  attractants:  carbon dioxide,visible light",28.531,-82.453,627,25709
+663,"Hernando County, Florida",2014,"CDC light trap  (attractants:  carbon dioxide,visible light )",28.531,-82.453,627,25709
+449,"Hernando County, Florida",2015,"CDC light trap  attractants:  carbon dioxide,visible light",28.533,-82.45,464,19033
+664,"Hernando County, Florida",2015,"CDC light trap  (attractants:  carbon dioxide,visible light )",28.533,-82.45,464,19033
+665,"Hernando County, Florida",2016,"CDC light trap  (attractants:  carbon dioxide,visible light )",28.533,-82.45,389,15963
+435,"Hernando County, Florida",2017,"CDC light trap  attractants:  carbon dioxide,visible light",28.527,-82.258,16,656
+445,"Hernando County, Florida",2017,"CDC light trap  attractants:  carbon dioxide,visible light",28.534,-82.454,374,15334
+733,"Hernando County, Florida",2018,"CDC light trap  (attractants:  carbon dioxide,visible light )",28.534,-82.469,361,12996
+734,"Hernando County, Florida",2019,"CDC light trap  (attractants:  carbon dioxide,visible light )",28.525,-82.427,513,18468
+220,"Hernando County, Florida",2021 2022,CDCLIGHT light; GRAVID grass;chickenwaste,28.526,-82.423,1084,5177
+221,"Hernando County, Florida",2023,CDCLIGHT light; GRAVID grass;chickenwaste,28.531,-82.417,538,1924
+777,"Indianapolis, Indiana",2008,new jersey trap catch  (attractants:  visible light ),39.785,-86.122,1502,30043
+778,"Indianapolis, Indiana",2009,new jersey trap catch  (attractants:  visible light ),39.786,-86.137,1701,37423
+560,"Indianapolis, Indiana",2010,new jersey trap catch  attractants:  visible light,39.782,-86.14,1712,41089
+779,"Indianapolis, Indiana",2011,new jersey trap catch  (attractants:  visible light ),39.784,-86.138,1999,45977
+681,"Indianapolis, Indiana",2012,new jersey trap catch  (attractants:  visible light ),39.783,-86.139,2016,46368
+559,"Indianapolis, Indiana",2013,new jersey trap catch  attractants:  visible light,39.782,-86.139,2020,46460
+585,"Indianapolis, Indiana",2014,new jersey trap catch  attractants:  visible light,39.785,-86.137,2080,45760
+586,"Indianapolis, Indiana",2015,new jersey trap catch  attractants:  visible light,39.785,-86.137,2060,47380
+682,"Indianapolis, Indiana",2016,new jersey trap catch  (attractants:  visible light ),39.781,-86.134,1999,61969
+589,"Indianapolis, Indiana",2017,new jersey trap catch  attractants:  visible light,39.785,-86.129,2040,53040
+590,"Indianapolis, Indiana",2018,new jersey trap catch  attractants:  visible light,39.785,-86.129,2040,48960
+623,"Indianapolis, Indiana",2019,new jersey trap catch  (attractants:  visible light ),39.784,-86.129,1758,42193
+596,"Indianapolis, Indiana",2020,new jersey trap catch  (attractants:  visible light ),39.789,-86.128,1462,32164
+27009,"Indianapolis, Indiana",2024 2021 2022 2023,new jersey trap catch  (attractants:  visible light ),39.769,-86.128,5782,16818
+672,Iowa statewide,1969,new jersey trap catch  (attractants:  visible light ),42.0,-93.6,107,10709
+671,Iowa statewide,1970,new jersey trap catch  (attractants:  visible light ),42.0,-93.6,127,12745
+670,Iowa statewide,1975,new jersey trap catch  (attractants:  visible light ),42.0,-93.6,112,11202
+787,Iowa statewide,1976,new jersey trap catch  (attractants:  visible light ),41.96,-92.981,1609,161121
+892,Iowa statewide,1977,new jersey trap catch  (attractants:  visible light ),41.884,-93.102,1751,175222
+866,Iowa statewide,1978,new jersey trap catch  (attractants:  visible light ),41.99,-93.232,1653,165393
+864,Iowa statewide,1979,new jersey trap catch  (attractants:  visible light ),41.973,-93.019,1644,164479
+873,Iowa statewide,1980,new jersey trap catch  (attractants:  visible light ),41.889,-93.495,1917,191703
+666,Iowa statewide,1981,new jersey trap catch  (attractants:  visible light ),41.82,-93.073,1126,112607
+619,Iowa statewide,1982,new jersey trap catch  (attractants:  visible light ),41.823,-92.227,986,98769
+731,Iowa statewide,1983,new jersey trap catch  (attractants:  visible light ),41.897,-92.742,1345,134600
+789,Iowa statewide,1984,new jersey trap catch  (attractants:  visible light ),41.863,-93.05,1549,154900
+617,Iowa statewide,1985,new jersey trap catch  (attractants:  visible light ),41.863,-92.492,921,92103
+641,Iowa statewide,1986,new jersey trap catch  (attractants:  visible light ),41.854,-92.375,1019,101906
+626,Iowa statewide,1987,new jersey trap catch  (attractants:  visible light ),41.826,-92.61,1015,101507
+625,Iowa statewide,1988,new jersey trap catch  (attractants:  visible light ),41.876,-92.575,988,98808
+856,Iowa statewide,1989,new jersey trap catch  (attractants:  visible light ),41.845,-92.376,1195,119604
+686,Iowa statewide,1990,new jersey trap catch  (attractants:  visible light ),41.792,-92.426,1171,117100
+767,Iowa statewide,1991,new jersey trap catch  (attractants:  visible light ),41.843,-92.422,1295,129502
+687,Iowa statewide,1992,new jersey trap catch  (attractants:  visible light ),41.879,-92.646,1176,117601
+854,Iowa statewide,1993,new jersey trap catch  (attractants:  visible light ),41.919,-92.785,1261,126101
+891,Iowa statewide,1994,new jersey trap catch  (attractants:  visible light ),41.992,-92.943,1702,170204
+867,Iowa statewide,1995,new jersey trap catch  (attractants:  visible light ),41.967,-92.732,1660,166015
+788,Iowa statewide,1996,new jersey trap catch  (attractants:  visible light ),41.935,-92.735,1559,155909
+838,Iowa statewide,1997,new jersey trap catch  (attractants:  visible light ),41.996,-92.861,1298,129808
+740,Iowa statewide,1998,new jersey trap catch  (attractants:  visible light ),42.008,-92.69,1331,133112
+810,Iowa statewide,1999,new jersey trap catch  (attractants:  visible light ),41.983,-92.607,1347,134742
+646,Iowa statewide,2000,new jersey trap catch  (attractants:  visible light ),41.957,-92.801,1031,103125
+398,Iowa statewide,2000 1999,Yellow Sticky Trap,42.043,-93.533,93,93
+399,Iowa statewide,2000 1999,Field Sweeps,42.129,-93.377,229,230
+890,Iowa statewide,2001,new jersey trap catch  (attractants:  visible light ),41.877,-93.161,1764,176418
+872,Iowa statewide,2002,new jersey trap catch  (attractants:  visible light ),42.009,-93.026,1971,197143
+27014,Iowa statewide,2003,new jersey trap catch  (attractants:  visible light ),41.953,-92.9,3340,334049
+27016,Iowa statewide,2004,new jersey trap catch  (attractants:  visible light ),42.036,-93.196,3768,376809
+908,Iowa statewide,2005,new jersey trap catch  (attractants:  visible light ),41.973,-93.253,2996,299645
+27015,Iowa statewide,2006,new jersey trap catch  (attractants:  visible light ),41.977,-93.403,4333,433326
+888,Iowa statewide,2007,new jersey trap catch  (attractants:  visible light ),41.885,-92.932,2522,252200
+880,Iowa statewide,2008,new jersey trap catch  (attractants:  visible light ),41.849,-93.076,2125,212503
+881,Iowa statewide,2009,new jersey trap catch  (attractants:  visible light ),41.869,-92.943,2304,230462
+905,Iowa statewide,2010,new jersey trap catch  (attractants:  visible light ),41.876,-92.96,2880,288023
+906,Iowa statewide,2011,new jersey trap catch  (attractants:  visible light ),41.858,-93.207,2830,283052
+898,Iowa statewide,2012,new jersey trap catch  (attractants:  visible light ),41.832,-93.575,2581,258100
+27010,Iowa statewide,2013,"CDC gravid trap  (attractants:  hay or grass infusion ); CDC light trap  (attractants:  carbon dioxide,visible light ); new jersey trap catch  (attractants:  visible light )",41.836,-93.576,2864,168238
+27011,Iowa statewide,2014,CDC gravid trap  (attractants:  hay or grass infusion ); new jersey trap catch  (attractants:  visible light ),41.868,-93.621,3171,187340
+901,Iowa statewide,2015,new jersey trap catch  (attractants:  visible light ),41.837,-93.617,2642,264205
+870,Iowa statewide,2016,new jersey trap catch  (attractants:  visible light ),41.781,-93.679,2095,209526
+877,Iowa statewide,2017,new jersey trap catch  (attractants:  visible light ),41.891,-94.052,2187,218706
+443,"Las Vegas, Nevada",2008,catch of live specimens,36.592,-115.008,298,5662
+729,"Las Vegas, Nevada",2008,catch of live specimens,36.592,-115.008,298,5662
+660,"Las Vegas, Nevada",2009,catch of live specimens,36.307,-115.178,555,9990
+444,"Las Vegas, Nevada",2010,catch of live specimens,36.276,-115.075,676,12168
+661,"Las Vegas, Nevada",2010,catch of live specimens,36.276,-115.075,676,12168
+662,"Las Vegas, Nevada",2011,catch of live specimens,36.339,-115.082,537,9666
+728,"Las Vegas, Nevada",2012,catch of live specimens,36.185,-114.973,268,4556
+434,"Las Vegas, Nevada",2013,catch of live specimens,36.259,-114.949,309,5254
+711,"Las Vegas, Nevada",2013,catch of live specimens,36.259,-114.949,309,5254
+441,"Las Vegas, Nevada",2014,BG-Sentinel trap; CDC gravid trap; EVS light trap; trap for emerging adult arthropods,36.245,-115.019,543,10336
+659,"Las Vegas, Nevada",2014,BG-Sentinel trap; CDC gravid trap; EVS light trap; trap for emerging adult arthropods,36.245,-115.019,543,10336
+447,"Las Vegas, Nevada",2015,BG-Sentinel trap; CDC gravid trap; EVS light trap; trap for emerging adult arthropods,36.194,-115.006,616,12260
+658,"Las Vegas, Nevada",2015,BG-Sentinel trap; CDC gravid trap; EVS light trap; trap for emerging adult arthropods,36.194,-115.006,616,12260
+437,"Las Vegas, Nevada",2016,"BG-Sentinel trap; CDC gravid trap; CDC gravid trap,EVS light trap; EVS light trap; trap for emerging adult arthropods; trap or shelter for resting adult arthropods",36.178,-115.079,793,15085
+657,"Las Vegas, Nevada",2016,"BG-Sentinel trap; CDC gravid trap; CDC gravid trap,EVS light trap; EVS light trap; trap for emerging adult arthropods; trap or shelter for resting adult arthropods",36.178,-115.079,793,15085
+676,"Lee County, Florida",2008,"CDC gravid trap  (attractants:  organic infusion ); CDC light trap  (attractants:  carbon dioxide,visible light ); trap containing small non-human animal bait",26.567,-81.853,721,19204
+677,"Lee County, Florida",2009,"CDC gravid trap  (attractants:  organic infusion ); CDC light trap  (attractants:  carbon dioxide,visible light ); trap containing small non-human animal bait",26.569,-81.843,816,21296
+678,"Lee County, Florida",2010,"CDC gravid trap  (attractants:  organic infusion ); CDC light trap  (attractants:  carbon dioxide,visible light ); trap containing small non-human animal bait",26.568,-81.849,822,22303
+805,"Lee County, Florida",2011,"CDC gravid trap  (attractants:  organic infusion ); CDC light trap  (attractants:  carbon dioxide,visible light ); trap containing small non-human animal bait",26.568,-81.852,901,38894
+806,"Lee County, Florida",2012,"CDC gravid trap  (attractants:  organic infusion ); CDC light trap  (attractants:  carbon dioxide,visible light ); trap containing small non-human animal bait",26.57,-81.85,940,25128
+807,"Lee County, Florida",2013,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC gravid trap  (attractants:  organic infusion ); CDC light trap  (attractants:  carbon dioxide,visible light ); collection of arthropods  (attractants:  carbon dioxide,visible light ); trap containing small non-human animal bait",26.571,-81.847,957,26421
+808,"Lee County, Florida",2014,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC gravid trap  (attractants:  organic infusion ); CDC light trap  (attractants:  carbon dioxide,visible light ); collection of arthropods  (attractants:  carbon dioxide,visible light ); trap containing small non-human animal bait",26.573,-81.839,965,27663
+809,"Lee County, Florida",2015,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC gravid trap  (attractants:  organic infusion ); CDC light trap  (attractants:  carbon dioxide,visible light ); collection of arthropods  (attractants:  carbon dioxide,visible light ); trap containing small non-human animal bait",26.577,-81.845,999,25851
+604,"Lee County, Florida",2016,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC gravid trap  (attractants:  organic infusion ); CDC light trap  (attractants:  carbon dioxide,visible light ); trap containing small non-human animal bait",26.576,-81.846,1016,23899
+605,"Lee County, Florida",2017,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC light trap  (attractants:  carbon dioxide,visible light )",26.57,-81.842,1089,22264
+606,"Lee County, Florida",2018,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC light trap  (attractants:  carbon dioxide,visible light )",26.566,-81.84,1088,22259
+27022,"Lee County, Florida",2018 2019 2020 2021 2022 2023 2024,BG (CO2;BG-Lure;Octenol); CDC (light),-81.86,26.515,2614,73192
+655,"Manatee County, Florida",2003,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.518,-82.452,1973,67082
+656,"Manatee County, Florida",2004,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.518,-82.448,1501,51034
+704,"Manatee County, Florida",2005,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.524,-82.443,1880,69560
+705,"Manatee County, Florida",2006,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.542,-82.455,1775,56800
+832,"Manatee County, Florida",2007,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.541,-82.459,2200,74800
+833,"Manatee County, Florida",2008,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.546,-82.455,2068,70313
+746,"Manatee County, Florida",2009,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.537,-82.448,1718,49822
+747,"Manatee County, Florida",2010,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.53,-82.439,2078,78965
+841,"Manatee County, Florida",2011,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.524,-82.436,2225,91228
+790,"Manatee County, Florida",2012,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.52,-82.445,2023,163888
+791,"Manatee County, Florida",2012,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.52,-82.445,2023,163888
+795,"Manatee County, Florida",2012,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.52,-82.445,2023,163888
+811,"Manatee County, Florida",2012,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.52,-82.445,2023,163888
+813,"Manatee County, Florida",2012,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.52,-82.445,2023,163888
+894,"Manatee County, Florida",2013,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.522,-82.446,2411,195317
+874,"Manatee County, Florida",2014,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.527,-82.445,2529,204879
+893,"Manatee County, Florida",2015,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.522,-82.438,2416,195736
+875,"Manatee County, Florida",2016,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.517,-82.433,2456,198968
+698,"Manatee County, Florida",2017,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.507,-82.409,1845,84881
+700,"Manatee County, Florida",2017,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.507,-82.409,1845,84881
+702,"Manatee County, Florida",2017,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.507,-82.409,1845,84881
+699,"Manatee County, Florida",2018,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.506,-82.406,1217,45036
+701,"Manatee County, Florida",2018,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.506,-82.406,1217,45036
+703,"Manatee County, Florida",2018,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.506,-82.406,1217,45036
+651,"Manatee County, Florida",2019,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.51,-82.411,1859,72532
+654,"Manatee County, Florida",2020,"CDC light trap  (attractants:  carbon dioxide,visible light )",27.504,-82.422,2429,116598
+835,Maryland statewide,1999,"CDC light trap  (attractants:  carbon dioxide,visible light ); CDC light trap  (attractants:  visible light )",38.962,-76.826,266,13832
+836,Maryland statewide,2000,"CDC light trap  (attractants:  carbon dioxide,visible light ); CDC light trap  (attractants:  visible light ); gravid trap  (attractants:  organic infusion )",38.971,-76.839,340,21960
+837,Maryland statewide,2001,"CDC light trap  (attractants:  carbon dioxide,visible light ); CDC light trap  (attractants:  visible light ); Fay-Prince trap",38.986,-76.839,138,8004
+741,Maryland statewide,2002,"CDC light trap  (attractants:  carbon dioxide,visible light ); CDC light trap  (attractants:  visible light ); Fay-Prince trap; Fay-Prince trap  (attractants:  carbon dioxide )",38.957,-76.874,368,21344
+595,Maryland statewide,2003,"CDC light trap  (attractants:  carbon dioxide,visible light ); CDC light trap  (attractants:  visible light ); Fay-Prince trap",38.95,-76.855,359,23694
+742,Maryland statewide,2004,"CDC light trap  (attractants:  carbon dioxide,visible light ); Fay-Prince trap",38.933,-76.849,498,29880
+743,Maryland statewide,2005,"CDC light trap  (attractants:  carbon dioxide,visible light ); Fay-Prince trap; gravid trap  (attractants:  organic infusion )",38.935,-76.832,356,22784
+744,Maryland statewide,2006,"BG-Sentinel trap  (attractants:  BG-lure ); BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC light trap  (attractants:  carbon dioxide,visible light ); Fay-Prince trap",38.934,-76.844,500,35000
+745,Maryland statewide,2007,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC light trap  (attractants:  carbon dioxide,visible light ); CDC light trap  (attractants:  visible light ); Fay-Prince trap",38.956,-76.828,434,29512
+858,Maryland statewide,2008,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC light trap  (attractants:  carbon dioxide,visible light ); Fay-Prince trap",38.967,-76.842,435,32264
+859,Maryland statewide,2009,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC light trap  (attractants:  carbon dioxide,visible light ); CDC light trap  (attractants:  visible light )",38.949,-76.84,469,37520
+860,Maryland statewide,2010,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); BG-Sentinel trap  (attractants:  carbon dioxide ); CDC light trap  (attractants:  carbon dioxide,visible light ); CDC light trap  (attractants:  visible light )",38.95,-76.844,466,34558
+861,Maryland statewide,2011,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC light trap  (attractants:  attractant,carbon dioxide,visible light ); CDC light trap  (attractants:  carbon dioxide,visible light )",38.955,-76.836,504,37296
+850,Maryland statewide,2012,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC light trap  (attractants:  carbon dioxide,visible light )",38.961,-76.828,466,31688
+851,Maryland statewide,2013,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC light trap  (attractants:  carbon dioxide,visible light )",38.962,-76.836,475,31350
+852,Maryland statewide,2014,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC light trap  (attractants:  carbon dioxide,visible light )",38.959,-76.824,527,33728
+853,Maryland statewide,2015,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC light trap  (attractants:  carbon dioxide,visible light )",38.948,-76.821,455,32760
+652,Maryland statewide,2016,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC light trap  (attractants:  carbon dioxide,visible light )",38.947,-76.833,555,41070
+725,Maryland statewide,2016,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC light trap  (attractants:  carbon dioxide,visible light )",39.112,-77.005,45,3330
+644,Maryland statewide,2017,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC light trap  (attractants:  carbon dioxide,visible light )",38.936,-76.832,611,46512
+591,Maryland statewide,2018,"BG-Sentinal trap catch  attractants:  BG-lure,carbon dioxide; CDC light trap catch  attractants:  carbon dioxide,visible light",38.954,-76.835,301,7826
+627,Maryland statewide,2018,"BG-Sentinal trap catch  (attractants:  BG-lure,carbon dioxide ); CDC light trap catch  (attractants:  carbon dioxide,visible light )",38.954,-76.835,301,7826
+645,Maryland statewide,2019,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide ); CDC light trap  (attractants:  carbon dioxide,visible light )",38.947,-76.637,755,60560
+612,Maryland statewide,2020,"CDC light trap  (attractants:  carbon dioxide,visible light )",38.93,-76.852,535,46160
+843,Montana statewide,2005,CDC light trap,47.135,-109.991,364,12376
+844,Montana statewide,2006,CDC light trap,47.135,-109.991,364,12376
+609,Montana statewide,2007,CDC light trap,47.382,-111.853,337,12469
+719,Montana statewide,2008,CDC light trap,47.007,-111.407,204,6120
+715,Montana statewide,2010,CDC light trap,47.292,-111.847,165,5115
+610,Montana statewide,2011,CDC light trap,46.96,-111.315,241,7471
+727,Montana statewide,2012,CDC light trap,47.169,-109.552,144,4464
+611,Montana statewide,2013,CDC light trap,46.906,-110.392,276,9384
+707,Montana statewide,2014,CDC light trap,46.547,-111.224,167,6012
+714,Montana statewide,2015,CDC light trap,47.212,-109.833,223,6913
+754,Montana statewide,2016,CDC light trap,47.074,-109.591,283,8490
+831,Montana statewide,2017,CDC light trap,47.406,-108.756,433,12124
+706,Montana statewide,2018,CDC light trap,47.505,-108.459,239,5497
+755,Montana statewide,2019,CDC light trap,47.829,-107.912,80,1600
+735,"Norfolk County, Massachusetts",2019,CDC light trap  (attractants:  carbon dioxide ); gravid trap  (attractants:  hay or grass infusion ),42.156,-71.197,566,30300
+680,"Norfolk County, Massachusetts",2020,CDC light trap; gravid trap  (attractants:  hay or grass infusion ); resting box catch  (attractants:  no attractant used ),42.15,-71.207,687,38016
+628,North Dakota statewide,2005,new jersey trap catch  (attractants:  visible light ),47.433,-99.958,814,7498
+629,North Dakota statewide,2006,new jersey trap catch  (attractants:  visible light ),47.442,-100.078,930,8131
+630,North Dakota statewide,2007,new jersey trap catch  (attractants:  visible light ),47.423,-100.156,827,6260
+631,North Dakota statewide,2008,new jersey trap catch  (attractants:  visible light ),47.456,-100.121,997,6768
+632,North Dakota statewide,2009,new jersey trap catch  (attractants:  visible light ),47.444,-100.087,934,8451
+633,North Dakota statewide,2010,new jersey trap catch  (attractants:  visible light ),47.458,-100.122,874,8194
+634,North Dakota statewide,2011,new jersey trap catch  (attractants:  visible light ),47.433,-99.846,749,6908
+720,North Dakota statewide,2012,new jersey trap catch  (attractants:  visible light ),47.452,-99.668,752,6008
+828,North Dakota statewide,2013,new jersey trap catch  (attractants:  visible light ),47.451,-99.889,741,6556
+830,North Dakota statewide,2014,new jersey trap catch  (attractants:  visible light ),47.509,-99.969,693,6216
+713,North Dakota statewide,2015,new jersey trap catch  (attractants:  visible light ),47.453,-99.662,680,4639
+717,North Dakota statewide,2016,new jersey trap catch  (attractants:  visible light ),47.5,-99.775,753,5023
+723,North Dakota statewide,2017,new jersey trap catch  (attractants:  visible light ),47.464,-99.53,435,2764
+653,"Orange County, Florida",2012,"CDC light trap  (attractants:  carbon dioxide,visible light )",28.535,-81.346,2744,112504
+736,"Orange County, Florida",2013,"CDC light trap  (attractants:  carbon dioxide,visible light )",28.535,-81.346,1204,49364
+737,"Orange County, Florida",2014,"CDC light trap  (attractants:  carbon dioxide,visible light )",28.535,-81.346,686,28126
+439,"Orange County, Florida",2015,"CDC light trap  attractants:  carbon dioxide,visible light",28.533,-81.358,760,31160
+738,"Orange County, Florida",2015,"CDC light trap  (attractants:  carbon dioxide,visible light )",28.533,-81.358,760,31160
+739,"Orange County, Florida",2016,"CDC light trap  (attractants:  carbon dioxide,visible light )",28.531,-81.364,780,31980
+820,"Orange County, Florida",2017,"CDC light trap  (attractants:  carbon dioxide,visible light )",28.531,-81.366,594,20790
+615,"Orange County, Florida",2019,CDC light trap,28.531,-81.359,2786,97510
+679,"Orange County, Florida",2020,CDC light trap,28.528,-81.362,2570,89950
+636,"Riverside County, California",2014,EVS trap catch  (attractants:  carbon dioxide ); gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ); resting box catch  (attractants:  no attractant used ),33.905,-117.514,967,32224
+637,"Riverside County, California",2015,EVS trap catch  (attractants:  carbon dioxide ); gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ); resting box catch  (attractants:  no attractant used ),33.902,-117.473,1268,41983
+857,"Riverside County, California",2016,BG-Sentinal trap catch  (attractants:  carbon dioxide ); EVS trap catch  (attractants:  carbon dioxide ); gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),33.892,-117.476,3452,121984
+848,"Riverside County, California",2017,BG-Sentinal trap catch  (attractants:  carbon dioxide ); EVS trap catch  (attractants:  carbon dioxide ); gravid trap catch  (attractants:  alfalfa infusion ),33.887,-117.482,3594,128736
+647,"Riverside County, California",2018,BG-Sentinal trap catch; EVS trap catch  (attractants:  carbon dioxide ); gravid trap catch  (attractants:  alfalfa infusion ),33.896,-117.483,2605,101152
+771,"Salt Lake City, Utah",2013,CDC light trap catch  (attractants:  carbon dioxide ); gravid trap catch  (attractants:  alfalfa infusion ),40.799,-111.968,676,7436
+772,"Salt Lake City, Utah",2014,CDC light trap catch  (attractants:  carbon dioxide ); gravid trap catch  (attractants:  alfalfa infusion ),40.8,-111.969,1001,11022
+773,"Salt Lake City, Utah",2015,CDC light trap catch  (attractants:  carbon dioxide ); gravid trap catch  (attractants:  alfalfa infusion ),40.797,-111.961,1217,13442
+774,"Salt Lake City, Utah",2016,CDC light trap catch  (attractants:  carbon dioxide ); gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),40.798,-111.974,1200,13497
+775,"Salt Lake City, Utah",2017,BG-Sentinel trap  (attractants:  BG-lure ); CDC light trap catch  (attractants:  carbon dioxide ); gravid trap catch  (attractants:  alfalfa infusion ),40.783,-111.953,1421,15653
+794,"Salt Lake City, Utah",2018,BG-Sentinel trap  (attractants:  BG-lure ); CDC light trap; gravid trap  (attractants:  alfalfa infusion ),40.782,-111.967,1579,17435
+349,"South Bend, Indiana",1976 1977 1978 1979 1980 1981 1982 1983 1984 1987 1989 1990 1991 1992 1993 1994 1995 1996 1997,NJLT light,41.674,-86.291,12675,78839
+223,"South Bend, Indiana",2003 2004 2005 2006,CDCLIGHT co2;light; CDCLIGHT light; GRAVID hay or grass infusion,41.632,-86.282,1240,8104
+216,"South Bend, Indiana",2023,CDCLIGHT co2;light; GRAVID none; RESTING BOX CATCH none,41.741,-86.476,208,1498
+452,"South Walton County, Florida",2014,new jersey trap catch  attractants:  visible light,30.356,-86.179,251,7530
+642,"South Walton County, Florida",2014,new jersey trap catch  (attractants:  visible light ),30.356,-86.179,251,7530
+821,"South Walton County, Florida",2015,new jersey trap catch  (attractants:  visible light ),30.357,-86.18,1954,58620
+451,"South Walton County, Florida",2016,new jersey trap catch  attractants:  visible light,30.365,-86.196,2196,65880
+822,"South Walton County, Florida",2016,new jersey trap catch  (attractants:  visible light ),30.365,-86.196,2196,65880
+450,"South Walton County, Florida",2017,new jersey trap catch  attractants:  visible light,30.365,-86.196,1946,58380
+608,"South Walton County, Florida",2017,new jersey trap catch  (attractants:  visible light ),30.365,-86.196,1946,58380
+454,"South Walton County, Florida",2019,"new jersey trap catch  attractants:  live chicken bait,visible light; new jersey trap catch  attractants:  visible light",30.366,-86.208,856,62018
+756,"South Walton County, Florida",2019,"new jersey trap catch  (attractants:  live chicken bait,visible light ); new jersey trap catch  (attractants:  visible light )",30.366,-86.208,856,62018
+602,"St Augustine, Florida",2004,baited light trap catch,29.943,-81.44,1845,71955
+607,"St Augustine, Florida",2004,baited light trap catch,29.943,-81.44,1845,71955
+613,"St Augustine, Florida",2005,baited light trap catch,29.944,-81.436,2034,79326
+845,"St Augustine, Florida",2006,baited light trap catch,29.945,-81.436,1854,72306
+846,"St Augustine, Florida",2007,"baited light trap catch  (attractants:  octenol,visible light )",29.939,-81.436,1650,64350
+639,"St Augustine, Florida",2008,"baited light trap catch  (attractants:  octenol,visible light )",29.953,-81.446,1436,53132
+640,"St Augustine, Florida",2009,"baited light trap catch  (attractants:  octenol,visible light )",29.953,-81.446,1407,53466
+814,"St Augustine, Florida",2010,"baited light trap catch  (attractants:  octenol,visible light )",29.924,-81.429,1212,46056
+815,"St Augustine, Florida",2011,"baited light trap catch  (attractants:  octenol,visible light )",29.927,-81.429,1326,50388
+446,"St Augustine, Florida",2012,"baited light trap catch  attractants:  octenol,visible light",29.741,-81.475,270,10260
+816,"St Augustine, Florida",2012,"baited light trap catch  (attractants:  octenol,visible light )",29.741,-81.475,270,10260
+817,"St Augustine, Florida",2013,"baited light trap catch  (attractants:  octenol,visible light )",29.926,-81.429,1107,43173
+724,"St Augustine, Florida",2014,BG-Sentinel trap,29.866,-81.326,136,5419
+438,"St Augustine, Florida",2015,BG-Sentinel trap,29.865,-81.326,101,4015
+726,"St Augustine, Florida",2015,BG-Sentinel trap,29.865,-81.326,101,4015
+718,"St Augustine, Florida",2017,BG-Sentinel trap,29.875,-81.314,159,6360
+635,"Suffolk, Virginia",2008,"gravid trap catch  (attractants:  alfalfa infusion,chicken manure,yeast ); light trap catch  (attractants:  carbon dioxide,visible light )",36.773,-76.559,1075,48268
+667,"Suffolk, Virginia",2009,"BG-Sentinal trap catch  (attractants:  BG-lure ); gravid trap catch  (attractants:  alfalfa infusion,chicken manure,yeast ); light trap catch  (attractants:  carbon dioxide,visible light )",36.779,-76.554,1222,57992
+668,"Suffolk, Virginia",2010,"BG-Sentinal trap catch  (attractants:  BG-lure ); gravid trap catch  (attractants:  alfalfa infusion,chicken manure,yeast ); light trap catch  (attractants:  carbon dioxide,visible light )",36.78,-76.555,1269,59180
+759,"Suffolk, Virginia",2011,"BG-Sentinal trap catch  (attractants:  BG-lure ); gravid trap catch  (attractants:  alfalfa infusion,chicken manure,yeast ); light trap catch  (attractants:  carbon dioxide,visible light )",36.775,-76.554,1343,62920
+824,"Suffolk, Virginia",2012,"BG-Sentinal trap catch  (attractants:  BG-lure ); gravid trap catch  (attractants:  alfalfa infusion,chicken manure,yeast ); light trap catch  (attractants:  carbon dioxide,visible light )",36.776,-76.555,1400,64328
+760,"Suffolk, Virginia",2013,"BG-Sentinal trap catch  (attractants:  BG-lure ); gravid trap catch  (attractants:  alfalfa infusion,chicken manure,yeast ); light trap catch  (attractants:  carbon dioxide,visible light )",36.777,-76.561,1363,63624
+827,"Suffolk, Virginia",2014,"BG-Sentinal trap catch  (attractants:  BG-lure ); gravid trap catch  (attractants:  alfalfa infusion,chicken manure,yeast ); light trap catch  (attractants:  carbon dioxide,visible light )",36.777,-76.562,1187,59180
+829,"Suffolk, Virginia",2015,"BG-Sentinal trap catch  (attractants:  BG-lure ); gravid trap catch  (attractants:  alfalfa infusion,chicken manure,yeast ); light trap catch  (attractants:  carbon dioxide,visible light )",36.777,-76.561,1228,61204
+762,"Suffolk, Virginia",2016,"BG-Sentinal trap catch  (attractants:  BG-lure ); gravid trap catch  (attractants:  alfalfa infusion,chicken manure,yeast ); light trap catch  (attractants:  carbon dioxide,visible light )",36.771,-76.564,1320,69660
+763,"Suffolk, Virginia",2017,"BG-Sentinal trap catch  (attractants:  BG-lure ); gravid trap catch  (attractants:  alfalfa infusion,chicken manure,yeast ); light trap catch  (attractants:  carbon dioxide,visible light )",36.77,-76.568,1315,67892
+823,"Suffolk, Virginia",2018,"BG-Sentinal trap catch  (attractants:  BG-lure ); gravid trap catch  (attractants:  alfalfa infusion,chicken manure,yeast ); light trap catch  (attractants:  carbon dioxide,visible light )",36.764,-76.572,1488,82632
+690,"Toledo, Ohio",2014,new jersey trap catch  (attractants:  visible light ),41.622,-83.654,1016,25400
+694,"Toledo, Ohio",2014,new jersey trap catch  (attractants:  visible light ),41.622,-83.654,1016,25400
+691,"Toledo, Ohio",2015,new jersey trap catch  (attractants:  visible light ),41.624,-83.656,1049,30421
+695,"Toledo, Ohio",2015,new jersey trap catch  (attractants:  visible light ),41.624,-83.656,1049,30421
+692,"Toledo, Ohio",2016,new jersey trap catch  (attractants:  visible light ),41.619,-83.659,1319,38251
+696,"Toledo, Ohio",2016,new jersey trap catch  (attractants:  visible light ),41.619,-83.659,1319,38251
+693,"Toledo, Ohio",2017,new jersey trap catch  (attractants:  visible light ),41.624,-83.66,1372,41160
+697,"Toledo, Ohio",2017,new jersey trap catch  (attractants:  visible light ),41.624,-83.66,1372,41160
+614,"Toledo, Ohio",2018,new jersey trap catch  (attractants:  visible light ),41.627,-83.651,1438,84260
+732,"Toledo, Ohio",2019,new jersey trap catch  (attractants:  visible light ),41.622,-83.653,1554,81685
+889,"Toledo, Ohio",2020,"BG-Sentinel trap  (attractants:  BG-lure,carbon dioxide,octenol ); CDC light trap  (attractants:  carbon dioxide,visible light ); gravid trap  (attractants:  hay or grass infusion ); new jersey trap catch  (attractants:  visible light ); resting box catch  (attractants:  no attractant used )",41.625,-83.612,2293,182720
+758,"Volusia County, Florida",2015,"ABC trap catch  (attractants:  UV light source,carbon dioxide ); BG-Sentinel trap  (attractants:  BG-lure ); gravid trap  (attractants:  hay or grass infusion,yeast ); trap catch  (attractants:  live chicken bait )",29.075,-81.125,2171,77814
+616,"Volusia County, Florida",2016,"ABC trap catch  (attractants:  UV light source,carbon dioxide ); BG-Sentinel trap  (attractants:  BG-lure ); gravid trap  (attractants:  hay or grass infusion,yeast ); trap catch  (attractants:  live chicken bait )",29.079,-81.116,2652,93170
+624,"Volusia County, Florida",2017 2018,"ABC trap catch  (attractants:  UV light source,carbon dioxide ); BG-Sentinel trap  (attractants:  BG-lure ); gravid trap  (attractants:  hay or grass infusion,yeast ); trap catch  (attractants:  live chicken bait )",29.08,-81.109,2942,103670
+834,"Volusia County, Florida",2018,"ABC trap catch  (attractants:  UV light source,carbon dioxide ); BG-Sentinel trap  (attractants:  BG-lure ); gravid trap  (attractants:  hay or grass infusion,yeast ); trap catch  (attractants:  live chicken bait )",29.08,-81.114,2998,96256
+643,"Western Cook County, Illinois",1980,new jersey trap catch  (attractants:  visible light ),41.813,-87.857,1187,99708
+638,"Western Cook County, Illinois",1981,new jersey trap catch  (attractants:  visible light ),41.813,-87.858,1270,106680
+669,"Western Cook County, Illinois",1982,new jersey trap catch  (attractants:  visible light ),41.813,-87.858,1376,115584
+855,"Western Cook County, Illinois",1983,new jersey trap catch  (attractants:  visible light ),41.825,-87.853,1550,130200
+750,"Western Cook County, Illinois",1984,new jersey trap catch  (attractants:  visible light ),41.825,-87.852,1538,129192
+784,"Western Cook County, Illinois",1985,new jersey trap catch  (attractants:  visible light ),41.824,-87.855,1580,132720
+847,"Western Cook County, Illinois",1986,new jersey trap catch  (attractants:  visible light ),41.824,-87.854,1576,132384
+792,"Western Cook County, Illinois",1987,new jersey trap catch  (attractants:  visible light ),41.824,-87.854,1810,152040
+751,"Western Cook County, Illinois",1988,new jersey trap catch  (attractants:  visible light ),41.825,-87.854,1535,128940
+840,"Western Cook County, Illinois",1989,new jersey trap catch  (attractants:  visible light ),41.824,-87.855,1586,133224
+819,"Western Cook County, Illinois",1990,new jersey trap catch  (attractants:  visible light ),41.825,-87.856,1757,147588
+839,"Western Cook County, Illinois",1991,new jersey trap catch  (attractants:  visible light ),41.82,-87.861,1593,133812
+764,"Western Cook County, Illinois",1992,new jersey trap catch  (attractants:  visible light ),41.822,-87.859,1629,136836
+862,"Western Cook County, Illinois",1993,new jersey trap catch  (attractants:  visible light ),41.824,-87.855,1835,154140
+804,"Western Cook County, Illinois",1994,new jersey trap catch  (attractants:  visible light ),41.824,-87.855,2001,168084
+818,"Western Cook County, Illinois",1995,new jersey trap catch  (attractants:  visible light ),41.825,-87.855,1771,148764
+766,"Western Cook County, Illinois",1996,new jersey trap catch  (attractants:  visible light ),41.821,-87.852,1621,136164
+761,"Western Cook County, Illinois",1997,new jersey trap catch  (attractants:  visible light ),41.825,-87.854,1643,138012
+765,"Western Cook County, Illinois",1998,new jersey trap catch  (attractants:  visible light ),41.826,-87.854,1626,136584
+768,"Western Cook County, Illinois",1999,new jersey trap catch  (attractants:  visible light ),41.825,-87.854,1651,138684
+826,"Western Cook County, Illinois",2000,new jersey trap catch  (attractants:  visible light ),41.825,-87.855,1709,143556
+812,"Western Cook County, Illinois",2001,new jersey trap catch  (attractants:  visible light ),41.826,-87.854,1789,150276
+869,"Western Cook County, Illinois",2002,gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.822,-87.856,2107,215880
+876,"Western Cook County, Illinois",2003,gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.822,-87.855,2090,218148
+868,"Western Cook County, Illinois",2004,gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.826,-87.853,2083,216468
+871,"Western Cook County, Illinois",2005,gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.83,-87.854,1730,209076
+878,"Western Cook County, Illinois",2006,gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.83,-87.856,1745,220668
+884,"Western Cook County, Illinois",2007,gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.829,-87.856,1973,243096
+904,"Western Cook County, Illinois",2008,gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.83,-87.854,2353,276108
+896,"Western Cook County, Illinois",2009,gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.832,-87.853,2288,268296
+907,"Western Cook County, Illinois",2010,gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.831,-87.853,2423,283248
+903,"Western Cook County, Illinois",2011,gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.832,-87.853,2336,273756
+902,"Western Cook County, Illinois",2012,gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.831,-87.855,2266,269556
+895,"Western Cook County, Illinois",2013,gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.831,-87.856,2170,259476
+883,"Western Cook County, Illinois",2014,gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.832,-87.856,2059,238476
+900,"Western Cook County, Illinois",2015,gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.832,-87.856,2267,269388
+882,"Western Cook County, Illinois",2016,gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.832,-87.856,2124,245364
+885,"Western Cook County, Illinois",2017,gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.83,-87.856,2145,238560
+886,"Western Cook County, Illinois",2018,gravid trap catch  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.834,-87.853,2264,246036
+27012,"Western Cook County, Illinois",2019,gravid trap  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.834,-87.851,2205,396811
+793,"Western Cook County, Illinois",2020,gravid trap  (attractants:  alfalfa infusion ); new jersey trap catch  (attractants:  visible light ),41.834,-87.853,2139,151157
+219,"Western Cook County, Illinois",2021 2022 2023,GRAVID alfalfa infusion; NJLT light,41.835,-87.849,4125,17953

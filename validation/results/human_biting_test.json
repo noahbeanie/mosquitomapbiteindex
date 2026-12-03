@@ -1,0 +1,121 @@
+{
+ "when": {
+  "mosquitoes": 299,
+  "pearson_r": 0.9047388509106312,
+  "overlap": 0.8740788727411918,
+  "overlap_if_flat": 0.6978818283166108,
+  "share_15_to_60_min_after_sunset": {
+   "bitten": 0.5384615384615384,
+   "curve": 0.45148478316785223
+  },
+  "late_over_peak": {
+   "bitten": 0.22988505747126434,
+   "curve": 0.2915072162506305
+  },
+  "observed_share": [
+   0.05,
+   0.027,
+   0.02,
+   0.074,
+   0.194,
+   0.187,
+   0.157,
+   0.097,
+   0.06,
+   0.043,
+   0.05,
+   0.04
+  ],
+  "curve_share": [
+   0.016,
+   0.036,
+   0.069,
+   0.112,
+   0.15,
+   0.162,
+   0.14,
+   0.103,
+   0.072,
+   0.053,
+   0.045,
+   0.043
+  ]
+ },
+ "how_many": {
+  "Aedes": {
+   "guild": "floodwater",
+   "human": 92.0,
+   "trap": 45.0,
+   "measured_relative_to_aedes": 1.0,
+   "model_relative_to_aedes": 1.0,
+   "doublings_off": 0.0,
+   "bite_weight": 1.0,
+   "bite_weight_that_would_match": 1.0
+  },
+  "Coquillettidia perturbans": {
+   "guild": "marsh",
+   "human": 26.0,
+   "trap": 21.0,
+   "measured_relative_to_aedes": 0.6055900621118013,
+   "model_relative_to_aedes": 0.6064992973464695,
+   "doublings_off": 0.0021644434048782774,
+   "bite_weight": 0.93,
+   "bite_weight_that_would_match": 0.9286057877198854
+  },
+  "Culex salinarius": {
+   "guild": "culex",
+   "human": 8.0,
+   "trap": 5.0,
+   "measured_relative_to_aedes": 0.7826086956521741,
+   "model_relative_to_aedes": 0.7821671312516345,
+   "doublings_off": -0.0008142288203180567,
+   "bite_weight": 1.2,
+   "bite_weight_that_would_match": 1.2006774476444688
+  }
+ },
+ "scorecard": {
+  "Aedes vexans biting by quarter hour at 42 N (r)": [
+   0.9047388509106312,
+   true
+  ],
+  "landings per trapped female, marsh against Aedes: error in doublings": [
+   0.0021644434048782774,
+   false
+  ],
+  "landings per trapped female, Culex against Aedes: error in doublings": [
+   0.0008142288203180567,
+   false
+  ],
+  "Chicago landings: flood mosquitoes' evening peak, minutes the curve is off": [
+   15.0,
+   false
+  ],
+  "Chicago landings: Culex evening peak, minutes the curve is off": [
+   5.0,
+   false
+  ]
+ },
+ "chicago_evenings": {
+  "Aedes vexans": {
+   "landed": 50.0,
+   "curve": 35.0,
+   "curve_early_by": 15.0
+  },
+  "Culex": {
+   "landed": 70.0,
+   "curve": 65.0,
+   "curve_early_by": 5.0
+  },
+  "Anopheles": {
+   "landed": 70.0,
+   "curve": 65.0,
+   "curve_early_by": 5.0
+  },
+  "culex_peak_moved_to_chicago": {
+   "toledo": [
+    0.7336435447758196,
+    0.7372420660824668
+   ]
+  }
+ }
+}

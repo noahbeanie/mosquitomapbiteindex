@@ -1,0 +1,836 @@
+{
+ "networks": {
+  "Ada County (Boise), Idaho": {
+   "nights": 1284,
+   "weather": "its own",
+   "years": "2007-2023",
+   "floodwater": {
+    "timing": 0.11667429678888867,
+    "beyond_the_calendar": 0.16034836837693064,
+    "level_doublings": -3.329122688411044,
+    "temperature_alone": 0.3399833092396982,
+    "per_trap_night": 10.833730167007355
+   },
+   "marsh": {
+    "timing": 0.18095715739541485,
+    "beyond_the_calendar": 0.08490186467415371,
+    "level_doublings": -1.4605164744180958,
+    "temperature_alone": 0.46745553048550814,
+    "per_trap_night": 0.7358351389168543
+   },
+   "culex": {
+    "timing": 0.5760029518235509,
+    "beyond_the_calendar": 0.21952537545978512,
+    "level_doublings": -2.03451404569541,
+    "temperature_alone": 0.7176395401958974,
+    "per_trap_night": 1.2537582931909135
+   }
+  },
+  "Collier County, Florida": {
+   "nights": 277,
+   "weather": "Naples's",
+   "years": "2014-2019",
+   "floodwater": {
+    "timing": 0.4660714512163915,
+    "beyond_the_calendar": 0.01955250138545602,
+    "level_doublings": -2.888615889698274,
+    "temperature_alone": 0.5530284637436357,
+    "per_trap_night": 207.40714844752117
+   },
+   "marsh": {
+    "timing": 0.11406818951038472,
+    "beyond_the_calendar": 0.13088669324995456,
+    "level_doublings": -3.948112408964509,
+    "temperature_alone": -0.03336996537964802,
+    "per_trap_night": 489.4933789654989
+   },
+   "culex": {
+    "timing": 0.7155291650971138,
+    "beyond_the_calendar": 0.388160699694614,
+    "level_doublings": -3.7743681439024983,
+    "temperature_alone": 0.2587345732306823,
+    "per_trap_night": 575.2049512172545
+   }
+  },
+  "Columbus, Ohio": {
+   "nights": 80,
+   "weather": "its own",
+   "years": "2009-2018",
+   "floodwater": {
+    "timing": 0.48777979704207164,
+    "beyond_the_calendar": 0.3613965744400527,
+    "level_doublings": -3.3989000757992383,
+    "temperature_alone": 0.1523174999860553,
+    "per_trap_night": 25.703958333333336
+   },
+   "marsh": {
+    "timing": 0.023667131213147254,
+    "beyond_the_calendar": -0.08445322793148878,
+    "level_doublings": 0.688330686630327,
+    "temperature_alone": 0.17469604319455917,
+    "per_trap_night": 1.470313392857143
+   },
+   "culex": {
+    "timing": 0.18700034944298277,
+    "beyond_the_calendar": 0.10579710144927534,
+    "level_doublings": -0.9418180950580699,
+    "temperature_alone": 0.32022037902325123,
+    "per_trap_night": 0.9637684523809522
+   }
+  },
+  "Hernando County, Florida": {
+   "nights": 162,
+   "weather": "its own",
+   "years": "2014-2019",
+   "floodwater": {
+    "timing": 0.575247404594906,
+    "beyond_the_calendar": 0.5269554772328554,
+    "level_doublings": -0.015796580192019002,
+    "temperature_alone": 0.03169269377528512,
+    "per_trap_night": 46.788319222492476
+   },
+   "marsh": {
+    "timing": 0.4274045758972952,
+    "beyond_the_calendar": 0.3394351282578116,
+    "level_doublings": 1.0158579308127482,
+    "temperature_alone": -0.07679022540157053,
+    "per_trap_night": 23.31052198271964
+   },
+   "culex": {
+    "timing": 0.5851293020049202,
+    "beyond_the_calendar": 0.4052693967220369,
+    "level_doublings": 2.530656713757341,
+    "temperature_alone": 0.01978724252182225,
+    "per_trap_night": 15.317589006860075
+   }
+  },
+  "Las Vegas, Nevada": {
+   "nights": 106,
+   "weather": "its own",
+   "years": "2014-2016",
+   "floodwater": {
+    "timing": 0.22313456973816231,
+    "beyond_the_calendar": 0.13758812699648396,
+    "level_doublings": -3.4447618057829508,
+    "temperature_alone": 0.010028189631474744,
+    "per_trap_night": 6.021850712180901
+   },
+   "marsh": {
+    "timing": -0.05113284791155196,
+    "beyond_the_calendar": -0.10038409693388549,
+    "level_doublings": -2.144566944073375,
+    "temperature_alone": -0.12164495847257856,
+    "per_trap_night": 1.5420500444262235
+   },
+   "culex": {
+    "timing": 0.19762633994253462,
+    "beyond_the_calendar": 0.3201723882284315,
+    "level_doublings": -5.3938277546143505,
+    "temperature_alone": -0.08020598214086737,
+    "per_trap_night": 7.874240906760954
+   }
+  },
+  "Lee County, Florida": {
+   "nights": 423,
+   "weather": "Naples's",
+   "years": "2014-2018",
+   "floodwater": {
+    "timing": 0.5142020735737314,
+    "beyond_the_calendar": 0.06551973616353711,
+    "level_doublings": -1.8666638461506666,
+    "temperature_alone": 0.6380581991492611,
+    "per_trap_night": 97.5107417461042
+   },
+   "marsh": {
+    "timing": 0.23524850226001248,
+    "beyond_the_calendar": 0.19817800525865656,
+    "level_doublings": -1.3049524170020694,
+    "temperature_alone": 0.3266048082814434,
+    "per_trap_night": 70.0791580291305
+   },
+   "culex": {
+    "timing": 0.6638968602558496,
+    "beyond_the_calendar": 0.1614812676910367,
+    "level_doublings": -0.7773077525075753,
+    "temperature_alone": 0.49256980176902554,
+    "per_trap_night": 62.15914549570358
+   }
+  },
+  "Manatee County, Florida": {
+   "nights": 1227,
+   "weather": "its own",
+   "years": "2003-2018",
+   "floodwater": {
+    "timing": 0.5046584491481548,
+    "beyond_the_calendar": 0.24504681967900613,
+    "level_doublings": -4.3810768905725075,
+    "temperature_alone": 0.5389554930729867,
+    "per_trap_night": 393.7958924650243
+   },
+   "marsh": {
+    "timing": 0.387559930894735,
+    "beyond_the_calendar": 0.2640242470932633,
+    "level_doublings": -1.1673079462529,
+    "temperature_alone": -0.04479341907565228,
+    "per_trap_night": 74.12352503810808
+   },
+   "culex": {
+    "timing": 0.6449072958576837,
+    "beyond_the_calendar": 0.3516632044471801,
+    "level_doublings": -2.710626623495272,
+    "temperature_alone": 0.20884585599363842,
+    "per_trap_night": 299.7981048551969
+   }
+  },
+  "Maryland statewide": {
+   "nights": 1267,
+   "weather": "its own",
+   "years": "1999-2020",
+   "floodwater": {
+    "timing": 0.3324886294097571,
+    "beyond_the_calendar": 0.3089193299866837,
+    "level_doublings": -0.5000703326086529,
+    "temperature_alone": 0.1831746239841563,
+    "per_trap_night": 9.612626311841687
+   },
+   "snowmelt": {
+    "timing": 0.5848841423072387,
+    "beyond_the_calendar": 0.08064067000039535,
+    "level_doublings": -1.5902245937724082,
+    "temperature_alone": -0.08699133777678734,
+    "per_trap_night": 1.6000078523083308
+   },
+   "marsh": {
+    "timing": 0.21058187814238197,
+    "beyond_the_calendar": 0.06688025457114721,
+    "level_doublings": -4.376496753461708,
+    "temperature_alone": 0.2904863454410143,
+    "per_trap_night": 21.987541596607475
+   },
+   "culex": {
+    "timing": 0.13147093145062444,
+    "beyond_the_calendar": 0.05232626849681125,
+    "level_doublings": -2.413701843443518,
+    "temperature_alone": 0.19107970213173311,
+    "per_trap_night": 14.447950267393336
+   }
+  },
+  "Norfolk County, Massachusetts": {
+   "nights": 41,
+   "weather": "its own",
+   "years": "2019-2019",
+   "floodwater": {
+    "timing": 0.49651567944250874,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -4.829942563251495,
+    "temperature_alone": 0.2212154267245246,
+    "per_trap_night": 34.2463675990039
+   },
+   "snowmelt": {
+    "timing": 0.937584390453359,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -2.823734509502098,
+    "temperature_alone": 0.034329529143706336,
+    "per_trap_night": 22.0921832551316
+   },
+   "marsh": {
+    "timing": 0.8301393728222997,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -5.4387073470523335,
+    "temperature_alone": 0.7510346507937778,
+    "per_trap_night": 131.82631632065525
+   },
+   "culex": {
+    "timing": 0.6702090592334496,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -6.923073026787948,
+    "temperature_alone": 0.6993683459305865,
+    "per_trap_night": 36.59845503641505
+   }
+  },
+  "Orange County, Florida": {
+   "nights": 127,
+   "weather": "Orlando's",
+   "years": "2015-2017",
+   "floodwater": {
+    "timing": 0.5669717954458144,
+    "beyond_the_calendar": 0.6761089656612045,
+    "level_doublings": 2.802519113438255,
+    "temperature_alone": 0.32550081632661165,
+    "per_trap_night": 5.908554699893282
+   },
+   "marsh": {
+    "timing": 0.38680477861490437,
+    "beyond_the_calendar": 0.3989353929652438,
+    "level_doublings": 3.2608832109198587,
+    "temperature_alone": 0.18751830895342883,
+    "per_trap_night": 14.031097343601283
+   },
+   "culex": {
+    "timing": 0.5436250707062863,
+    "beyond_the_calendar": 0.6501826531677279,
+    "level_doublings": 3.4414406665433055,
+    "temperature_alone": 0.270831199416934,
+    "per_trap_night": 7.360015690346399
+   }
+  },
+  "Riverside County, California": {
+   "nights": 177,
+   "weather": "its own",
+   "years": "2014-2015",
+   "marsh": {
+    "timing": 0.030342181383013374,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -3.6133152287429646,
+    "temperature_alone": 0.40024553406127544,
+    "per_trap_night": 5.032450386514454
+   },
+   "culex": {
+    "timing": 0.23682839460690316,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -7.873203129889084,
+    "temperature_alone": 0.1192229844951313,
+    "per_trap_night": 76.0536566891405
+   }
+  },
+  "Salt Lake City, Utah": {
+   "nights": 205,
+   "weather": "its own",
+   "years": "2013-2017",
+   "floodwater": {
+    "timing": 0.2761288156794806,
+    "beyond_the_calendar": 0.2697172429310733,
+    "level_doublings": -9.080248408330467,
+    "temperature_alone": 0.5622296708575276,
+    "per_trap_night": 442.00692299262886
+   },
+   "marsh": {
+    "timing": 0.1373693686172633,
+    "beyond_the_calendar": 0.09095627390684767,
+    "level_doublings": -5.286455537999647,
+    "temperature_alone": 0.705453696510936,
+    "per_trap_night": 8.84460290076662
+   },
+   "culex": {
+    "timing": 0.7431983159795726,
+    "beyond_the_calendar": 0.08754297140290551,
+    "level_doublings": -8.63909728934004,
+    "temperature_alone": 0.8381434901521302,
+    "per_trap_night": 138.9635874588926
+   }
+  },
+  "South Bend, Indiana": {
+   "nights": 289,
+   "weather": "its own",
+   "years": "2003-2023",
+   "floodwater": {
+    "timing": 0.41292895370382976,
+    "beyond_the_calendar": 0.37449025034902356,
+    "level_doublings": -4.508568309241345,
+    "temperature_alone": 0.16542443399721843,
+    "per_trap_night": 55.82952710495963
+   },
+   "snowmelt": {
+    "timing": 0.11583662653791377,
+    "beyond_the_calendar": -0.10249056139531904,
+    "level_doublings": -0.3333468662766592,
+    "temperature_alone": -0.0463455737305224,
+    "per_trap_night": 1.7467128027681667
+   },
+   "marsh": {
+    "timing": 0.383163813682731,
+    "beyond_the_calendar": -0.08771779371424412,
+    "level_doublings": -3.235905331918062,
+    "temperature_alone": 0.2638284769924852,
+    "per_trap_night": 34.054531718569784
+   }
+  },
+  "Suffolk, Virginia": {
+   "nights": 1036,
+   "weather": "its own",
+   "years": "2008-2017",
+   "floodwater": {
+    "timing": 0.5710993221480992,
+    "beyond_the_calendar": 0.5182472754871056,
+    "level_doublings": -3.010596069174809,
+    "temperature_alone": 0.29651063086926716,
+    "per_trap_night": 28.60130549810172
+   },
+   "snowmelt": {
+    "timing": 0.6263436712966708,
+    "beyond_the_calendar": 0.3118176742179615,
+    "level_doublings": -5.81050502060783,
+    "temperature_alone": -0.15789504036230098,
+    "per_trap_night": 28.279045951446157
+   },
+   "marsh": {
+    "timing": 0.3515525740897612,
+    "beyond_the_calendar": 0.22249221375955577,
+    "level_doublings": -4.982601888394873,
+    "temperature_alone": 0.4331777667100595,
+    "per_trap_night": 33.817597806100956
+   },
+   "culex": {
+    "timing": 0.09783991976419879,
+    "beyond_the_calendar": 0.09234846950665991,
+    "level_doublings": -3.6697760354881552,
+    "temperature_alone": 0.2996181378659842,
+    "per_trap_night": 28.146149480432566
+   }
+  }
+ },
+ "learned_from_towns": {
+  "Ada County (Boise), Idaho": {
+   "floodwater": {
+    "timing": 0.218305702352428,
+    "beyond_the_calendar": 0.1472341753102427,
+    "level_doublings": 1.5746442874472466
+   },
+   "marsh": {
+    "timing": 0.4096259592374491,
+    "beyond_the_calendar": 0.14285677135218156,
+    "level_doublings": 1.786898916333637
+   },
+   "culex": {
+    "timing": 0.7108293850966919,
+    "beyond_the_calendar": 0.2743630997839696,
+    "level_doublings": 5.548259817283739
+   }
+  },
+  "Collier County, Florida": {
+   "floodwater": {
+    "timing": 0.6822787399453638,
+    "beyond_the_calendar": 0.25754450929577605,
+    "level_doublings": -2.258668700725557
+   },
+   "marsh": {
+    "timing": 0.11715619426320403,
+    "beyond_the_calendar": 0.03211968317300621,
+    "level_doublings": -3.4302466657285633
+   },
+   "culex": {
+    "timing": 0.729598095686469,
+    "beyond_the_calendar": 0.476025142992783,
+    "level_doublings": -3.7190026760416544
+   }
+  },
+  "Columbus, Ohio": {
+   "floodwater": {
+    "timing": 0.27827560646793315,
+    "beyond_the_calendar": 0.3105401844532279,
+    "level_doublings": -1.5793375534327438
+   },
+   "marsh": {
+    "timing": -0.002977746755554511,
+    "beyond_the_calendar": 0.08998682476943345,
+    "level_doublings": 1.722692047251689
+   },
+   "culex": {
+    "timing": 0.3114432400785469,
+    "beyond_the_calendar": 0.13530961791831356,
+    "level_doublings": 1.8875825109877777
+   }
+  },
+  "Hernando County, Florida": {
+   "floodwater": {
+    "timing": 0.5331025353104127,
+    "beyond_the_calendar": 0.4031610058320558,
+    "level_doublings": -0.487935029223424
+   },
+   "marsh": {
+    "timing": 0.3979349681503135,
+    "beyond_the_calendar": 0.3353321426878032,
+    "level_doublings": 0.9632361945773756
+   },
+   "culex": {
+    "timing": 0.5228193456051545,
+    "beyond_the_calendar": 0.3759889996997044,
+    "level_doublings": 2.311369310672972
+   }
+  },
+  "Las Vegas, Nevada": {
+   "floodwater": {
+    "timing": 0.1707926056350845,
+    "beyond_the_calendar": 0.15231981895419425,
+    "level_doublings": -2.160501463083138
+   },
+   "marsh": {
+    "timing": 0.01402185442863942,
+    "beyond_the_calendar": 0.04862340137163191,
+    "level_doublings": 0.9348394599339471
+   },
+   "culex": {
+    "timing": 0.21767903747518613,
+    "beyond_the_calendar": 0.36088031890857425,
+    "level_doublings": 0.752096900032687
+   }
+  },
+  "Lee County, Florida": {
+   "floodwater": {
+    "timing": 0.7118186368348356,
+    "beyond_the_calendar": 0.2676883614840623,
+    "level_doublings": -1.092445807546075
+   },
+   "marsh": {
+    "timing": 0.32661224377841147,
+    "beyond_the_calendar": 0.04065132141618321,
+    "level_doublings": -0.9030358450434449
+   },
+   "culex": {
+    "timing": 0.6966573692386692,
+    "beyond_the_calendar": 0.1611852034750558,
+    "level_doublings": 1.1999569925529188
+   }
+  },
+  "Manatee County, Florida": {
+   "floodwater": {
+    "timing": 0.6102861489424275,
+    "beyond_the_calendar": 0.22400257048867206,
+    "level_doublings": -4.395327726667479
+   },
+   "marsh": {
+    "timing": 0.36519114355158594,
+    "beyond_the_calendar": 0.21313874594767784,
+    "level_doublings": -1.6554603697349575
+   },
+   "culex": {
+    "timing": 0.6095965891906149,
+    "beyond_the_calendar": 0.2701476150217629,
+    "level_doublings": -2.913540485657624
+   }
+  },
+  "Maryland statewide": {
+   "floodwater": {
+    "timing": 0.31857405166578756,
+    "beyond_the_calendar": 0.27875923082124027,
+    "level_doublings": 0.28139813744783215
+   },
+   "snowmelt": {
+    "timing": 0.5441532109749867,
+    "beyond_the_calendar": 0.08502772769584276,
+    "level_doublings": -1.7429819784532967
+   },
+   "marsh": {
+    "timing": 0.3209988404641989,
+    "beyond_the_calendar": 0.14070008669302395,
+    "level_doublings": -2.9802056365474945
+   },
+   "culex": {
+    "timing": 0.24512906309953109,
+    "beyond_the_calendar": 0.12098046692998495,
+    "level_doublings": -1.269289831056926
+   }
+  },
+  "Norfolk County, Massachusetts": {
+   "floodwater": {
+    "timing": 0.003135888501742161,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -2.275361629444572
+   },
+   "snowmelt": {
+    "timing": 0.894028486409256,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -4.6443145394192955
+   },
+   "marsh": {
+    "timing": 0.8818815331010456,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -5.596192647464693
+   },
+   "culex": {
+    "timing": 0.6574912891986064,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -5.354888496344472
+   }
+  },
+  "Orange County, Florida": {
+   "floodwater": {
+    "timing": 0.547568313509904,
+    "beyond_the_calendar": 0.5928191211773303,
+    "level_doublings": 2.365290292602506
+   },
+   "marsh": {
+    "timing": 0.28166249726468134,
+    "beyond_the_calendar": 0.2550255714434819,
+    "level_doublings": 2.652686285122939
+   },
+   "culex": {
+    "timing": 0.543091860806965,
+    "beyond_the_calendar": 0.49424903454754204,
+    "level_doublings": 2.736600043158544
+   }
+  },
+  "Riverside County, California": {
+   "marsh": {
+    "timing": 0.1795643390672778,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -2.416177147843921
+   },
+   "culex": {
+    "timing": 0.19016430338645537,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -5.7575781381463145
+   }
+  },
+  "Salt Lake City, Utah": {
+   "floodwater": {
+    "timing": 0.5357499796284814,
+    "beyond_the_calendar": 0.30217055426385664,
+    "level_doublings": -7.316594780387426
+   },
+   "marsh": {
+    "timing": 0.5895682939690229,
+    "beyond_the_calendar": 0.029007725193129833,
+    "level_doublings": -4.088891196961976
+   },
+   "culex": {
+    "timing": 0.7936928027190037,
+    "beyond_the_calendar": 0.2458576464411611,
+    "level_doublings": -7.1370758884606955
+   }
+  },
+  "South Bend, Indiana": {
+   "floodwater": {
+    "timing": 0.16015807026553786,
+    "beyond_the_calendar": -0.022697459809705056,
+    "level_doublings": -2.0242450030463512
+   },
+   "snowmelt": {
+    "timing": 0.14507271074738615,
+    "beyond_the_calendar": 0.036994400467962076,
+    "level_doublings": -0.3646841754112206
+   },
+   "marsh": {
+    "timing": 0.3996416546848183,
+    "beyond_the_calendar": -0.07811911615657635,
+    "level_doublings": -2.0868418683746515
+   }
+  },
+  "Suffolk, Virginia": {
+   "floodwater": {
+    "timing": 0.47374294825732993,
+    "beyond_the_calendar": 0.3642403444745489,
+    "level_doublings": -2.2326424347400806
+   },
+   "snowmelt": {
+    "timing": 0.6203954256561522,
+    "beyond_the_calendar": 0.26392017441522103,
+    "level_doublings": -6.0253259524780285
+   },
+   "marsh": {
+    "timing": 0.4851830838007179,
+    "beyond_the_calendar": 0.16310754277698936,
+    "level_doublings": -3.5055587644561865
+   },
+   "culex": {
+    "timing": 0.14404397779389236,
+    "beyond_the_calendar": 0.028231901566367092,
+    "level_doublings": -2.9637897842678513
+   }
+  },
+  "median_level_error": {
+   "learned": 2.2670151650850645,
+   "packaged": 3.2483942714189604
+  }
+ },
+ "scorecard": {
+  "town networks / timing, median over guilds and networks": [
+   0.40024444229928235,
+   true
+  ],
+  "town networks / level error, doublings (median)": [
+   3.2483942714189604,
+   false
+  ],
+  "town networks / timing on unbaited light traps, median": [
+   0.410252000404278,
+   true
+  ]
+ },
+ "light_traps": {
+  "Indianapolis, Indiana": {
+   "nights": 1678,
+   "weather": "its own",
+   "years": "2008-2024",
+   "floodwater": {
+    "timing": 0.6798965592157433,
+    "beyond_the_calendar": 0.5273672148636637,
+    "temperature_alone": 0.5835190871570483,
+    "per_trap_night": 15.307307833227167
+   },
+   "marsh": {
+    "timing": 0.4356025338751399,
+    "beyond_the_calendar": 0.16727689577496574,
+    "temperature_alone": 0.6471315658028415,
+    "per_trap_night": 1.868779646847291
+   }
+  },
+  "Maryland statewide": {
+   "nights": 62,
+   "weather": "its own",
+   "years": "1999-2009",
+   "floodwater": {
+    "timing": 0.419940882221057,
+    "beyond_the_calendar": 0.3224274570591533,
+    "temperature_alone": -0.17913219372510547,
+    "per_trap_night": 1.0424603174603175
+   },
+   "marsh": {
+    "timing": 0.028484239076216552,
+    "beyond_the_calendar": 0.06852314458658461,
+    "temperature_alone": 0.13076520480242904,
+    "per_trap_night": 1.356924347158218
+   },
+   "culex": {
+    "timing": 0.10387811637642809,
+    "beyond_the_calendar": -0.026703669441874803,
+    "temperature_alone": 0.14026648020532675,
+    "per_trap_night": 1.5178114439324113
+   }
+  },
+  "Montana statewide": {
+   "nights": 450,
+   "weather": "its own",
+   "years": "2005-2019",
+   "floodwater": {
+    "timing": 0.30062265451111975,
+    "beyond_the_calendar": 0.1915248951778402,
+    "temperature_alone": 0.0674710057579897,
+    "per_trap_night": 407.83627651225015
+   },
+   "snowmelt": {
+    "timing": 0.5647230370249416,
+    "beyond_the_calendar": 0.30827799978994097,
+    "temperature_alone": 0.0458670142788458,
+    "per_trap_night": 18.424216531559008
+   },
+   "marsh": {
+    "timing": 0.049121048251893784,
+    "beyond_the_calendar": 0.11373947291441183,
+    "temperature_alone": 0.1604784112039376,
+    "per_trap_night": 10.399735339120165
+   },
+   "culex": {
+    "timing": 0.5233102453688281,
+    "beyond_the_calendar": 0.16053308351228407,
+    "temperature_alone": 0.2980870038261393,
+    "per_trap_night": 18.60089454936729
+   }
+  },
+  "North Dakota statewide": {
+   "nights": 178,
+   "weather": "its own",
+   "years": "2005-2017",
+   "floodwater": {
+    "timing": 0.4146238705263908,
+    "beyond_the_calendar": 0.2972550682986791,
+    "temperature_alone": 0.14421457442275631,
+    "per_trap_night": 28.45002984621887
+   },
+   "marsh": {
+    "timing": 0.1894217541963276,
+    "beyond_the_calendar": 0.2974455082148855,
+    "temperature_alone": -0.0157224775639191,
+    "per_trap_night": 1.6269600410033913
+   },
+   "culex": {
+    "timing": 0.4827864657862456,
+    "beyond_the_calendar": 0.18934705077820677,
+    "temperature_alone": 0.25623722706567986,
+    "per_trap_night": 1.7426858142709292
+   }
+  },
+  "Salt Lake City, Utah": {
+   "nights": 40,
+   "weather": "its own",
+   "years": "2018-2018",
+   "floodwater": {
+    "timing": -0.2671963567062452,
+    "beyond_the_calendar": NaN,
+    "temperature_alone": 0.6023361642880364,
+    "per_trap_night": 385.22474009392306
+   },
+   "snowmelt": {
+    "timing": 0.3641389405436489,
+    "beyond_the_calendar": NaN,
+    "temperature_alone": -0.004057184094240359,
+    "per_trap_night": 0.5169408718020022
+   },
+   "marsh": {
+    "timing": 0.21079788005740877,
+    "beyond_the_calendar": NaN,
+    "temperature_alone": 0.644086879725447,
+    "per_trap_night": 3.917639645935961
+   },
+   "culex": {
+    "timing": 0.46135084427767364,
+    "beyond_the_calendar": NaN,
+    "temperature_alone": 0.791350036318718,
+    "per_trap_night": 121.53932092128082
+   }
+  },
+  "South Walton County, Florida": {
+   "nights": 338,
+   "weather": "its own",
+   "years": "2014-2019",
+   "floodwater": {
+    "timing": 0.5524918186246779,
+    "beyond_the_calendar": 0.5553531217401819,
+    "temperature_alone": 0.33036867169853734,
+    "per_trap_night": 4.349074486017805
+   },
+   "marsh": {
+    "timing": 0.48964302409699995,
+    "beyond_the_calendar": 0.29635782492598833,
+    "temperature_alone": 0.47012077827439225,
+    "per_trap_night": 6.325282842326366
+   },
+   "culex": {
+    "timing": 0.3268459152445972,
+    "beyond_the_calendar": 0.5136700383119522,
+    "temperature_alone": 0.16962866533161908,
+    "per_trap_night": 4.922017629469046
+   }
+  },
+  "St Augustine, Florida": {
+   "nights": 242,
+   "weather": "its own",
+   "years": "2007-2013",
+   "floodwater": {
+    "timing": 0.6166602167500955,
+    "beyond_the_calendar": 0.40120115602637296,
+    "temperature_alone": 0.579985166489031,
+    "per_trap_night": 20.140635825694517
+   },
+   "marsh": {
+    "timing": 0.12234404445608121,
+    "beyond_the_calendar": 0.20717821952935717,
+    "temperature_alone": 0.28437929347054347,
+    "per_trap_night": 6.196350241523504
+   },
+   "culex": {
+    "timing": 0.4058801302821652,
+    "beyond_the_calendar": 0.1980987952627708,
+    "temperature_alone": 0.38479927675319603,
+    "per_trap_night": 1.2448731084401334
+   }
+  },
+  "Toledo, Ohio": {
+   "nights": 258,
+   "weather": "its own",
+   "years": "2014-2017",
+   "floodwater": {
+    "timing": 0.5977710381922204,
+    "beyond_the_calendar": 0.6750477419360311,
+    "temperature_alone": 0.3116187380168818,
+    "per_trap_night": 9.288210870786562
+   },
+   "marsh": {
+    "timing": 0.3479113971784565,
+    "beyond_the_calendar": 0.3181631563991336,
+    "temperature_alone": 0.3791914301961797,
+    "per_trap_night": 5.318755748079556
+   }
+  }
+ }
+}

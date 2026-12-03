@@ -1,0 +1,2040 @@
+{
+ "wildland": {
+  "floodwater": {
+   "without": {
+    "sites": 39,
+    "within_site": 0.6865904827424624,
+    "warm_season": 0.5159417837510079,
+    "between_sites": 0.782509482625581,
+    "level_error_doublings_median": 1.017201331516362,
+    "level_error_doublings_p90": 1.7552188031176807
+   },
+   "where: the mean": {
+    "sites": 39,
+    "within_site": 0.6752614249729044,
+    "warm_season": 0.5217657062417985,
+    "between_sites": 0.8108791517623849,
+    "level_error_doublings_median": 0.8247280840307138,
+    "level_error_doublings_p90": 1.6979095142002487
+   },
+   "where: mean and share": {
+    "sites": 39,
+    "within_site": 0.6733902408042802,
+    "warm_season": 0.5193761153698873,
+    "between_sites": 0.8118659228627955,
+    "level_error_doublings_median": 0.8119054337607837,
+    "level_error_doublings_p90": 1.7630600890772317
+   }
+  },
+  "snowmelt": {
+   "without": {
+    "sites": 30,
+    "within_site": 0.7015348369457903,
+    "warm_season": 0.6283783506414031,
+    "between_sites": 0.8024899603332905,
+    "level_error_doublings_median": 0.4357292639762204,
+    "level_error_doublings_p90": 1.9401537642431852
+   },
+   "where: the mean": {
+    "sites": 30,
+    "within_site": 0.6888987528079324,
+    "warm_season": 0.6110791501157898,
+    "between_sites": 0.7802984412695395,
+    "level_error_doublings_median": 0.46087062592717876,
+    "level_error_doublings_p90": 1.9766165827521274
+   },
+   "where: mean and share": {
+    "sites": 30,
+    "within_site": 0.6959158014270397,
+    "warm_season": 0.6022842933112362,
+    "between_sites": 0.7833978154404544,
+    "level_error_doublings_median": 0.503808452296793,
+    "level_error_doublings_p90": 2.0455847989590787
+   }
+  },
+  "marsh": {
+   "without": {
+    "sites": 44,
+    "within_site": 0.439546061970466,
+    "warm_season": 0.28320542172770646,
+    "between_sites": 0.7068981470566211,
+    "level_error_doublings_median": 0.8085026482810176,
+    "level_error_doublings_p90": 2.8980706843765636
+   },
+   "where: the mean": {
+    "sites": 44,
+    "within_site": 0.43432615034209576,
+    "warm_season": 0.28081974450529273,
+    "between_sites": 0.6890129208616795,
+    "level_error_doublings_median": 0.9001717728565288,
+    "level_error_doublings_p90": 2.8634231808975454
+   },
+   "where: mean and share": {
+    "sites": 44,
+    "within_site": 0.4516566297845832,
+    "warm_season": 0.27122513181520636,
+    "between_sites": 0.7008541740666063,
+    "level_error_doublings_median": 0.872861863835865,
+    "level_error_doublings_p90": 2.898066497118717
+   }
+  },
+  "culex": {
+   "without": {
+    "sites": 38,
+    "within_site": 0.6565564197271417,
+    "warm_season": 0.42900308828172606,
+    "between_sites": 0.8383853961863295,
+    "level_error_doublings_median": 0.6021912140738226,
+    "level_error_doublings_p90": 2.165781406006416
+   },
+   "where: the mean": {
+    "sites": 38,
+    "within_site": 0.6637983509791618,
+    "warm_season": 0.4450726360122891,
+    "between_sites": 0.8470813165086976,
+    "level_error_doublings_median": 0.6087184997078412,
+    "level_error_doublings_p90": 2.043081057270005
+   },
+   "where: mean and share": {
+    "sites": 38,
+    "within_site": 0.6593381695336546,
+    "warm_season": 0.431074175312804,
+    "between_sites": 0.841900768231542,
+    "level_error_doublings_median": 0.6139552768044356,
+    "level_error_doublings_p90": 2.1380424628379306
+   }
+  }
+ },
+ "towns": {
+  "Ada County (Boise), Idaho": {
+   "floodwater, CO2 traps, without": {
+    "timing": 0.11625907849445792,
+    "beyond_the_calendar": 0.15984804037315858,
+    "level_doublings": -3.3298823859495488
+   },
+   "floodwater, CO2 traps, where: the mean": {
+    "timing": 0.12642013735953853,
+    "beyond_the_calendar": 0.175542861116158,
+    "level_doublings": -3.101103055786466
+   },
+   "floodwater, CO2 traps, where: mean and share": {
+    "timing": 0.1424886028310854,
+    "beyond_the_calendar": 0.17392171862118277,
+    "level_doublings": -3.021533820756345
+   },
+   "marsh, CO2 traps, without": {
+    "timing": 0.18095715739541485,
+    "beyond_the_calendar": 0.08491330135852201,
+    "level_doublings": -1.4605342158116559
+   },
+   "marsh, CO2 traps, where: the mean": {
+    "timing": 0.21416573349558368,
+    "beyond_the_calendar": 0.0907348308527277,
+    "level_doublings": -1.45150163102092
+   },
+   "marsh, CO2 traps, where: mean and share": {
+    "timing": 0.19816344391271082,
+    "beyond_the_calendar": 0.08872962240384698,
+    "level_doublings": -1.5112611488059633
+   },
+   "culex, CO2 traps, without": {
+    "timing": 0.5759810155797279,
+    "beyond_the_calendar": 0.22085675488700818,
+    "level_doublings": -2.0352179554293173
+   },
+   "culex, CO2 traps, where: the mean": {
+    "timing": 0.6511663727998609,
+    "beyond_the_calendar": 0.27390397764224395,
+    "level_doublings": -1.3128956297732965
+   },
+   "culex, CO2 traps, where: mean and share": {
+    "timing": 0.6339442548766135,
+    "beyond_the_calendar": 0.27945904978580277,
+    "level_doublings": -1.491177463262771
+   }
+  },
+  "Collier County, Florida": {
+   "floodwater, CO2 traps, without": {
+    "timing": 0.4648734136042446,
+    "beyond_the_calendar": 0.006355144965057753,
+    "level_doublings": -2.804717162490407
+   },
+   "floodwater, CO2 traps, where: the mean": {
+    "timing": 0.5114675082689084,
+    "beyond_the_calendar": 0.003683354742353901,
+    "level_doublings": -2.5786127896137376
+   },
+   "floodwater, CO2 traps, where: mean and share": {
+    "timing": 0.5001999532030608,
+    "beyond_the_calendar": 0.004066799776878288,
+    "level_doublings": -2.7577866842641607
+   },
+   "marsh, CO2 traps, without": {
+    "timing": 0.11406818951038472,
+    "beyond_the_calendar": 0.13088669324995456,
+    "level_doublings": -3.9481125826656913
+   },
+   "marsh, CO2 traps, where: the mean": {
+    "timing": 0.1314869186627748,
+    "beyond_the_calendar": 0.1355049561816275,
+    "level_doublings": -4.462157855655477
+   },
+   "marsh, CO2 traps, where: mean and share": {
+    "timing": 0.12058257560981823,
+    "beyond_the_calendar": 0.1486042616167651,
+    "level_doublings": -4.243003835765948
+   },
+   "culex, CO2 traps, without": {
+    "timing": 0.7155291650971138,
+    "beyond_the_calendar": 0.388160699694614,
+    "level_doublings": -3.7743691812561093
+   },
+   "culex, CO2 traps, where: the mean": {
+    "timing": 0.7071955341677101,
+    "beyond_the_calendar": 0.3799394705729297,
+    "level_doublings": -3.549984537355528
+   },
+   "culex, CO2 traps, where: mean and share": {
+    "timing": 0.7085477730617428,
+    "beyond_the_calendar": 0.3853916838227574,
+    "level_doublings": -3.9010072235637434
+   }
+  },
+  "Columbus, Ohio": {
+   "floodwater, CO2 traps, without": {
+    "timing": 0.48777979704207164,
+    "beyond_the_calendar": 0.3613965744400527,
+    "level_doublings": -3.39890024421591
+   },
+   "floodwater, CO2 traps, where: the mean": {
+    "timing": 0.54173908840076,
+    "beyond_the_calendar": 0.36271409749670613,
+    "level_doublings": -1.7292114890204002
+   },
+   "floodwater, CO2 traps, where: mean and share": {
+    "timing": 0.561242305425211,
+    "beyond_the_calendar": 0.422266139657444,
+    "level_doublings": -1.5454216611054714
+   },
+   "marsh, CO2 traps, without": {
+    "timing": 0.023667131213147254,
+    "beyond_the_calendar": -0.08445322793148878,
+    "level_doublings": 0.6883296275884849
+   },
+   "marsh, CO2 traps, where: the mean": {
+    "timing": 0.033648538337765974,
+    "beyond_the_calendar": -0.12687747035573121,
+    "level_doublings": 0.5478066512396118
+   },
+   "marsh, CO2 traps, where: mean and share": {
+    "timing": 0.01401923172515064,
+    "beyond_the_calendar": -0.14097496706192358,
+    "level_doublings": 0.5775407751331041
+   },
+   "culex, CO2 traps, without": {
+    "timing": 0.18700034944298277,
+    "beyond_the_calendar": 0.10579710144927534,
+    "level_doublings": -0.9418182416489882
+   },
+   "culex, CO2 traps, where: the mean": {
+    "timing": 0.3515526397888443,
+    "beyond_the_calendar": 0.25494071146245056,
+    "level_doublings": 0.00826151918298195
+   },
+   "culex, CO2 traps, where: mean and share": {
+    "timing": 0.35883882703780484,
+    "beyond_the_calendar": 0.30184453227931485,
+    "level_doublings": -0.08315007496061659
+   }
+  },
+  "Hernando County, Florida": {
+   "floodwater, CO2 traps, without": {
+    "timing": 0.575247404594906,
+    "beyond_the_calendar": 0.5269554772328554,
+    "level_doublings": -0.015797154749451096
+   },
+   "floodwater, CO2 traps, where: the mean": {
+    "timing": 0.5624382547179366,
+    "beyond_the_calendar": 0.5085584232902909,
+    "level_doublings": 0.14439346843009446
+   },
+   "floodwater, CO2 traps, where: mean and share": {
+    "timing": 0.5633033945234216,
+    "beyond_the_calendar": 0.5167169793428268,
+    "level_doublings": -0.4207197577088517
+   },
+   "marsh, CO2 traps, without": {
+    "timing": 0.4274045758972952,
+    "beyond_the_calendar": 0.3394351282578116,
+    "level_doublings": 1.015857932406802
+   },
+   "marsh, CO2 traps, where: the mean": {
+    "timing": 0.4318798465340309,
+    "beyond_the_calendar": 0.3326610927597161,
+    "level_doublings": 0.35107148009061906
+   },
+   "marsh, CO2 traps, where: mean and share": {
+    "timing": 0.4371426293168715,
+    "beyond_the_calendar": 0.3538904079278026,
+    "level_doublings": 0.5972454374214464
+   },
+   "culex, CO2 traps, without": {
+    "timing": 0.5851293020049202,
+    "beyond_the_calendar": 0.4052693967220369,
+    "level_doublings": 2.530654882137378
+   },
+   "culex, CO2 traps, where: the mean": {
+    "timing": 0.5971142657590948,
+    "beyond_the_calendar": 0.4260182390036509,
+    "level_doublings": 2.412833791097176
+   },
+   "culex, CO2 traps, where: mean and share": {
+    "timing": 0.5956253188960878,
+    "beyond_the_calendar": 0.43814069636958475,
+    "level_doublings": 1.8793753499001336
+   }
+  },
+  "Las Vegas, Nevada": {
+   "floodwater, CO2 traps, without": {
+    "timing": 0.22312894863951552,
+    "beyond_the_calendar": 0.14057172169609228,
+    "level_doublings": -3.4456901178719863
+   },
+   "floodwater, CO2 traps, where: the mean": {
+    "timing": 0.18815096818547714,
+    "beyond_the_calendar": 0.14755319225934008,
+    "level_doublings": -3.392961748209314
+   },
+   "floodwater, CO2 traps, where: mean and share": {
+    "timing": 0.1863966239389048,
+    "beyond_the_calendar": 0.1383123412073425,
+    "level_doublings": -3.706716645991143
+   },
+   "marsh, CO2 traps, without": {
+    "timing": -0.05113284791155196,
+    "beyond_the_calendar": -0.10038409693388549,
+    "level_doublings": -2.1446061539325836
+   },
+   "marsh, CO2 traps, where: the mean": {
+    "timing": -0.04875598344263947,
+    "beyond_the_calendar": -0.13054344649895538,
+    "level_doublings": -2.2259768803702853
+   },
+   "marsh, CO2 traps, where: mean and share": {
+    "timing": -0.021233372030035634,
+    "beyond_the_calendar": -0.09688024501836905,
+    "level_doublings": -1.283070157177909
+   },
+   "culex, CO2 traps, without": {
+    "timing": 0.197990195340008,
+    "beyond_the_calendar": 0.3047488101294719,
+    "level_doublings": -5.431089391659265
+   },
+   "culex, CO2 traps, where: the mean": {
+    "timing": 0.1738285973486074,
+    "beyond_the_calendar": 0.2647428696359688,
+    "level_doublings": -5.360641989454746
+   },
+   "culex, CO2 traps, where: mean and share": {
+    "timing": 0.1575539858321829,
+    "beyond_the_calendar": 0.28954936097543255,
+    "level_doublings": -5.298049062598567
+   }
+  },
+  "Lee County, Florida": {
+   "floodwater, CO2 traps, without": {
+    "timing": 0.5166782826969442,
+    "beyond_the_calendar": 0.1044057682555651,
+    "level_doublings": -1.901751089418387
+   },
+   "floodwater, CO2 traps, where: the mean": {
+    "timing": 0.5750884132793902,
+    "beyond_the_calendar": 0.1549074826026069,
+    "level_doublings": -2.0025334724221526
+   },
+   "floodwater, CO2 traps, where: mean and share": {
+    "timing": 0.5689954829383059,
+    "beyond_the_calendar": 0.1623867877882374,
+    "level_doublings": -2.0585862235450474
+   },
+   "marsh, CO2 traps, without": {
+    "timing": 0.23524850226001248,
+    "beyond_the_calendar": 0.19817800525865656,
+    "level_doublings": -1.3049526859903067
+   },
+   "marsh, CO2 traps, where: the mean": {
+    "timing": 0.2974741369421591,
+    "beyond_the_calendar": 0.19425916756473363,
+    "level_doublings": -1.8369236873120083
+   },
+   "marsh, CO2 traps, where: mean and share": {
+    "timing": 0.340283446994243,
+    "beyond_the_calendar": 0.20293009243690804,
+    "level_doublings": -1.5131031078996844
+   },
+   "culex, CO2 traps, without": {
+    "timing": 0.6638968602558496,
+    "beyond_the_calendar": 0.16142831042490266,
+    "level_doublings": -0.7773088759498559
+   },
+   "culex, CO2 traps, where: the mean": {
+    "timing": 0.6686453281244987,
+    "beyond_the_calendar": 0.1856322634200332,
+    "level_doublings": -0.5885306539030792
+   },
+   "culex, CO2 traps, where: mean and share": {
+    "timing": 0.6640775927836179,
+    "beyond_the_calendar": 0.17484486830851845,
+    "level_doublings": -0.8628687059027619
+   }
+  },
+  "Manatee County, Florida": {
+   "floodwater, CO2 traps, without": {
+    "timing": 0.5046584491481548,
+    "beyond_the_calendar": 0.24504681967900613,
+    "level_doublings": -4.381078029362842
+   },
+   "floodwater, CO2 traps, where: the mean": {
+    "timing": 0.5360767880085072,
+    "beyond_the_calendar": 0.24961011591915888,
+    "level_doublings": -4.1697839770853635
+   },
+   "floodwater, CO2 traps, where: mean and share": {
+    "timing": 0.5277422395839366,
+    "beyond_the_calendar": 0.24346683378821765,
+    "level_doublings": -4.175659277497905
+   },
+   "marsh, CO2 traps, without": {
+    "timing": 0.387559930894735,
+    "beyond_the_calendar": 0.2640242470932633,
+    "level_doublings": -1.1673078965230907
+   },
+   "marsh, CO2 traps, where: the mean": {
+    "timing": 0.384395766893753,
+    "beyond_the_calendar": 0.27063405778471566,
+    "level_doublings": -1.7294844153097684
+   },
+   "marsh, CO2 traps, where: mean and share": {
+    "timing": 0.38707427771433695,
+    "beyond_the_calendar": 0.26599450222013715,
+    "level_doublings": -1.6818266530435622
+   },
+   "culex, CO2 traps, without": {
+    "timing": 0.6449072958576837,
+    "beyond_the_calendar": 0.3516632044471801,
+    "level_doublings": -2.7106279015940773
+   },
+   "culex, CO2 traps, where: the mean": {
+    "timing": 0.6504841473844502,
+    "beyond_the_calendar": 0.3593800240272627,
+    "level_doublings": -3.2475448081569787
+   },
+   "culex, CO2 traps, where: mean and share": {
+    "timing": 0.6463746359333892,
+    "beyond_the_calendar": 0.34909948585800765,
+    "level_doublings": -3.4452837063870834
+   }
+  },
+  "Maryland statewide": {
+   "floodwater, CO2 traps, without": {
+    "timing": 0.3324886294097571,
+    "beyond_the_calendar": 0.3089193299866837,
+    "level_doublings": -0.5000706466739488
+   },
+   "floodwater, CO2 traps, where: the mean": {
+    "timing": 0.3456565052233117,
+    "beyond_the_calendar": 0.3210347022930008,
+    "level_doublings": 0.054985756947399184
+   },
+   "floodwater, CO2 traps, where: mean and share": {
+    "timing": 0.34085532951414405,
+    "beyond_the_calendar": 0.31958826019457937,
+    "level_doublings": -0.1351447492110592
+   },
+   "snowmelt, CO2 traps, without": {
+    "timing": 0.5848841423072387,
+    "beyond_the_calendar": 0.0806201281581019,
+    "level_doublings": -1.5902290105826964
+   },
+   "snowmelt, CO2 traps, where: the mean": {
+    "timing": 0.5964819622563581,
+    "beyond_the_calendar": 0.09614545141192254,
+    "level_doublings": -2.1608309852372387
+   },
+   "snowmelt, CO2 traps, where: mean and share": {
+    "timing": 0.6071325578298093,
+    "beyond_the_calendar": 0.0919977300282911,
+    "level_doublings": -2.1622651588084856
+   },
+   "marsh, CO2 traps, without": {
+    "timing": 0.21058187814238197,
+    "beyond_the_calendar": 0.06688025457114721,
+    "level_doublings": -4.376496653356581
+   },
+   "marsh, CO2 traps, where: the mean": {
+    "timing": 0.22428337167734252,
+    "beyond_the_calendar": 0.07607553593464639,
+    "level_doublings": -4.385949556430378
+   },
+   "marsh, CO2 traps, where: mean and share": {
+    "timing": 0.19846738443151554,
+    "beyond_the_calendar": 0.061096014550975575,
+    "level_doublings": -4.964543588383885
+   },
+   "culex, CO2 traps, without": {
+    "timing": 0.13147093145062444,
+    "beyond_the_calendar": 0.05232626849681125,
+    "level_doublings": -2.4137023229977146
+   },
+   "culex, CO2 traps, where: the mean": {
+    "timing": 0.16031685997651027,
+    "beyond_the_calendar": 0.04939954551517122,
+    "level_doublings": -1.9771695414017134
+   },
+   "culex, CO2 traps, where: mean and share": {
+    "timing": 0.15900407553559773,
+    "beyond_the_calendar": 0.04924794610626408,
+    "level_doublings": -2.322173091941055
+   },
+   "floodwater, light traps, without": {
+    "timing": 0.419940882221057,
+    "beyond_the_calendar": 0.3224274570591533,
+    "level_doublings": 1.4491751449423764
+   },
+   "floodwater, light traps, where: the mean": {
+    "timing": 0.4058080132769529,
+    "beyond_the_calendar": 0.33439205665163146,
+    "level_doublings": 2.0442884513182773
+   },
+   "floodwater, light traps, where: mean and share": {
+    "timing": 0.4215842390750226,
+    "beyond_the_calendar": 0.3539424590785158,
+    "level_doublings": 1.8942645191859977
+   },
+   "marsh, light traps, without": {
+    "timing": 0.028484239076216552,
+    "beyond_the_calendar": 0.06852314458658461,
+    "level_doublings": -0.5850859390397037
+   },
+   "marsh, light traps, where: the mean": {
+    "timing": 0.02616105645652513,
+    "beyond_the_calendar": 0.043112221481568534,
+    "level_doublings": -0.580558139814212
+   },
+   "marsh, light traps, where: mean and share": {
+    "timing": 0.060933039796906514,
+    "beyond_the_calendar": -0.0038856508631456618,
+    "level_doublings": -1.1612537921498978
+   },
+   "culex, light traps, without": {
+    "timing": 0.10387811637642809,
+    "beyond_the_calendar": -0.026703669441874803,
+    "level_doublings": -0.5354169246373012
+   },
+   "culex, light traps, where: the mean": {
+    "timing": 0.034575673644808666,
+    "beyond_the_calendar": -0.1551032994141227,
+    "level_doublings": -0.1274454423391362
+   },
+   "culex, light traps, where: mean and share": {
+    "timing": 0.043616217591266285,
+    "beyond_the_calendar": -0.1146469318532223,
+    "level_doublings": -0.33641984838072947
+   }
+  },
+  "Norfolk County, Massachusetts": {
+   "floodwater, CO2 traps, without": {
+    "timing": 0.49651567944250874,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -4.8299422807451995
+   },
+   "floodwater, CO2 traps, where: the mean": {
+    "timing": 0.49111498257839736,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -3.2025650077630483
+   },
+   "floodwater, CO2 traps, where: mean and share": {
+    "timing": 0.48135888501742174,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -3.377511340143664
+   },
+   "snowmelt, CO2 traps, without": {
+    "timing": 0.937584390453359,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -2.823735364605229
+   },
+   "snowmelt, CO2 traps, where: the mean": {
+    "timing": 0.9334901354732135,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -2.6133531394902954
+   },
+   "snowmelt, CO2 traps, where: mean and share": {
+    "timing": 0.9419399808577692,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -2.64177097774106
+   },
+   "marsh, CO2 traps, without": {
+    "timing": 0.8301393728222997,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -5.4387084929771685
+   },
+   "marsh, CO2 traps, where: the mean": {
+    "timing": 0.8238675958188154,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -4.435863569273973
+   },
+   "marsh, CO2 traps, where: mean and share": {
+    "timing": 0.8189895470383277,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -4.533952938620006
+   },
+   "culex, CO2 traps, without": {
+    "timing": 0.6702090592334496,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -6.923072877509091
+   },
+   "culex, CO2 traps, where: the mean": {
+    "timing": 0.8015679442508713,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -5.40839751502724
+   },
+   "culex, CO2 traps, where: mean and share": {
+    "timing": 0.763240418118467,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -5.926365023172938
+   }
+  },
+  "Orange County, Florida": {
+   "floodwater, CO2 traps, without": {
+    "timing": 0.5669717954458144,
+    "beyond_the_calendar": 0.6761089656612045,
+    "level_doublings": 2.8025182550828744
+   },
+   "floodwater, CO2 traps, where: the mean": {
+    "timing": 0.5569987283888083,
+    "beyond_the_calendar": 0.6692203319068992,
+    "level_doublings": 2.3184101353331714
+   },
+   "floodwater, CO2 traps, where: mean and share": {
+    "timing": 0.5514578096621363,
+    "beyond_the_calendar": 0.6741467487736146,
+    "level_doublings": 2.259304624153808
+   },
+   "marsh, CO2 traps, without": {
+    "timing": 0.38680477861490437,
+    "beyond_the_calendar": 0.3989353929652438,
+    "level_doublings": 3.26088435128744
+   },
+   "marsh, CO2 traps, where: the mean": {
+    "timing": 0.3624262523305915,
+    "beyond_the_calendar": 0.3892495564137356,
+    "level_doublings": 2.5478115971083115
+   },
+   "marsh, CO2 traps, where: mean and share": {
+    "timing": 0.3546457469459322,
+    "beyond_the_calendar": 0.37814424381588574,
+    "level_doublings": 2.1446970078894037
+   },
+   "culex, CO2 traps, without": {
+    "timing": 0.5436250707062863,
+    "beyond_the_calendar": 0.6501826531677279,
+    "level_doublings": 3.4414382864384097
+   },
+   "culex, CO2 traps, where: the mean": {
+    "timing": 0.5428252558573045,
+    "beyond_the_calendar": 0.6493894165535957,
+    "level_doublings": 3.232417694871132
+   },
+   "culex, CO2 traps, where: mean and share": {
+    "timing": 0.5412842206537718,
+    "beyond_the_calendar": 0.6345266673624884,
+    "level_doublings": 2.747685074981694
+   }
+  },
+  "Riverside County, California": {
+   "marsh, CO2 traps, without": {
+    "timing": 0.030342181383013374,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -3.613315301271069
+   },
+   "marsh, CO2 traps, where: the mean": {
+    "timing": 0.03579037806870476,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -3.705005523498077
+   },
+   "marsh, CO2 traps, where: mean and share": {
+    "timing": 0.00983164152655253,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -3.7186895824434
+   },
+   "culex, CO2 traps, without": {
+    "timing": 0.23682839460690316,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -7.873203007108294
+   },
+   "culex, CO2 traps, where: the mean": {
+    "timing": 0.25992682125855443,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -7.883195523769124
+   },
+   "culex, CO2 traps, where: mean and share": {
+    "timing": 0.2560132009630211,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -7.951476252437632
+   }
+  },
+  "Salt Lake City, Utah": {
+   "floodwater, CO2 traps, without": {
+    "timing": 0.2761288156794806,
+    "beyond_the_calendar": 0.2697172429310733,
+    "level_doublings": -9.080248214516953
+   },
+   "floodwater, CO2 traps, where: the mean": {
+    "timing": 0.32406939871955504,
+    "beyond_the_calendar": 0.29544288607215186,
+    "level_doublings": -8.693430792071128
+   },
+   "floodwater, CO2 traps, where: mean and share": {
+    "timing": 0.3201253082736135,
+    "beyond_the_calendar": 0.28581264531613293,
+    "level_doublings": -8.721210230234695
+   },
+   "marsh, CO2 traps, without": {
+    "timing": 0.1373693686172633,
+    "beyond_the_calendar": 0.09095627390684767,
+    "level_doublings": -5.28645563278274
+   },
+   "marsh, CO2 traps, where: the mean": {
+    "timing": 0.3173418293256112,
+    "beyond_the_calendar": 0.07347036431049955,
+    "level_doublings": -5.105755433592026
+   },
+   "marsh, CO2 traps, where: mean and share": {
+    "timing": -0.018949516476819764,
+    "beyond_the_calendar": 0.02534313357833946,
+    "level_doublings": -5.317497670399329
+   },
+   "culex, CO2 traps, without": {
+    "timing": 0.7431781142483039,
+    "beyond_the_calendar": 0.08895372384309608,
+    "level_doublings": -8.6395774515641
+   },
+   "culex, CO2 traps, where: the mean": {
+    "timing": 0.739953476062459,
+    "beyond_the_calendar": 0.11431485787144681,
+    "level_doublings": -8.692727949739004
+   },
+   "culex, CO2 traps, where: mean and share": {
+    "timing": 0.7091125628560683,
+    "beyond_the_calendar": 0.11282832070801771,
+    "level_doublings": -8.762596500308574
+   },
+   "floodwater, light traps, without": {
+    "timing": -0.272808293372027,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -9.151649817699322
+   },
+   "floodwater, light traps, where: the mean": {
+    "timing": -0.15282142706431637,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -8.878340220031752
+   },
+   "floodwater, light traps, where: mean and share": {
+    "timing": -0.17533655444027457,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -8.819683958869142
+   },
+   "snowmelt, light traps, without": {
+    "timing": 0.34787089819595235,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -1.8183096896978248
+   },
+   "snowmelt, light traps, where: the mean": {
+    "timing": 0.3728202395826008,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -1.7906708357387857
+   },
+   "snowmelt, light traps, where: mean and share": {
+    "timing": 0.3898588141881168,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -1.8086701083056846
+   },
+   "marsh, light traps, without": {
+    "timing": 0.21079788005740877,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -4.0555466114948855
+   },
+   "marsh, light traps, where: the mean": {
+    "timing": 0.26858670698903486,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -3.84789261146566
+   },
+   "marsh, light traps, where: mean and share": {
+    "timing": 0.03180261741854097,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -4.114619356291836
+   },
+   "culex, light traps, without": {
+    "timing": 0.46135084427767364,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -8.730826049810487
+   },
+   "culex, light traps, where: the mean": {
+    "timing": 0.4705440900562852,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -8.787751495758556
+   },
+   "culex, light traps, where: mean and share": {
+    "timing": 0.401500938086304,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -8.85182013490564
+   }
+  },
+  "South Bend, Indiana": {
+   "floodwater, CO2 traps, without": {
+    "timing": 0.41292895370382976,
+    "beyond_the_calendar": 0.37449025034902356,
+    "level_doublings": -4.50856801161727
+   },
+   "floodwater, CO2 traps, where: the mean": {
+    "timing": 0.44416663710761606,
+    "beyond_the_calendar": 0.33109730073659266,
+    "level_doublings": -3.258411225318921
+   },
+   "floodwater, CO2 traps, where: mean and share": {
+    "timing": 0.4150178131334267,
+    "beyond_the_calendar": 0.30094931619813386,
+    "level_doublings": -3.186634938408424
+   },
+   "snowmelt, CO2 traps, without": {
+    "timing": 0.11583662653791377,
+    "beyond_the_calendar": -0.10249056139531904,
+    "level_doublings": -0.3333473043523425
+   },
+   "snowmelt, CO2 traps, where: the mean": {
+    "timing": 0.14180162752243222,
+    "beyond_the_calendar": -0.10164024020750165,
+    "level_doublings": -0.6066054275074481
+   },
+   "snowmelt, CO2 traps, where: mean and share": {
+    "timing": 0.16747244599623187,
+    "beyond_the_calendar": -0.0794435999267244,
+    "level_doublings": -0.4667147120811202
+   },
+   "marsh, CO2 traps, without": {
+    "timing": 0.383163813682731,
+    "beyond_the_calendar": -0.08771779371424412,
+    "level_doublings": -3.2359061164542795
+   },
+   "marsh, CO2 traps, where: the mean": {
+    "timing": 0.3809530951863607,
+    "beyond_the_calendar": -0.09022118227861887,
+    "level_doublings": -3.401293052333949
+   },
+   "marsh, CO2 traps, where: mean and share": {
+    "timing": 0.3949212461953323,
+    "beyond_the_calendar": -0.09048316611267797,
+    "level_doublings": -3.382740035076052
+   }
+  },
+  "Suffolk, Virginia": {
+   "floodwater, CO2 traps, without": {
+    "timing": 0.5710993221480992,
+    "beyond_the_calendar": 0.5182472754871056,
+    "level_doublings": -3.010596424979391
+   },
+   "floodwater, CO2 traps, where: the mean": {
+    "timing": 0.6002425862537621,
+    "beyond_the_calendar": 0.5374790886893792,
+    "level_doublings": -1.881690409842503
+   },
+   "floodwater, CO2 traps, where: mean and share": {
+    "timing": 0.5951700941304156,
+    "beyond_the_calendar": 0.5317333405754943,
+    "level_doublings": -2.353499784155667
+   },
+   "snowmelt, CO2 traps, without": {
+    "timing": 0.6263574548087655,
+    "beyond_the_calendar": 0.3120413786201551,
+    "level_doublings": -5.810568258564328
+   },
+   "snowmelt, CO2 traps, where: the mean": {
+    "timing": 0.6425582883167814,
+    "beyond_the_calendar": 0.2903403323125436,
+    "level_doublings": -6.300441571607052
+   },
+   "snowmelt, CO2 traps, where: mean and share": {
+    "timing": 0.6361476659900317,
+    "beyond_the_calendar": 0.2995520879551045,
+    "level_doublings": -6.32757032931266
+   },
+   "marsh, CO2 traps, without": {
+    "timing": 0.3515525740897612,
+    "beyond_the_calendar": 0.22249221375955577,
+    "level_doublings": -4.982601868284861
+   },
+   "marsh, CO2 traps, where: the mean": {
+    "timing": 0.336335584541495,
+    "beyond_the_calendar": 0.22517579781426153,
+    "level_doublings": -4.856958910281276
+   },
+   "marsh, CO2 traps, where: mean and share": {
+    "timing": 0.3666465562932058,
+    "beyond_the_calendar": 0.23257763894215192,
+    "level_doublings": -4.542256840317332
+   },
+   "culex, CO2 traps, without": {
+    "timing": 0.09783991976419879,
+    "beyond_the_calendar": 0.09234846950665991,
+    "level_doublings": -3.6697763427389054
+   },
+   "culex, CO2 traps, where: the mean": {
+    "timing": 0.16164577358825072,
+    "beyond_the_calendar": 0.15540773378180614,
+    "level_doublings": -2.743238829340587
+   },
+   "culex, CO2 traps, where: mean and share": {
+    "timing": 0.18700510717656157,
+    "beyond_the_calendar": 0.1715932035583203,
+    "level_doublings": -2.3095257409066954
+   }
+  },
+  "Indianapolis, Indiana": {
+   "floodwater, light traps, without": {
+    "timing": 0.6798880741509186,
+    "beyond_the_calendar": 0.5274488845886113,
+    "level_doublings": -3.470926470614719
+   },
+   "floodwater, light traps, where: the mean": {
+    "timing": 0.7086375333665772,
+    "beyond_the_calendar": 0.5079866264867672,
+    "level_doublings": -1.855192333255786
+   },
+   "floodwater, light traps, where: mean and share": {
+    "timing": 0.7027073823818514,
+    "beyond_the_calendar": 0.49817902327234553,
+    "level_doublings": -1.6151012498662802
+   },
+   "marsh, light traps, without": {
+    "timing": 0.4356025338751399,
+    "beyond_the_calendar": 0.16727689577496574,
+    "level_doublings": -0.5952371105611435
+   },
+   "marsh, light traps, where: the mean": {
+    "timing": 0.4758714004885035,
+    "beyond_the_calendar": 0.16102416242144238,
+    "level_doublings": -0.6613725151917796
+   },
+   "marsh, light traps, where: mean and share": {
+    "timing": 0.4842911396517562,
+    "beyond_the_calendar": 0.1621375228135801,
+    "level_doublings": -0.6739796902292762
+   }
+  },
+  "Montana statewide": {
+   "floodwater, light traps, without": {
+    "timing": 0.32318392983191496,
+    "beyond_the_calendar": 0.2172803024216336,
+    "level_doublings": -4.944734764107526
+   },
+   "floodwater, light traps, where: the mean": {
+    "timing": 0.314475128882163,
+    "beyond_the_calendar": 0.2088965722915438,
+    "level_doublings": -4.840853253922636
+   },
+   "floodwater, light traps, where: mean and share": {
+    "timing": 0.32045679986656667,
+    "beyond_the_calendar": 0.21518658276354652,
+    "level_doublings": -4.827790597663732
+   },
+   "snowmelt, light traps, without": {
+    "timing": 0.5647230370249416,
+    "beyond_the_calendar": 0.30827799978994097,
+    "level_doublings": -0.9551895258524907
+   },
+   "snowmelt, light traps, where: the mean": {
+    "timing": 0.5636567707552175,
+    "beyond_the_calendar": 0.3016949306031298,
+    "level_doublings": -0.8008941049648641
+   },
+   "snowmelt, light traps, where: mean and share": {
+    "timing": 0.566018580216115,
+    "beyond_the_calendar": 0.30984566956939924,
+    "level_doublings": -0.8898499369624652
+   },
+   "marsh, light traps, without": {
+    "timing": 0.049121048251893784,
+    "beyond_the_calendar": 0.11373947291441183,
+    "level_doublings": -2.6179441003318304
+   },
+   "marsh, light traps, where: the mean": {
+    "timing": 0.0535447495568109,
+    "beyond_the_calendar": 0.0989711343356319,
+    "level_doublings": -2.782734083033572
+   },
+   "marsh, light traps, where: mean and share": {
+    "timing": 0.056757132607084516,
+    "beyond_the_calendar": 0.1289928062405011,
+    "level_doublings": -2.8376909560139536
+   },
+   "culex, light traps, without": {
+    "timing": 0.5233105244397226,
+    "beyond_the_calendar": 0.16075614126296384,
+    "level_doublings": -3.2888292281583427
+   },
+   "culex, light traps, where: the mean": {
+    "timing": 0.5189406365079604,
+    "beyond_the_calendar": 0.15793836899369265,
+    "level_doublings": -3.3307663525657443
+   },
+   "culex, light traps, where: mean and share": {
+    "timing": 0.5168099153141166,
+    "beyond_the_calendar": 0.1460676930568748,
+    "level_doublings": -3.3180611849759374
+   }
+  },
+  "North Dakota statewide": {
+   "floodwater, light traps, without": {
+    "timing": 0.4146238705263908,
+    "beyond_the_calendar": 0.2972550682986791,
+    "level_doublings": 0.8289827478815535
+   },
+   "floodwater, light traps, where: the mean": {
+    "timing": 0.39081781709043983,
+    "beyond_the_calendar": 0.29630070462769,
+    "level_doublings": 0.8245060512125101
+   },
+   "floodwater, light traps, where: mean and share": {
+    "timing": 0.40860852255861885,
+    "beyond_the_calendar": 0.3126871937812711,
+    "level_doublings": 0.7803930767640723
+   },
+   "marsh, light traps, without": {
+    "timing": 0.1894217541963276,
+    "beyond_the_calendar": 0.2974455082148855,
+    "level_doublings": 5.778450242681752
+   },
+   "marsh, light traps, where: the mean": {
+    "timing": 0.15137845518118923,
+    "beyond_the_calendar": 0.26721317151711366,
+    "level_doublings": 5.858077392890942
+   },
+   "marsh, light traps, where: mean and share": {
+    "timing": 0.1348091185610828,
+    "beyond_the_calendar": 0.28385069510569416,
+    "level_doublings": 5.768655417147926
+   },
+   "culex, light traps, without": {
+    "timing": 0.4827864657862456,
+    "beyond_the_calendar": 0.18934705077820677,
+    "level_doublings": -0.47861876191705255
+   },
+   "culex, light traps, where: the mean": {
+    "timing": 0.4631764739677146,
+    "beyond_the_calendar": 0.15537733072488358,
+    "level_doublings": -0.2570352522303217
+   },
+   "culex, light traps, where: mean and share": {
+    "timing": 0.4677214981131554,
+    "beyond_the_calendar": 0.14276934263603472,
+    "level_doublings": -0.011634684312600714
+   }
+  },
+  "South Walton County, Florida": {
+   "floodwater, light traps, without": {
+    "timing": 0.5524918186246779,
+    "beyond_the_calendar": 0.5553531217401819,
+    "level_doublings": 2.5887380162206437
+   },
+   "floodwater, light traps, where: the mean": {
+    "timing": 0.5558193738037759,
+    "beyond_the_calendar": 0.5529994393791854,
+    "level_doublings": 2.359957350643828
+   },
+   "floodwater, light traps, where: mean and share": {
+    "timing": 0.5597283846288641,
+    "beyond_the_calendar": 0.5563009437314117,
+    "level_doublings": 1.954739377661089
+   },
+   "marsh, light traps, without": {
+    "timing": 0.48964302409699995,
+    "beyond_the_calendar": 0.29635782492598833,
+    "level_doublings": 3.8762318080103233
+   },
+   "marsh, light traps, where: the mean": {
+    "timing": 0.45873054879230407,
+    "beyond_the_calendar": 0.26909974168456496,
+    "level_doublings": 3.170155301161336
+   },
+   "marsh, light traps, where: mean and share": {
+    "timing": 0.4631796468022836,
+    "beyond_the_calendar": 0.2710719364950369,
+    "level_doublings": 2.4786352064352175
+   },
+   "culex, light traps, without": {
+    "timing": 0.3268459152445972,
+    "beyond_the_calendar": 0.5136700383119522,
+    "level_doublings": 3.5722730017477904
+   },
+   "culex, light traps, where: the mean": {
+    "timing": 0.3305554012532564,
+    "beyond_the_calendar": 0.5090617199744588,
+    "level_doublings": 3.5104222210245806
+   },
+   "culex, light traps, where: mean and share": {
+    "timing": 0.34111095788795803,
+    "beyond_the_calendar": 0.5135419690021479,
+    "level_doublings": 3.0936813013719777
+   }
+  },
+  "St Augustine, Florida": {
+   "floodwater, light traps, without": {
+    "timing": 0.6105382905017029,
+    "beyond_the_calendar": 0.3860763282407869,
+    "level_doublings": -0.9126523385251644
+   },
+   "floodwater, light traps, where: the mean": {
+    "timing": 0.5865404920421888,
+    "beyond_the_calendar": 0.38853356198131067,
+    "level_doublings": -0.49414732627445945
+   },
+   "floodwater, light traps, where: mean and share": {
+    "timing": 0.590068795094364,
+    "beyond_the_calendar": 0.4009318884275654,
+    "level_doublings": -0.258181372003195
+   },
+   "marsh, light traps, without": {
+    "timing": 0.12234404445608121,
+    "beyond_the_calendar": 0.20717821952935717,
+    "level_doublings": 2.551021378021973
+   },
+   "marsh, light traps, where: the mean": {
+    "timing": 0.13355994892505454,
+    "beyond_the_calendar": 0.21175264710837555,
+    "level_doublings": 2.427170024302047
+   },
+   "marsh, light traps, where: mean and share": {
+    "timing": 0.14149516323359929,
+    "beyond_the_calendar": 0.22429337934168947,
+    "level_doublings": 1.3784888439278848
+   },
+   "culex, light traps, without": {
+    "timing": 0.4058801302821652,
+    "beyond_the_calendar": 0.1980987952627708,
+    "level_doublings": 3.9592020197306175
+   },
+   "culex, light traps, where: the mean": {
+    "timing": 0.39921507946216545,
+    "beyond_the_calendar": 0.2106840344777837,
+    "level_doublings": 3.338024938820317
+   },
+   "culex, light traps, where: mean and share": {
+    "timing": 0.3652496959814997,
+    "beyond_the_calendar": 0.1748946352842048,
+    "level_doublings": 2.945942211631264
+   }
+  },
+  "Toledo, Ohio": {
+   "floodwater, light traps, without": {
+    "timing": 0.5977710381922204,
+    "beyond_the_calendar": 0.6750477419360311,
+    "level_doublings": -0.8703510921793959
+   },
+   "floodwater, light traps, where: the mean": {
+    "timing": 0.6073106049116267,
+    "beyond_the_calendar": 0.6890558981813912,
+    "level_doublings": -0.04132068437171776
+   },
+   "floodwater, light traps, where: mean and share": {
+    "timing": 0.5973458384889713,
+    "beyond_the_calendar": 0.6724385860167642,
+    "level_doublings": 0.013939084065245346
+   },
+   "marsh, light traps, without": {
+    "timing": 0.3479113971784565,
+    "beyond_the_calendar": 0.3181631563991336,
+    "level_doublings": -0.14381058353124293
+   },
+   "marsh, light traps, where: the mean": {
+    "timing": 0.3631636485310288,
+    "beyond_the_calendar": 0.3277364705999604,
+    "level_doublings": -0.511936824592255
+   },
+   "marsh, light traps, where: mean and share": {
+    "timing": 0.3503004169272113,
+    "beyond_the_calendar": 0.2954464489836441,
+    "level_doublings": -0.4356349840033853
+   }
+  }
+ },
+ "summary": {
+  "culex / where: mean and share": {
+   "series": 19,
+   "timing_median": 0.4677214981131554,
+   "level_error_mean": 3.613902559255713,
+   "level_error_median": 2.747685074981694
+  },
+  "culex / where: the mean": {
+   "series": 19,
+   "timing_median": 0.4705440900562852,
+   "level_error_mean": 3.570603075620968,
+   "level_error_median": 3.232417694871132
+  },
+  "culex / without": {
+   "series": 19,
+   "timing_median": 0.4827864657862456,
+   "level_error_mean": 3.935527439848577,
+   "level_error_median": 3.4414382864384097
+  },
+  "floodwater / where: mean and share": {
+   "series": 21,
+   "timing_median": 0.5001999532030608,
+   "level_error_mean": 2.90151767209048,
+   "level_error_median": 2.7577866842641607
+  },
+  "floodwater / where: the mean": {
+   "series": 21,
+   "timing_median": 0.5114675082689084,
+   "level_error_mean": 2.809853332911054,
+   "level_error_median": 2.5786127896137376
+  },
+  "floodwater / without": {
+   "series": 21,
+   "timing_median": 0.48777979704207164,
+   "level_error_mean": 3.385366155205705,
+   "level_error_median": 3.3298823859495488
+  },
+  "marsh / where: mean and share": {
+   "series": 22,
+   "timing_median": 0.19831541417211318,
+   "level_error_mean": 2.8579591984555015,
+   "level_error_median": 2.763718521482728
+  },
+  "marsh / where: the mean": {
+   "series": 22,
+   "timing_median": 0.28303042196559697,
+   "level_error_mean": 2.931682874536906,
+   "level_error_median": 2.97455232472113
+  },
+  "marsh / without": {
+   "series": 22,
+   "timing_median": 0.21068987909989537,
+   "level_error_mean": 2.9945763936666254,
+   "level_error_median": 3.24839523387086
+  },
+  "snowmelt / where: mean and share": {
+   "series": 6,
+   "timing_median": 0.5865755690229622,
+   "level_error_mean": 2.8995802944858315,
+   "level_error_median": 2.4020180682747725
+  },
+  "snowmelt / where: the mean": {
+   "series": 6,
+   "timing_median": 0.5800693665057878,
+   "level_error_mean": 2.9203077809605085,
+   "level_error_median": 2.387092062363767
+  },
+  "snowmelt / without": {
+   "series": 6,
+   "timing_median": 0.5748035896660901,
+   "level_error_mean": 2.6394699845261487,
+   "level_error_median": 2.2069821875939626
+  },
+  "floodwater / where: the mean / network by network": {
+   "networks": 13,
+   "level_error_was": 3.385366155205705,
+   "level_error_now": 2.809853332911054,
+   "change": -0.5755128222946516,
+   "range": [
+    -0.8605702804767736,
+    -0.31044223723740355
+   ],
+   "closer": 10,
+   "further": 2,
+   "spread_was": 1.8626163596231886,
+   "spread_now": 1.7478930612046037
+  },
+  "floodwater / where: mean and share / network by network": {
+   "networks": 13,
+   "level_error_was": 3.385366155205705,
+   "level_error_now": 2.90151767209048,
+   "change": -0.48384848311522527,
+   "range": [
+    -0.8059863937364808,
+    -0.18617110511784762
+   ],
+   "closer": 9,
+   "further": 3,
+   "spread_was": 1.8626163596231886,
+   "spread_now": 1.6873229770353761
+  },
+  "snowmelt / where: the mean / network by network": {
+   "networks": 4,
+   "level_error_was": 2.6394699845261487,
+   "level_error_now": 2.9203077809605085,
+   "change": 0.28083779643435947,
+   "range": [
+    0.031437949020086065,
+    0.4962660117796831
+   ],
+   "closer": 1,
+   "further": 3,
+   "spread_was": 1.6776818270586296,
+   "spread_now": 1.536589574588165
+  },
+  "snowmelt / where: mean and share / network by network": {
+   "networks": 4,
+   "level_error_was": 2.6394699845261487,
+   "level_error_now": 2.8995802944858315,
+   "change": 0.26011030995968254,
+   "range": [
+    -0.007222772461043636,
+    0.5307605901176965
+   ],
+   "closer": 1,
+   "further": 3,
+   "spread_was": 1.6776818270586296,
+   "spread_now": 1.5850903590410286
+  },
+  "marsh / where: the mean / network by network": {
+   "networks": 14,
+   "level_error_was": 2.9945763936666254,
+   "level_error_now": 2.931682874536906,
+   "change": -0.06289351912971955,
+   "range": [
+    -0.262733067855446,
+    0.1293183802307768
+   ],
+   "closer": 6,
+   "further": 4,
+   "spread_was": 2.12637625762982,
+   "spread_now": 1.8968419296779084
+  },
+  "marsh / where: mean and share / network by network": {
+   "networks": 14,
+   "level_error_was": 2.9945763936666254,
+   "level_error_now": 2.8579591984555015,
+   "change": -0.13661719521112348,
+   "range": [
+    -0.3720371250379049,
+    0.07189024739891163
+   ],
+   "closer": 6,
+   "further": 6,
+   "spread_was": 2.12637625762982,
+   "spread_now": 2.002350474608771
+  },
+  "culex / where: the mean / network by network": {
+   "networks": 13,
+   "level_error_was": 3.935527439848577,
+   "level_error_now": 3.570603075620968,
+   "change": -0.36492436422760915,
+   "range": [
+    -0.6053125246381432,
+    -0.13363875458670893
+   ],
+   "closer": 9,
+   "further": 1,
+   "spread_was": 2.7780872326450514,
+   "spread_now": 2.7628776541212168
+  },
+  "culex / where: mean and share / network by network": {
+   "networks": 13,
+   "level_error_was": 3.935527439848577,
+   "level_error_now": 3.613902559255713,
+   "change": -0.3216248805928647,
+   "range": [
+    -0.5765570067888971,
+    -0.06570205946464319
+   ],
+   "closer": 7,
+   "further": 3,
+   "spread_was": 2.7780872326450514,
+   "spread_now": 2.705008939101347
+  },
+  "whole catch": {
+   "networks": 14,
+   "gap_size_without": 3.5268212220877344,
+   "gap_size_with": 3.3271614794134483,
+   "against_other_towns_without": 2.1904540570355953,
+   "against_other_towns_with": 1.9555717018919054,
+   "change": -0.23488235514368974,
+   "range": [
+    -0.3830503527776532,
+    -0.07104768514329578
+   ],
+   "closer": 10,
+   "further": 2,
+   "by_network": {
+    "Ada County (Boise), Idaho": [
+     -2.7712929454931374,
+     -2.638864119687646
+    ],
+    "Collier County, Florida": [
+     -3.619410692143527,
+     -3.550842378211396
+    ],
+    "Columbus, Ohio": [
+     -2.2138496630124767,
+     -1.3150780742422215
+    ],
+    "Hernando County, Florida": [
+     1.0937045874659277,
+     1.1359794192388781
+    ],
+    "Las Vegas, Nevada": [
+     -3.765701800989814,
+     -3.739960490378588
+    ],
+    "Lee County, Florida": [
+     -1.339332615984529,
+     -1.3675672136007837
+    ],
+    "Manatee County, Florida": [
+     -2.972601708505305,
+     -2.929299797309733
+    ],
+    "Maryland statewide": [
+     -2.1067357379876768,
+     -1.7395112368722245
+    ],
+    "Norfolk County, Massachusetts": [
+     -4.89299483334919,
+     -4.4779418253282115
+    ],
+    "Orange County, Florida": [
+     3.2253354875115225,
+     3.156831160744234
+    ],
+    "Riverside County, California": [
+     -5.116398942648284,
+     -5.680124952865955
+    ],
+    "Salt Lake City, Utah": [
+     -8.660409284552284,
+     -8.431336409934465
+    ],
+    "South Bend, Indiana": [
+     -3.55809957011049,
+     -3.0404975113273927
+    ],
+    "Suffolk, Virginia": [
+     -4.039629239474124,
+     -3.3764261220465457
+    ]
+   }
+  },
+  "when, town by town / floodwater": {
+   "networks": 18,
+   "median_gain": -0.011665543009726942,
+   "median_dummy": -0.04144196342368761,
+   "beat_dummy": 9
+  },
+  "when, town by town / marsh": {
+   "networks": 18,
+   "median_gain": -0.003479504913853307,
+   "median_dummy": -0.020992063294264562,
+   "beat_dummy": 8
+  },
+  "when, town by town / culex": {
+   "networks": 15,
+   "median_gain": -0.017119149639391207,
+   "median_dummy": -0.036183235206179276,
+   "beat_dummy": 9
+  },
+  "when, town by town / snowmelt": {
+   "networks": 4,
+   "median_gain": -0.00817596176553037,
+   "median_dummy": 0.014881357615801893,
+   "beat_dummy": 0
+  }
+ },
+ "when_town_by_town": {
+  "Ada County (Boise), Idaho": {
+   "floodwater": {
+    "nights": 1284,
+    "timing": 0.2567115849140442,
+    "gain": -0.004108767413749159,
+    "range": [
+     -0.05059908852829899,
+     0.03763715178155834
+    ],
+    "dummy": -0.06807140907694983
+   },
+   "marsh": {
+    "nights": 1284,
+    "timing": 0.4561240416112637,
+    "gain": -0.06257081699844419,
+    "range": [
+     -0.11581410120388723,
+     0.0015116061404219824
+    ],
+    "dummy": -0.09210803315151456
+   },
+   "culex": {
+    "nights": 1284,
+    "timing": 0.7621082127319933,
+    "gain": -0.034080261968365444,
+    "range": [
+     -0.072643392677502,
+     -0.0011601862647474999
+    ],
+    "dummy": -0.06397598624342349
+   }
+  },
+  "Collier County, Florida": {
+   "floodwater": {
+    "nights": 277,
+    "timing": 0.5117004681881118,
+    "gain": -0.004696190122220223,
+    "range": [
+     -0.07583386673089107,
+     0.06006608140354421
+    ],
+    "dummy": -0.0238664331879756
+   },
+   "marsh": {
+    "nights": 277,
+    "timing": -0.05129199323565009,
+    "gain": 0.045272907704355186,
+    "range": [
+     -0.04645144399118806,
+     0.122442408837937
+    ],
+    "dummy": -0.026770870177755535
+   },
+   "culex": {
+    "nights": 277,
+    "timing": 0.6011473253033494,
+    "gain": 0.05738976968802301,
+    "range": [
+     0.01236628203162732,
+     0.10457552037284529
+    ],
+    "dummy": -0.036183235206179276
+   }
+  },
+  "Columbus, Ohio": {
+   "floodwater": {
+    "nights": 80,
+    "timing": -0.2546371258211788,
+    "gain": -0.0628660570476316,
+    "range": [
+     -0.19607778728131814,
+     0.07213273502173634
+    ],
+    "dummy": -0.09468193781105694
+   },
+   "marsh": {
+    "nights": 80,
+    "timing": -0.01010930316063839,
+    "gain": 0.225132262193452,
+    "range": [
+     -0.050255218721167984,
+     0.5276507809129543
+    ],
+    "dummy": 0.21885214490629812
+   },
+   "culex": {
+    "nights": 80,
+    "timing": -0.531368056094207,
+    "gain": 0.09110612182452771,
+    "range": [
+     -0.07208708904667606,
+     0.26795093683883847
+    ],
+    "dummy": -0.0034775202462755672
+   }
+  },
+  "Hernando County, Florida": {
+   "floodwater": {
+    "nights": 162,
+    "timing": 0.38379013238625376,
+    "gain": 0.053207737211514394,
+    "range": [
+     -0.05466857141821821,
+     0.1658824395941516
+    ],
+    "dummy": -0.09276094944154534
+   },
+   "marsh": {
+    "nights": 162,
+    "timing": 0.2249394518826808,
+    "gain": -0.0032847439129684852,
+    "range": [
+     -0.12450472020682056,
+     0.12687491541134543
+    ],
+    "dummy": -0.15764478062809845
+   },
+   "culex": {
+    "nights": 162,
+    "timing": 0.3149089085180362,
+    "gain": -0.011632279132878565,
+    "range": [
+     -0.11554993510098605,
+     0.08675652190780775
+    ],
+    "dummy": 0.047096899189656094
+   }
+  },
+  "Indianapolis, Indiana": {
+   "floodwater": {
+    "nights": 1678,
+    "timing": 0.6158316941723568,
+    "gain": -0.028016820885146343,
+    "range": [
+     -0.059637964632344505,
+     0.0024171453035726027
+    ],
+    "dummy": -0.038390666969281395
+   },
+   "marsh": {
+    "nights": 1678,
+    "timing": 0.6215885020630051,
+    "gain": 0.0065991533208255015,
+    "range": [
+     -0.026555122415070125,
+     0.03592063037476893
+    ],
+    "dummy": -0.005253958785726209
+   }
+  },
+  "Las Vegas, Nevada": {
+   "floodwater": {
+    "nights": 106,
+    "timing": 0.012432839556579206,
+    "gain": -0.1060846571734158,
+    "range": [
+     -0.2157815163691568,
+     0.02205807836713244
+    ],
+    "dummy": 0.002445346728951475
+   },
+   "marsh": {
+    "nights": 106,
+    "timing": 0.12328373359590811,
+    "gain": -0.2530463794990446,
+    "range": [
+     -0.5181106735433233,
+     -0.016371110667313265
+    ],
+    "dummy": 0.19209978313540327
+   },
+   "culex": {
+    "nights": 106,
+    "timing": 0.2210618359801295,
+    "gain": -0.22071913807900218,
+    "range": [
+     -0.3844272906113606,
+     -0.06692236544575728
+    ],
+    "dummy": -0.14112472713653512
+   }
+  },
+  "Lee County, Florida": {
+   "floodwater": {
+    "nights": 423,
+    "timing": 0.6711203856770765,
+    "gain": -0.03196785492925891,
+    "range": [
+     -0.08795782411453301,
+     0.0091696695731577
+    ],
+    "dummy": -0.04449325987809383
+   },
+   "marsh": {
+    "nights": 423,
+    "timing": 0.5099021866912933,
+    "gain": 0.003909518861738626,
+    "range": [
+     -0.02981277341793303,
+     0.04371647254347252
+    ],
+    "dummy": -0.007116922597900088
+   },
+   "culex": {
+    "nights": 423,
+    "timing": 0.6244411937569685,
+    "gain": -0.017119149639391207,
+    "range": [
+     -0.05546164836708007,
+     0.024262287409026768
+    ],
+    "dummy": -0.08842167711301807
+   }
+  },
+  "Manatee County, Florida": {
+   "floodwater": {
+    "nights": 1227,
+    "timing": 0.5899700265527968,
+    "gain": -0.036559169689156734,
+    "range": [
+     -0.0674413014712686,
+     -0.004935617208000406
+    ],
+    "dummy": 0.0019151987657100022
+   },
+   "marsh": {
+    "nights": 1227,
+    "timing": 0.4418493453439904,
+    "gain": -0.004815913657171822,
+    "range": [
+     -0.052517685509333646,
+     0.03894699924275176
+    ],
+    "dummy": -0.0015015303676142455
+   },
+   "culex": {
+    "nights": 1227,
+    "timing": 0.6005251157497953,
+    "gain": 0.010389643394788095,
+    "range": [
+     -0.030965641009354908,
+     0.04986048419262037
+    ],
+    "dummy": -0.03188681297788232
+   }
+  },
+  "Maryland statewide": {
+   "floodwater": {
+    "nights": 1267,
+    "timing": 0.2818121153928125,
+    "gain": -0.04558022529830963,
+    "range": [
+     -0.10912728964509094,
+     0.015367117680700952
+    ],
+    "dummy": 0.02424450701268782
+   },
+   "snowmelt": {
+    "nights": 1267,
+    "timing": 0.6087905042246134,
+    "gain": -0.002645967227324797,
+    "range": [
+     -0.024069361398400397,
+     0.014532937183390368
+    ],
+    "dummy": 0.02867080001363187
+   },
+   "marsh": {
+    "nights": 1267,
+    "timing": 0.35590270322902945,
+    "gain": -0.0036742659147381285,
+    "range": [
+     -0.031004791514593823,
+     0.027633798145889704
+    ],
+    "dummy": 0.0007077449613231979
+   },
+   "culex": {
+    "nights": 1267,
+    "timing": 0.20721948531401083,
+    "gain": -0.09622961500245902,
+    "range": [
+     -0.15056097459591464,
+     -0.042126878850040184
+    ],
+    "dummy": -0.024611706791615673
+   }
+  },
+  "Montana statewide": {
+   "floodwater": {
+    "nights": 450,
+    "timing": 0.20925872049450014,
+    "gain": 0.011219038799381242,
+    "range": [
+     -0.054047826665326475,
+     0.08026179705631942
+    ],
+    "dummy": -0.12545182117630654
+   },
+   "snowmelt": {
+    "nights": 450,
+    "timing": 0.44718977445477487,
+    "gain": -0.013705956303735944,
+    "range": [
+     -0.069943124334431,
+     0.03317710931322344
+    ],
+    "dummy": -0.01030459788964766
+   },
+   "marsh": {
+    "nights": 450,
+    "timing": 0.25986672366053737,
+    "gain": 0.01511039111091289,
+    "range": [
+     -0.0660632683554073,
+     0.08045717213601236
+    ],
+    "dummy": -0.059081581431287805
+   },
+   "culex": {
+    "nights": 450,
+    "timing": 0.45383059516542756,
+    "gain": -0.05371950875328446,
+    "range": [
+     -0.11407664925553276,
+     0.0013382875955857058
+    ],
+    "dummy": 0.02755766635433221
+   }
+  },
+  "North Dakota statewide": {
+   "floodwater": {
+    "nights": 178,
+    "timing": 0.3405613304097215,
+    "gain": -0.08070271380420607,
+    "range": [
+     -0.20712673744686122,
+     0.04811916333807406
+    ],
+    "dummy": -0.07413248425998281
+   },
+   "marsh": {
+    "nights": 178,
+    "timing": 0.4259974276792143,
+    "gain": -0.12924029797155684,
+    "range": [
+     -0.2368448587510113,
+     -0.02514225744900666
+    ],
+    "dummy": -0.10606109236350925
+   },
+   "culex": {
+    "nights": 178,
+    "timing": 0.3499983509619122,
+    "gain": -0.09612821392642945,
+    "range": [
+     -0.21761677844688285,
+     0.019625735334333275
+    ],
+    "dummy": 0.008462927256478792
+   }
+  },
+  "Orange County, Florida": {
+   "floodwater": {
+    "nights": 127,
+    "timing": 0.33775963462222935,
+    "gain": -0.039856679054719346,
+    "range": [
+     -0.12295055262979636,
+     0.027711849570653854
+    ],
+    "dummy": -0.05956850053271234
+   },
+   "marsh": {
+    "nights": 127,
+    "timing": -0.13784141185148052,
+    "gain": 0.05593965760748916,
+    "range": [
+     -0.05283899724829114,
+     0.17163593152419207
+    ],
+    "dummy": -0.08852321663988472
+   },
+   "culex": {
+    "nights": 127,
+    "timing": 0.11904753389507279,
+    "gain": -0.019563492934918603,
+    "range": [
+     -0.11106021982742895,
+     0.061033759494833986
+    ],
+    "dummy": -0.09628157205621973
+   }
+  },
+  "Salt Lake City, Utah": {
+   "floodwater": {
+    "nights": 205,
+    "timing": 0.34816671065357074,
+    "gain": 0.09225699562853523,
+    "range": [
+     -0.024451251396294216,
+     0.19716138514412337
+    ],
+    "dummy": 0.03341838590101004
+   },
+   "marsh": {
+    "nights": 205,
+    "timing": 0.7752477106193548,
+    "gain": 0.033436734416758096,
+    "range": [
+     -0.013283250174662113,
+     0.09145944395341123
+    ],
+    "dummy": -0.005800015935697567
+   },
+   "culex": {
+    "nights": 205,
+    "timing": 0.8239590636180645,
+    "gain": -0.006983523518159562,
+    "range": [
+     -0.036034338211114944,
+     0.024679052765894747
+    ],
+    "dummy": -0.05739001987098136
+   }
+  },
+  "South Bend, Indiana": {
+   "floodwater": {
+    "nights": 289,
+    "timing": 0.11435060739674924,
+    "gain": 0.26252962247214695,
+    "range": [
+     0.059016591265191404,
+     0.4069130395292679
+    ],
+    "dummy": 0.2063170472686734
+   },
+   "snowmelt": {
+    "nights": 289,
+    "timing": -0.2516966691189952,
+    "gain": 0.03921403822568292,
+    "range": [
+     -0.13659361176356827,
+     0.1884291693949168
+    ],
+    "dummy": 0.15384456029921006
+   },
+   "marsh": {
+    "nights": 289,
+    "timing": 0.27853499621399624,
+    "gain": -0.07571042483937895,
+    "range": [
+     -0.21735076701875775,
+     0.06711854837479271
+    ],
+    "dummy": -0.06114919298995014
+   }
+  },
+  "South Walton County, Florida": {
+   "floodwater": {
+    "nights": 338,
+    "timing": 0.425802986950533,
+    "gain": 0.014835792754235855,
+    "range": [
+     -0.05053941350505677,
+     0.07490175160540206
+    ],
+    "dummy": 0.0390247171467783
+   },
+   "marsh": {
+    "nights": 338,
+    "timing": 0.6127743089173736,
+    "gain": -0.025944432849099974,
+    "range": [
+     -0.06493758834113685,
+     0.005954903184054913
+    ],
+    "dummy": -0.02081826904696127
+   },
+   "culex": {
+    "nights": 338,
+    "timing": 0.35203368481301983,
+    "gain": 0.024203823566595783,
+    "range": [
+     -0.04700197954863404,
+     0.08358995662308
+    ],
+    "dummy": -0.04029866573515545
+   }
+  },
+  "St Augustine, Florida": {
+   "floodwater": {
+    "nights": 242,
+    "timing": 0.5650244494870086,
+    "gain": -0.011580364637978624,
+    "range": [
+     -0.0602802315719353,
+     0.03320841519946892
+    ],
+    "dummy": -0.10522370608314208
+   },
+   "marsh": {
+    "nights": 242,
+    "timing": -0.020593422841050243,
+    "gain": -0.0056467557216597596,
+    "range": [
+     -0.12005382164905666,
+     0.09712942859856057
+    ],
+    "dummy": 0.039786341020140045
+   },
+   "culex": {
+    "nights": 242,
+    "timing": 0.33498072829627384,
+    "gain": -0.09215200858546801,
+    "range": [
+     -0.1599749884705791,
+     -0.026421003998129113
+    ],
+    "dummy": 0.0030519934189287556
+   }
+  },
+  "Suffolk, Virginia": {
+   "floodwater": {
+    "nights": 1036,
+    "timing": 0.5827438136395041,
+    "gain": -0.01175072138147526,
+    "range": [
+     -0.03779000879383189,
+     0.01694349405749847
+    ],
+    "dummy": -0.03189549025239857
+   },
+   "snowmelt": {
+    "nights": 1036,
+    "timing": 0.6398573884237378,
+    "gain": -0.01866078438134422,
+    "range": [
+     -0.05134886541520824,
+     0.008895686540704197
+    ],
+    "dummy": 0.0010919152179719172
+   },
+   "marsh": {
+    "nights": 1036,
+    "timing": 0.5504335803072805,
+    "gain": 0.05476471737645394,
+    "range": [
+     0.021347675557184666,
+     0.09153375177767145
+    ],
+    "dummy": -0.021165857541567856
+   },
+   "culex": {
+    "nights": 1036,
+    "timing": 0.4284228744362086,
+    "gain": 0.023604283334583198,
+    "range": [
+     -0.008249839119968457,
+     0.060761986060746835
+    ],
+    "dummy": -0.05150088124013669
+   }
+  },
+  "Toledo, Ohio": {
+   "floodwater": {
+    "nights": 258,
+    "timing": 0.3035117549140997,
+    "gain": 0.046102982735300835,
+    "range": [
+     -0.15958956761904827,
+     0.2526155825961846
+    ],
+    "dummy": -0.14938619748243687
+   },
+   "marsh": {
+    "nights": 258,
+    "timing": 0.2988660511481583,
+    "gain": -0.14416133900187864,
+    "range": [
+     -0.2638185667096162,
+     -0.012623077787254999
+    ],
+    "dummy": -0.32708609958790286
+   }
+  }
+ }
+}

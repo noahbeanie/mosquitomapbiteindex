@@ -1,0 +1,1478 @@
+{
+ "per_site": {
+  "ABBY": {
+   "culex": {
+    "n": 74,
+    "model": 0.6556737457475224,
+    "temperature": 0.6244520518540342,
+    "rain_28d": -0.45955172348584206,
+    "abundance_given_temperature": 0.23128886979809007,
+    "rain_28d_given_temperature": 0.08861258791181163,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 0.02745540540540541
+   }
+  },
+  "BARR": {
+   "floodwater": {
+    "n": 30,
+    "model": NaN,
+    "temperature": 0.28474136682097,
+    "rain_28d": 0.08926411078906188,
+    "abundance_given_temperature": 0.07503600242087345,
+    "rain_28d_given_temperature": 0.08830240904415512,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 8.019049999999998
+   }
+  },
+  "BART": {
+   "floodwater": {
+    "n": 80,
+    "model": 0.5653377894485557,
+    "temperature": 0.5732360914187762,
+    "rain_28d": 0.041659017320626275,
+    "abundance_given_temperature": 0.09847593299844647,
+    "rain_28d_given_temperature": 0.15652159991819303,
+    "model_in_season": 0.3238461538461538,
+    "temperature_in_season": -0.10811851512120928,
+    "mean_catch": 1.5567075
+   },
+   "culex": {
+    "n": 80,
+    "model": 0.5851306864406252,
+    "temperature": 0.6063793817452021,
+    "rain_28d": 0.042684421264223185,
+    "abundance_given_temperature": 0.11869846151308272,
+    "rain_28d_given_temperature": 0.16658297664088875,
+    "model_in_season": 0.33863439911347337,
+    "temperature_in_season": 0.3227938830718823,
+    "mean_catch": 0.09527999999999999
+   }
+  },
+  "BLAN": {
+   "floodwater": {
+    "n": 113,
+    "model": 0.6402412440372528,
+    "temperature": 0.4260895146644269,
+    "rain_28d": 0.3967563605232546,
+    "abundance_given_temperature": 0.6206938570332308,
+    "rain_28d_given_temperature": 0.4443293026693794,
+    "model_in_season": 0.5817974813284403,
+    "temperature_in_season": -0.07820037048425658,
+    "mean_catch": 0.8458592920353982
+   },
+   "culex": {
+    "n": 113,
+    "model": 0.6279332451283384,
+    "temperature": 0.6703490144889586,
+    "rain_28d": 0.12432786354197266,
+    "abundance_given_temperature": 0.2045833837771682,
+    "rain_28d_given_temperature": 0.17498116669226638,
+    "model_in_season": 0.2589221846296585,
+    "temperature_in_season": 0.3481094691374846,
+    "mean_catch": 0.07957079646017698
+   }
+  },
+  "BONA": {
+   "floodwater": {
+    "n": 107,
+    "model": 0.7451441054960387,
+    "temperature": 0.7383294073212046,
+    "rain_28d": 0.18319943676897127,
+    "abundance_given_temperature": 0.34633032036277295,
+    "rain_28d_given_temperature": 0.08430935309347115,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 24.487060747663552
+   },
+   "culex": {
+    "n": 107,
+    "model": 0.33482844270234385,
+    "temperature": 0.4900686147161492,
+    "rain_28d": -0.3598023868590234,
+    "abundance_given_temperature": -0.4524394124350486,
+    "rain_28d_given_temperature": -0.5162190695457008,
+    "model_in_season": 0.058954393770856504,
+    "temperature_in_season": -0.13597419250978568,
+    "mean_catch": 3.7718112149532703
+   }
+  },
+  "CLBJ": {
+   "floodwater": {
+    "n": 232,
+    "model": 0.8270615078530058,
+    "temperature": 0.6408330462319031,
+    "rain_28d": 0.3908709807286997,
+    "abundance_given_temperature": 0.6468546882232024,
+    "rain_28d_given_temperature": 0.41245860600140966,
+    "model_in_season": 0.5752875002687207,
+    "temperature_in_season": -0.016818035977984938,
+    "mean_catch": 1.7034879310344828
+   },
+   "culex": {
+    "n": 232,
+    "model": 0.533513165817473,
+    "temperature": 0.6082166566745782,
+    "rain_28d": 0.17810610986958272,
+    "abundance_given_temperature": 0.18630167112988993,
+    "rain_28d_given_temperature": 0.13389208913479303,
+    "model_in_season": 0.22017184765903572,
+    "temperature_in_season": 0.4498005091463621,
+    "mean_catch": 0.9521237068965518
+   }
+  },
+  "CPER": {
+   "floodwater": {
+    "n": 247,
+    "model": 0.8548603202473131,
+    "temperature": 0.8190732575821608,
+    "rain_28d": 0.3746234214067231,
+    "abundance_given_temperature": 0.5098348659100176,
+    "rain_28d_given_temperature": 0.28689592390382745,
+    "model_in_season": 0.30227846570655037,
+    "temperature_in_season": -0.0929609856865308,
+    "mean_catch": 1.349627125506073
+   },
+   "culex": {
+    "n": 247,
+    "model": 0.727894043419865,
+    "temperature": 0.6938239216041984,
+    "rain_28d": 0.33876720175910796,
+    "abundance_given_temperature": 0.3981916982701113,
+    "rain_28d_given_temperature": 0.2293443924536856,
+    "model_in_season": 0.2792525379589712,
+    "temperature_in_season": 0.10285302157335488,
+    "mean_catch": 0.23036437246963562
+   }
+  },
+  "DCFS": {
+   "floodwater": {
+    "n": 49,
+    "model": 0.6777621105353283,
+    "temperature": 0.5624088388557855,
+    "rain_28d": 0.2301502520458958,
+    "abundance_given_temperature": 0.34500274822500515,
+    "rain_28d_given_temperature": 0.3668094177366689,
+    "model_in_season": 0.4238461538461538,
+    "temperature_in_season": 0.24317046817296892,
+    "mean_catch": 14.39513469387755
+   },
+   "culex": {
+    "n": 49,
+    "model": 0.7078368106500826,
+    "temperature": 0.6210984035049864,
+    "rain_28d": 0.07896684322429443,
+    "abundance_given_temperature": 0.43606808954929427,
+    "rain_28d_given_temperature": 0.20131708024195358,
+    "model_in_season": 0.4044308632543927,
+    "temperature_in_season": 0.22984641850946033,
+    "mean_catch": 6.0374285714285705
+   }
+  },
+  "DEJU": {
+   "floodwater": {
+    "n": 54,
+    "model": 0.7425506873096218,
+    "temperature": 0.7656516687339904,
+    "rain_28d": 0.4672759206333326,
+    "abundance_given_temperature": 0.05031651588481777,
+    "rain_28d_given_temperature": 0.24644425471786804,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 4.7069222222222225
+   },
+   "culex": {
+    "n": 54,
+    "model": 0.1681145651842394,
+    "temperature": 0.3180053504398909,
+    "rain_28d": -0.14877758731486482,
+    "abundance_given_temperature": -0.5042421835159865,
+    "rain_28d_given_temperature": -0.32846205879167545,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 0.7347962962962962
+   }
+  },
+  "DELA": {
+   "floodwater": {
+    "n": 119,
+    "model": 0.5174305007078408,
+    "temperature": 0.2048750817002611,
+    "rain_28d": 0.06819565941238223,
+    "abundance_given_temperature": 0.4788229528524393,
+    "rain_28d_given_temperature": 0.10123588137380025,
+    "model_in_season": 0.337724039829303,
+    "temperature_in_season": -0.45982701792890596,
+    "mean_catch": 13.884716806722691
+   },
+   "culex": {
+    "n": 119,
+    "model": 0.650924953365882,
+    "temperature": 0.6010444435588885,
+    "rain_28d": 0.13421013275180824,
+    "abundance_given_temperature": 0.4379932082736659,
+    "rain_28d_given_temperature": 0.2797381700097208,
+    "model_in_season": 0.271795839426388,
+    "temperature_in_season": 0.175213816490513,
+    "mean_catch": 11.64668991596639
+   }
+  },
+  "DSNY": {
+   "floodwater": {
+    "n": 135,
+    "model": 0.6731221422105194,
+    "temperature": 0.6543225990000131,
+    "rain_28d": 0.6949986192326545,
+    "abundance_given_temperature": 0.45922365876602167,
+    "rain_28d_given_temperature": 0.5113121062104125,
+    "model_in_season": 0.5898220425759968,
+    "temperature_in_season": 0.5530798355283123,
+    "mean_catch": 17.64800888888889
+   },
+   "culex": {
+    "n": 135,
+    "model": 0.5790898448931812,
+    "temperature": 0.5070685322882537,
+    "rain_28d": 0.4872127861196857,
+    "abundance_given_temperature": 0.3654171242141135,
+    "rain_28d_given_temperature": 0.27424962768845673,
+    "model_in_season": 0.5002360346184106,
+    "temperature_in_season": 0.3969452201427564,
+    "mean_catch": 87.06142148148147
+   }
+  },
+  "GRSM": {
+   "floodwater": {
+    "n": 97,
+    "model": 0.40281814950357436,
+    "temperature": 0.33429402574694844,
+    "rain_28d": 0.07086038820170124,
+    "abundance_given_temperature": 0.28703960636253445,
+    "rain_28d_given_temperature": 0.0990502520932061,
+    "model_in_season": 0.0495581117863594,
+    "temperature_in_season": -0.17022251690423745,
+    "mean_catch": 0.009044329896907215
+   },
+   "culex": {
+    "n": 97,
+    "model": 0.21955103103556975,
+    "temperature": 0.22885886666680003,
+    "rain_28d": -0.08568054297378595,
+    "abundance_given_temperature": 0.07325616974518868,
+    "rain_28d_given_temperature": -0.07277417325992698,
+    "model_in_season": -0.24677488584886,
+    "temperature_in_season": -0.2995602756409036,
+    "mean_catch": 0.025248453608247422
+   }
+  },
+  "GUAN": {
+   "floodwater": {
+    "n": 243,
+    "model": 0.44043104743919165,
+    "temperature": 0.28791787487070075,
+    "rain_28d": 0.5723699365574548,
+    "abundance_given_temperature": 0.31667340664106797,
+    "rain_28d_given_temperature": 0.5233350690095858,
+    "model_in_season": 0.44043104743919165,
+    "temperature_in_season": 0.28791787487070075,
+    "mean_catch": 1.6886909465020576
+   },
+   "culex": {
+    "n": 243,
+    "model": 0.318237499587691,
+    "temperature": -0.10691013966230381,
+    "rain_28d": 0.4868877576860402,
+    "abundance_given_temperature": 0.3543958695383701,
+    "rain_28d_given_temperature": 0.5715385494519315,
+    "model_in_season": 0.318237499587691,
+    "temperature_in_season": -0.10691013966230381,
+    "mean_catch": 0.9173728395061728
+   }
+  },
+  "HARV": {
+   "floodwater": {
+    "n": 219,
+    "model": 0.7574585961348594,
+    "temperature": 0.7540826955495972,
+    "rain_28d": -0.051998123138175124,
+    "abundance_given_temperature": 0.3019188254912553,
+    "rain_28d_given_temperature": -0.024802857041210356,
+    "model_in_season": 0.19098916675103778,
+    "temperature_in_season": 0.15330093233710884,
+    "mean_catch": 1.123965296803653
+   },
+   "culex": {
+    "n": 219,
+    "model": 0.8119308713244586,
+    "temperature": 0.8723701948216287,
+    "rain_28d": -0.05769219714350616,
+    "abundance_given_temperature": 0.1379599662385646,
+    "rain_28d_given_temperature": -0.03351572403434079,
+    "model_in_season": 0.3669468014013487,
+    "temperature_in_season": 0.6310074230674149,
+    "mean_catch": 11.674557534246574
+   }
+  },
+  "HEAL": {
+   "floodwater": {
+    "n": 72,
+    "model": 0.5750630863454688,
+    "temperature": 0.5820432429172999,
+    "rain_28d": 0.29646527792627225,
+    "abundance_given_temperature": -0.19390322811731964,
+    "rain_28d_given_temperature": 0.16972473467527252,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 7.665836111111111
+   },
+   "culex": {
+    "n": 72,
+    "model": 0.112263026945278,
+    "temperature": 0.31400668363429657,
+    "rain_28d": -0.49398912172629944,
+    "abundance_given_temperature": -0.6034820534064985,
+    "rain_28d_given_temperature": -0.6316486417227971,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 1.1622708333333334
+   }
+  },
+  "JERC": {
+   "floodwater": {
+    "n": 133,
+    "model": 0.5566228725946464,
+    "temperature": 0.17668136047763544,
+    "rain_28d": 0.08549934135300766,
+    "abundance_given_temperature": 0.5908174043756965,
+    "rain_28d_given_temperature": 0.09236284621935828,
+    "model_in_season": 0.46348144609014175,
+    "temperature_in_season": -0.09616112092057012,
+    "mean_catch": 5.282393984962406
+   },
+   "culex": {
+    "n": 133,
+    "model": 0.5697313937834042,
+    "temperature": 0.5446854313444538,
+    "rain_28d": 0.0701956638454134,
+    "abundance_given_temperature": 0.3961633301995931,
+    "rain_28d_given_temperature": 0.10300821056259228,
+    "model_in_season": 0.3094496365524403,
+    "temperature_in_season": 0.27223297205750036,
+    "mean_catch": 0.7570654135338346
+   }
+  },
+  "JORN": {
+   "floodwater": {
+    "n": 99,
+    "model": 0.6486956056310291,
+    "temperature": 0.6366152578250582,
+    "rain_28d": 0.37635710334656797,
+    "abundance_given_temperature": 0.06547567168620022,
+    "rain_28d_given_temperature": 0.49701606059236325,
+    "model_in_season": 0.2428441934759201,
+    "temperature_in_season": 0.1392801415373023,
+    "mean_catch": 0.4369363636363637
+   },
+   "culex": {
+    "n": 99,
+    "model": 0.362350219348179,
+    "temperature": 0.4679270066547756,
+    "rain_28d": 0.0987408135552104,
+    "abundance_given_temperature": 0.1298002019882993,
+    "rain_28d_given_temperature": 0.1173565413588174,
+    "model_in_season": -0.112856915127912,
+    "temperature_in_season": 0.19016828934918065,
+    "mean_catch": 0.015506060606060607
+   }
+  },
+  "KONA": {
+   "floodwater": {
+    "n": 61,
+    "model": 0.6528471612669053,
+    "temperature": 0.5675102153974686,
+    "rain_28d": 0.38008005686103136,
+    "abundance_given_temperature": 0.3479845403630548,
+    "rain_28d_given_temperature": 0.411984101389347,
+    "model_in_season": 0.28530913216108905,
+    "temperature_in_season": -0.11574468550856347,
+    "mean_catch": 4.941801639344263
+   },
+   "culex": {
+    "n": 61,
+    "model": 0.47576728624256875,
+    "temperature": 0.4432059074844287,
+    "rain_28d": 0.34284165666945293,
+    "abundance_given_temperature": 0.22157951443318152,
+    "rain_28d_given_temperature": 0.34600781934414093,
+    "model_in_season": 0.013460703430308293,
+    "temperature_in_season": -0.0556445274830955,
+    "mean_catch": 1.9192327868852461
+   }
+  },
+  "KONZ": {
+   "floodwater": {
+    "n": 255,
+    "model": 0.8288338032190085,
+    "temperature": 0.7487747330110576,
+    "rain_28d": 0.5275007849528285,
+    "abundance_given_temperature": 0.5128595929146279,
+    "rain_28d_given_temperature": 0.36297325249797363,
+    "model_in_season": 0.6015222668561557,
+    "temperature_in_season": 0.2316441819232879,
+    "mean_catch": 0.42879568627450976
+   },
+   "culex": {
+    "n": 255,
+    "model": 0.7692368387526407,
+    "temperature": 0.690567518342092,
+    "rain_28d": 0.49375938109719797,
+    "abundance_given_temperature": 0.5059524337168714,
+    "rain_28d_given_temperature": 0.3175882627242911,
+    "model_in_season": 0.3066704914343917,
+    "temperature_in_season": -0.008170654609077638,
+    "mean_catch": 0.2887356862745098
+   }
+  },
+  "LAJA": {
+   "floodwater": {
+    "n": 120,
+    "model": 0.4390173606113996,
+    "temperature": 0.20000034872470782,
+    "rain_28d": 0.43882518803784276,
+    "abundance_given_temperature": 0.44482489236473044,
+    "rain_28d_given_temperature": 0.407907641584451,
+    "model_in_season": 0.4390173606113996,
+    "temperature_in_season": 0.20000034872470782,
+    "mean_catch": 0.7243508333333334
+   },
+   "culex": {
+    "n": 120,
+    "model": 0.27619973609278414,
+    "temperature": -0.06308072488200438,
+    "rain_28d": 0.22127693560756936,
+    "abundance_given_temperature": 0.3031864264645157,
+    "rain_28d_given_temperature": 0.24805526439926173,
+    "model_in_season": 0.27619973609278414,
+    "temperature_in_season": -0.06308072488200438,
+    "mean_catch": 1.9735033333333334
+   }
+  },
+  "LENO": {
+   "floodwater": {
+    "n": 102,
+    "model": 0.5675401409027361,
+    "temperature": 0.3482150744852829,
+    "rain_28d": 0.09979722059517523,
+    "abundance_given_temperature": 0.459113364468767,
+    "rain_28d_given_temperature": 0.13348972058296846,
+    "model_in_season": 0.3855630946762456,
+    "temperature_in_season": -0.14304666153156295,
+    "mean_catch": 2.900376470588235
+   },
+   "culex": {
+    "n": 102,
+    "model": 0.30807638156553935,
+    "temperature": 0.7770147057911405,
+    "rain_28d": -0.05145647263566986,
+    "abundance_given_temperature": -0.11372841156882942,
+    "rain_28d_given_temperature": 0.0047134153757873885,
+    "model_in_season": -0.2541635579610263,
+    "temperature_in_season": 0.5713888267992642,
+    "mean_catch": 41.6536656862745
+   }
+  },
+  "MLBS": {
+   "floodwater": {
+    "n": 56,
+    "model": 0.7528049969815678,
+    "temperature": 0.6224507615486737,
+    "rain_28d": 0.1254713341490686,
+    "abundance_given_temperature": 0.6281326837581774,
+    "rain_28d_given_temperature": 0.2641822206796644,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 0.030278571428571426
+   },
+   "culex": {
+    "n": 56,
+    "model": 0.6233556024054729,
+    "temperature": 0.6271998319001956,
+    "rain_28d": 0.00908693263840262,
+    "abundance_given_temperature": 0.21428320985797275,
+    "rain_28d_given_temperature": 0.10633213352903534,
+    "model_in_season": 0.01603356467439944,
+    "temperature_in_season": 0.0519368764323736,
+    "mean_catch": 0.0166
+   }
+  },
+  "MOAB": {
+   "floodwater": {
+    "n": 73,
+    "model": 0.6609820169043972,
+    "temperature": 0.5732032825622854,
+    "rain_28d": 0.14688240480011933,
+    "abundance_given_temperature": 0.458048223666841,
+    "rain_28d_given_temperature": 0.47740784783344514,
+    "model_in_season": 0.3332737152357036,
+    "temperature_in_season": -0.03109417666146186,
+    "mean_catch": 0.6581342465753424
+   },
+   "culex": {
+    "n": 73,
+    "model": 0.6657504607919853,
+    "temperature": 0.6994352181750019,
+    "rain_28d": -0.12537683792276505,
+    "abundance_given_temperature": 0.02857167660211597,
+    "rain_28d_given_temperature": 0.2132889136200616,
+    "model_in_season": 0.31363478872851486,
+    "temperature_in_season": 0.39065436791626146,
+    "mean_catch": 0.2690479452054794
+   }
+  },
+  "NIWO": {
+   "floodwater": {
+    "n": 93,
+    "model": 0.3271313441306641,
+    "temperature": 0.32788250680375397,
+    "rain_28d": 0.13048287278896037,
+    "abundance_given_temperature": -0.39884439646124065,
+    "rain_28d_given_temperature": 0.09554321917727981,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 2.392394623655914
+   },
+   "culex": {
+    "n": 93,
+    "model": 0.42230483892058274,
+    "temperature": 0.6540797473796045,
+    "rain_28d": 0.10821291961228474,
+    "abundance_given_temperature": -0.4018860542668199,
+    "rain_28d_given_temperature": 0.06580372038085136,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 0.111047311827957
+   }
+  },
+  "NOGP": {
+   "floodwater": {
+    "n": 71,
+    "model": 0.7267073417118072,
+    "temperature": 0.6672199219819076,
+    "rain_28d": 0.1870029606693664,
+    "abundance_given_temperature": 0.35428490933607737,
+    "rain_28d_given_temperature": 0.17786493044642476,
+    "model_in_season": 0.4822860962566845,
+    "temperature_in_season": 0.15842245989304815,
+    "mean_catch": 5.852177464788731
+   },
+   "culex": {
+    "n": 71,
+    "model": 0.7950839890927766,
+    "temperature": 0.8221521230094181,
+    "rain_28d": 0.16647825899360175,
+    "abundance_given_temperature": 0.27858599495874287,
+    "rain_28d_given_temperature": 0.17257288447320782,
+    "model_in_season": 0.5308650120223218,
+    "temperature_in_season": 0.636842798787719,
+    "mean_catch": 0.9454535211267606
+   }
+  },
+  "OAES": {
+   "floodwater": {
+    "n": 112,
+    "model": 0.8142515906951542,
+    "temperature": 0.6816132132574004,
+    "rain_28d": 0.48558229036715567,
+    "abundance_given_temperature": 0.556628031881494,
+    "rain_28d_given_temperature": 0.5135180969044224,
+    "model_in_season": 0.4833239262038552,
+    "temperature_in_season": -0.03777782580924974,
+    "mean_catch": 2.0117098214285716
+   },
+   "culex": {
+    "n": 112,
+    "model": 0.7049721352610979,
+    "temperature": 0.6733999222562792,
+    "rain_28d": 0.376184085836637,
+    "abundance_given_temperature": 0.3280552437703519,
+    "rain_28d_given_temperature": 0.3640839427203986,
+    "model_in_season": 0.24936757379811708,
+    "temperature_in_season": 0.10478882168090432,
+    "mean_catch": 0.9952250000000001
+   }
+  },
+  "ONAQ": {
+   "floodwater": {
+    "n": 208,
+    "model": 0.2927280741180292,
+    "temperature": 0.29668536160724174,
+    "rain_28d": 0.2608497155422605,
+    "abundance_given_temperature": -0.020367809759517214,
+    "rain_28d_given_temperature": 0.4159992824201717,
+    "model_in_season": -0.2966126520982964,
+    "temperature_in_season": -0.3819785863711952,
+    "mean_catch": 1.000904326923077
+   },
+   "culex": {
+    "n": 208,
+    "model": 0.4240554986578423,
+    "temperature": 0.47915492776264523,
+    "rain_28d": 0.16205802568930486,
+    "abundance_given_temperature": -0.04940430037997086,
+    "rain_28d_given_temperature": 0.40598498963870094,
+    "model_in_season": 0.006149632001284206,
+    "temperature_in_season": -0.05065271885469711,
+    "mean_catch": 0.06179086538461538
+   }
+  },
+  "ORNL": {
+   "floodwater": {
+    "n": 287,
+    "model": 0.7560117131158555,
+    "temperature": 0.6189897241400873,
+    "rain_28d": -0.06829307100213781,
+    "abundance_given_temperature": 0.5551895748885826,
+    "rain_28d_given_temperature": 0.12230120890117098,
+    "model_in_season": 0.3461262149189978,
+    "temperature_in_season": -0.24155724207054644,
+    "mean_catch": 0.061692682926829265
+   },
+   "culex": {
+    "n": 287,
+    "model": 0.6385888328475868,
+    "temperature": 0.7847550077383377,
+    "rain_28d": -0.25152319462676437,
+    "abundance_given_temperature": 0.08352249362213833,
+    "rain_28d_given_temperature": -0.08045060179130047,
+    "model_in_season": -0.2576611741029078,
+    "temperature_in_season": 0.27823299672176866,
+    "mean_catch": 0.33992961672473865
+   }
+  },
+  "OSBS": {
+   "floodwater": {
+    "n": 284,
+    "model": 0.6534768484760956,
+    "temperature": 0.40992256055143167,
+    "rain_28d": 0.4780824266388124,
+    "abundance_given_temperature": 0.5102791862066896,
+    "rain_28d_given_temperature": 0.3386463656109418,
+    "model_in_season": 0.5782500108080545,
+    "temperature_in_season": 0.13483529382441062,
+    "mean_catch": 0.9917591549295773
+   },
+   "culex": {
+    "n": 284,
+    "model": 0.49144006684705593,
+    "temperature": 0.5602847747913027,
+    "rain_28d": 0.3928232496295945,
+    "abundance_given_temperature": 0.22325218194430288,
+    "rain_28d_given_temperature": 0.13969191144213552,
+    "model_in_season": 0.28732036674843553,
+    "temperature_in_season": 0.38279905754741356,
+    "mean_catch": 23.901999999999997
+   }
+  },
+  "PUUM": {
+   "culex": {
+    "n": 75,
+    "model": -0.010811168520071532,
+    "temperature": 0.1440457120217824,
+    "rain_28d": -0.3581698581758951,
+    "abundance_given_temperature": -0.07474757102945412,
+    "rain_28d_given_temperature": -0.34204916779207906,
+    "model_in_season": -0.06623934623390705,
+    "temperature_in_season": -0.012991134104507175,
+    "mean_catch": 0.012681333333333334
+   }
+  },
+  "RMNP": {
+   "floodwater": {
+    "n": 44,
+    "model": 0.41053513409363457,
+    "temperature": 0.5440485349607916,
+    "rain_28d": 0.1561838048570408,
+    "abundance_given_temperature": -0.37726418055803396,
+    "rain_28d_given_temperature": 0.03596272776538564,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 0.07279545454545454
+   },
+   "culex": {
+    "n": 44,
+    "model": 0.3451402027470895,
+    "temperature": 0.4813538749573928,
+    "rain_28d": 0.22814000104257173,
+    "abundance_given_temperature": -0.26407142907575787,
+    "rain_28d_given_temperature": 0.14210626992849074,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 0.05354772727272727
+   }
+  },
+  "SCBI": {
+   "floodwater": {
+    "n": 337,
+    "model": 0.604868803180043,
+    "temperature": 0.4805194735198844,
+    "rain_28d": 0.36287469265272415,
+    "abundance_given_temperature": 0.4415551299702358,
+    "rain_28d_given_temperature": 0.30200976752499337,
+    "model_in_season": 0.4430874406001852,
+    "temperature_in_season": -0.08970844020109142,
+    "mean_catch": 0.022951632047477747
+   },
+   "culex": {
+    "n": 337,
+    "model": 0.7183078395851361,
+    "temperature": 0.7340769029507349,
+    "rain_28d": 0.21864212271865732,
+    "abundance_given_temperature": 0.14193842725400094,
+    "rain_28d_given_temperature": 0.08960200898821105,
+    "model_in_season": 0.12899801965939453,
+    "temperature_in_season": 0.12552845960378353,
+    "mean_catch": 0.032875370919881304
+   }
+  },
+  "SERC": {
+   "floodwater": {
+    "n": 111,
+    "model": 0.7729529630771386,
+    "temperature": 0.5960668442131807,
+    "rain_28d": 0.4401115114099275,
+    "abundance_given_temperature": 0.6814367789627165,
+    "rain_28d_given_temperature": 0.35438702899021113,
+    "model_in_season": 0.6147240654722307,
+    "temperature_in_season": 0.16455106540244968,
+    "mean_catch": 1.0748225225225223
+   },
+   "culex": {
+    "n": 111,
+    "model": 0.7680823496066671,
+    "temperature": 0.7798909571013423,
+    "rain_28d": 0.39585354254817545,
+    "abundance_given_temperature": 0.3299312095586056,
+    "rain_28d_given_temperature": 0.2958576227185392,
+    "model_in_season": 0.3906269282981612,
+    "temperature_in_season": 0.38763923767545533,
+    "mean_catch": 3.986274774774774
+   }
+  },
+  "SJER": {
+   "culex": {
+    "n": 186,
+    "model": 0.590334323647822,
+    "temperature": 0.7634062047858305,
+    "rain_28d": -0.6221777342834555,
+    "abundance_given_temperature": -0.0303364833659592,
+    "rain_28d_given_temperature": -0.1887893676164353,
+    "model_in_season": -0.29057308134365084,
+    "temperature_in_season": 0.3265597112242024,
+    "mean_catch": 0.1310510752688172
+   }
+  },
+  "SOAP": {
+   "culex": {
+    "n": 42,
+    "model": -0.13470120397286392,
+    "temperature": -0.06415249073154,
+    "rain_28d": 0.018112415495477752,
+    "abundance_given_temperature": -0.07802239173242537,
+    "rain_28d_given_temperature": -0.04074049820961475,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 0.07685714285714286
+   }
+  },
+  "SRER": {
+   "floodwater": {
+    "n": 246,
+    "model": 0.5916689673481438,
+    "temperature": 0.5806155016232768,
+    "rain_28d": 0.6236745465569833,
+    "abundance_given_temperature": 0.12394841565389014,
+    "rain_28d_given_temperature": 0.7303856738116414,
+    "model_in_season": 0.37651135577244665,
+    "temperature_in_season": 0.3838139590774084,
+    "mean_catch": 0.5224065040650406
+   },
+   "culex": {
+    "n": 246,
+    "model": 0.17407529507208622,
+    "temperature": 0.07861461342662796,
+    "rain_28d": 0.2354048511754259,
+    "abundance_given_temperature": 0.18006665440620895,
+    "rain_28d_given_temperature": 0.2324338427747246,
+    "model_in_season": 0.17477299201687274,
+    "temperature_in_season": -0.006614054961575691,
+    "mean_catch": 0.057885772357723575
+   }
+  },
+  "STEI": {
+   "floodwater": {
+    "n": 73,
+    "model": 0.6595886227708446,
+    "temperature": 0.6612629357989808,
+    "rain_28d": 0.15598705704358923,
+    "abundance_given_temperature": 0.19244750040480949,
+    "rain_28d_given_temperature": 0.164712284769703,
+    "model_in_season": 0.43021346469622335,
+    "temperature_in_season": 0.29494735106660613,
+    "mean_catch": 51.761971232876704
+   },
+   "culex": {
+    "n": 73,
+    "model": 0.8769406890145883,
+    "temperature": 0.8953766712083782,
+    "rain_28d": 0.05123698185804162,
+    "abundance_given_temperature": 0.3080641070468412,
+    "rain_28d_given_temperature": -0.003949145157886883,
+    "model_in_season": 0.64251012145749,
+    "temperature_in_season": 0.4968868800002924,
+    "mean_catch": 77.68507671232877
+   }
+  },
+  "STER": {
+   "floodwater": {
+    "n": 76,
+    "model": 0.6318541198314233,
+    "temperature": 0.5067997151209159,
+    "rain_28d": 0.327808797898582,
+    "abundance_given_temperature": 0.5148707512405282,
+    "rain_28d_given_temperature": 0.42902004898844254,
+    "model_in_season": 0.4882934923673147,
+    "temperature_in_season": 0.12349251376939498,
+    "mean_catch": 0.7721381578947368
+   },
+   "culex": {
+    "n": 76,
+    "model": 0.6451344850420941,
+    "temperature": 0.6008887230271226,
+    "rain_28d": 0.1899920437088032,
+    "abundance_given_temperature": 0.33904969494246234,
+    "rain_28d_given_temperature": 0.2989614622460043,
+    "model_in_season": 0.46856763247352945,
+    "temperature_in_season": 0.3972869319685401,
+    "mean_catch": 1.0566684210526316
+   }
+  },
+  "TALL": {
+   "floodwater": {
+    "n": 284,
+    "model": 0.7022174479774216,
+    "temperature": 0.6035120282582106,
+    "rain_28d": -0.03567203153762811,
+    "abundance_given_temperature": 0.3976270958092904,
+    "rain_28d_given_temperature": 0.06957445840536085,
+    "model_in_season": 0.35900821869425836,
+    "temperature_in_season": -0.07943877476996246,
+    "mean_catch": 0.48289190140845073
+   },
+   "culex": {
+    "n": 284,
+    "model": 0.6095188684736067,
+    "temperature": 0.578395909416421,
+    "rain_28d": -0.15380762693908656,
+    "abundance_given_temperature": 0.3864046369344453,
+    "rain_28d_given_temperature": -0.08296887573250158,
+    "model_in_season": 0.29710213316577294,
+    "temperature_in_season": 0.18338030074727774,
+    "mean_catch": 0.530925704225352
+   }
+  },
+  "TEAK": {},
+  "TOOL": {
+   "floodwater": {
+    "n": 79,
+    "model": 0.6208115322328502,
+    "temperature": 0.6319983104447118,
+    "rain_28d": 0.20470578806523831,
+    "abundance_given_temperature": -0.06224047521638895,
+    "rain_28d_given_temperature": 0.018064852251076655,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 65.18357721518987
+   },
+   "culex": {
+    "n": 79,
+    "model": 0.04003249919314857,
+    "temperature": 0.13547325085752862,
+    "rain_28d": -0.08207392549878774,
+    "abundance_given_temperature": -0.31921524679085084,
+    "rain_28d_given_temperature": -0.12019846477843037,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 0.012354430379746836
+   }
+  },
+  "TREE": {
+   "floodwater": {
+    "n": 75,
+    "model": 0.7367672696478983,
+    "temperature": 0.7256770832596862,
+    "rain_28d": 0.15322011245682599,
+    "abundance_given_temperature": 0.16162764795711101,
+    "rain_28d_given_temperature": 0.03216661517787844,
+    "model_in_season": 0.17412023460410556,
+    "temperature_in_season": -0.08140068141700078,
+    "mean_catch": 11.6175
+   },
+   "culex": {
+    "n": 75,
+    "model": 0.8106067259316306,
+    "temperature": 0.7802160531678092,
+    "rain_28d": 0.25305086329819904,
+    "abundance_given_temperature": 0.4914382084158361,
+    "rain_28d_given_temperature": 0.18305279621863185,
+    "model_in_season": 0.5985198889916744,
+    "temperature_in_season": 0.41491396109189377,
+    "mean_catch": 16.143370666666666
+   }
+  },
+  "UKFS": {
+   "floodwater": {
+    "n": 84,
+    "model": 0.7348864081505067,
+    "temperature": 0.530412091741033,
+    "rain_28d": 0.49566317893863016,
+    "abundance_given_temperature": 0.6625041199659932,
+    "rain_28d_given_temperature": 0.5228181600598856,
+    "model_in_season": 0.5123367198838896,
+    "temperature_in_season": 0.014901475614243898,
+    "mean_catch": 2.941034523809524
+   },
+   "culex": {
+    "n": 84,
+    "model": 0.5547999124087348,
+    "temperature": 0.6590872382300672,
+    "rain_28d": 0.185871993985709,
+    "abundance_given_temperature": 0.22549230277915777,
+    "rain_28d_given_temperature": 0.15610927403296768,
+    "model_in_season": 0.09559184599289614,
+    "temperature_in_season": 0.3786281857732612,
+    "mean_catch": 1.035775
+   }
+  },
+  "UNDE": {
+   "floodwater": {
+    "n": 191,
+    "model": 0.7422204280759358,
+    "temperature": 0.7464554053836967,
+    "rain_28d": 0.08901485249788658,
+    "abundance_given_temperature": 0.21027471832907205,
+    "rain_28d_given_temperature": 0.08264341167057969,
+    "model_in_season": 0.07928118393234672,
+    "temperature_in_season": -0.08315710349289918,
+    "mean_catch": 60.966908900523556
+   },
+   "culex": {
+    "n": 191,
+    "model": 0.8599646782841202,
+    "temperature": 0.8162749995006533,
+    "rain_28d": 0.1268895707154967,
+    "abundance_given_temperature": 0.4287123409661824,
+    "rain_28d_given_temperature": 0.15384198081726197,
+    "model_in_season": 0.5854496143143955,
+    "temperature_in_season": 0.16959988775492338,
+    "mean_catch": 44.91308481675392
+   }
+  },
+  "WOOD": {
+   "floodwater": {
+    "n": 188,
+    "model": 0.8131018458358433,
+    "temperature": 0.7769790595634652,
+    "rain_28d": 0.34793909936933454,
+    "abundance_given_temperature": 0.4348199896255542,
+    "rain_28d_given_temperature": 0.3146295098391434,
+    "model_in_season": 0.2902472527472527,
+    "temperature_in_season": -0.011265670782645114,
+    "mean_catch": 21.161724999999997
+   },
+   "culex": {
+    "n": 188,
+    "model": 0.7876524578365712,
+    "temperature": 0.770020348128915,
+    "rain_28d": 0.3068029023167399,
+    "abundance_given_temperature": 0.3743657994746484,
+    "rain_28d_given_temperature": 0.24642876790502793,
+    "model_in_season": 0.34985148084996415,
+    "temperature_in_season": 0.2539907823579604,
+    "mean_catch": 14.450613829787235
+   }
+  },
+  "WREF": {
+   "floodwater": {
+    "n": 99,
+    "model": 0.5848186453435449,
+    "temperature": 0.5249411672781532,
+    "rain_28d": -0.4023316956975517,
+    "abundance_given_temperature": 0.45450477829631175,
+    "rain_28d_given_temperature": -0.032570499258985273,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 0.011154545454545457
+   },
+   "culex": {
+    "n": 99,
+    "model": 0.5157358504041495,
+    "temperature": 0.4602748165269489,
+    "rain_28d": -0.3837243367468386,
+    "abundance_given_temperature": 0.325320489006548,
+    "rain_28d_given_temperature": -0.0957202732440353,
+    "model_in_season": 0.027155173237495864,
+    "temperature_in_season": -0.3279542130355597,
+    "mean_catch": 0.018646464646464647
+   }
+  },
+  "YELL": {
+   "floodwater": {
+    "n": 63,
+    "model": 0.5314880673397507,
+    "temperature": 0.5274652145190933,
+    "rain_28d": -0.12279317259014419,
+    "abundance_given_temperature": -0.27129480188659166,
+    "rain_28d_given_temperature": 0.23108073895934536,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 1.5308793650793653
+   },
+   "culex": {
+    "n": 63,
+    "model": 0.4194964705518784,
+    "temperature": 0.4646865583466018,
+    "rain_28d": 0.005496133617209602,
+    "abundance_given_temperature": -0.2027502701802915,
+    "rain_28d_given_temperature": 0.22988967533356403,
+    "model_in_season": NaN,
+    "temperature_in_season": NaN,
+    "mean_catch": 0.019707936507936504
+   }
+  }
+ },
+ "summary": {
+  "floodwater": {
+   "all sites": {
+    "model": {
+     "sites": 41,
+     "median": 0.6534768484760956,
+     "share_positive": 1.0
+    },
+    "temperature": {
+     "sites": 42,
+     "median": 0.5769257965210265,
+     "share_positive": 1.0
+    },
+    "rain_28d": {
+     "sites": 42,
+     "median": 0.21742802005556705,
+     "share_positive": 0.8809523809523809
+    },
+    "abundance_given_temperature": {
+     "sites": 42,
+     "median": 0.3759560025726839,
+     "share_positive": 0.8571428571428571
+    },
+    "rain_28d_given_temperature": {
+     "sites": 42,
+     "median": 0.25531323769876624,
+     "share_positive": 0.9523809523809523
+    },
+    "model_in_season": {
+     "sites": 32,
+     "median": 0.4047046242611997,
+     "share_positive": 0.96875
+    },
+    "temperature_in_season": {
+     "sites": 32,
+     "median": -0.0239561063197234,
+     "share_positive": 0.4375
+    }
+   },
+   "south of 32 N": {
+    "model": {
+     "sites": 7,
+     "median": 0.5675401409027361,
+     "share_positive": 1.0
+    },
+    "temperature": {
+     "sites": 7,
+     "median": 0.3482150744852829,
+     "share_positive": 1.0
+    },
+    "rain_28d": {
+     "sites": 7,
+     "median": 0.4780824266388124,
+     "share_positive": 1.0
+    },
+    "abundance_given_temperature": {
+     "sites": 7,
+     "median": 0.459113364468767,
+     "share_positive": 1.0
+    },
+    "rain_28d_given_temperature": {
+     "sites": 7,
+     "median": 0.407907641584451,
+     "share_positive": 1.0
+    },
+    "model_in_season": {
+     "sites": 7,
+     "median": 0.44043104743919165,
+     "share_positive": 1.0
+    },
+    "temperature_in_season": {
+     "sites": 7,
+     "median": 0.20000034872470782,
+     "share_positive": 0.7142857142857143
+    }
+   },
+   "32-40 N": {
+    "model": {
+     "sites": 15,
+     "median": 0.7022174479774216,
+     "share_positive": 1.0
+    },
+    "temperature": {
+     "sites": 15,
+     "median": 0.5960668442131807,
+     "share_positive": 1.0
+    },
+    "rain_28d": {
+     "sites": 15,
+     "median": 0.37635710334656797,
+     "share_positive": 0.8666666666666667
+    },
+    "abundance_given_temperature": {
+     "sites": 15,
+     "median": 0.5128595929146279,
+     "share_positive": 1.0
+    },
+    "rain_28d_given_temperature": {
+     "sites": 15,
+     "median": 0.36297325249797363,
+     "share_positive": 1.0
+    },
+    "model_in_season": {
+     "sites": 14,
+     "median": 0.40104782964722174,
+     "share_positive": 1.0
+    },
+    "temperature_in_season": {
+     "sites": 14,
+     "median": -0.05798909814675316,
+     "share_positive": 0.2857142857142857
+    }
+   },
+   "40-50 N": {
+    "model": {
+     "sites": 15,
+     "median": 0.6595886227708446,
+     "share_positive": 1.0
+    },
+    "temperature": {
+     "sites": 15,
+     "median": 0.5732360914187762,
+     "share_positive": 1.0
+    },
+    "rain_28d": {
+     "sites": 15,
+     "median": 0.15598705704358923,
+     "share_positive": 0.8
+    },
+    "abundance_given_temperature": {
+     "sites": 15,
+     "median": 0.21027471832907205,
+     "share_positive": 0.7333333333333333
+    },
+    "rain_28d_given_temperature": {
+     "sites": 15,
+     "median": 0.164712284769703,
+     "share_positive": 0.8666666666666667
+    },
+    "model_in_season": {
+     "sites": 11,
+     "median": 0.30227846570655037,
+     "share_positive": 0.9090909090909091
+    },
+    "temperature_in_season": {
+     "sites": 11,
+     "median": -0.011265670782645114,
+     "share_positive": 0.45454545454545453
+    }
+   },
+   "north of 50 N": {
+    "model": {
+     "sites": 4,
+     "median": 0.6816811097712361,
+     "share_positive": 1.0
+    },
+    "temperature": {
+     "sites": 5,
+     "median": 0.6319983104447118,
+     "share_positive": 1.0
+    },
+    "rain_28d": {
+     "sites": 5,
+     "median": 0.20470578806523831,
+     "share_positive": 1.0
+    },
+    "abundance_given_temperature": {
+     "sites": 5,
+     "median": 0.05031651588481777,
+     "share_positive": 0.6
+    },
+    "rain_28d_given_temperature": {
+     "sites": 5,
+     "median": 0.08830240904415512,
+     "share_positive": 1.0
+    },
+    "model_in_season": {
+     "sites": 0,
+     "median": NaN,
+     "share_positive": NaN
+    },
+    "temperature_in_season": {
+     "sites": 0,
+     "median": NaN,
+     "share_positive": NaN
+    }
+   }
+  },
+  "culex": {
+   "all sites": {
+    "model": {
+     "sites": 45,
+     "median": 0.5790898448931812,
+     "share_positive": 0.9555555555555556
+    },
+    "temperature": {
+     "sites": 45,
+     "median": 0.6063793817452021,
+     "share_positive": 0.9333333333333333
+    },
+    "rain_28d": {
+     "sites": 45,
+     "median": 0.10821291961228474,
+     "share_positive": 0.6888888888888889
+    },
+    "abundance_given_temperature": {
+     "sites": 45,
+     "median": 0.21428320985797275,
+     "share_positive": 0.7333333333333333
+    },
+    "rain_28d_given_temperature": {
+     "sites": 45,
+     "median": 0.14210626992849074,
+     "share_positive": 0.7111111111111111
+    },
+    "model_in_season": {
+     "sites": 37,
+     "median": 0.27619973609278414,
+     "share_positive": 0.8378378378378378
+    },
+    "temperature_in_season": {
+     "sites": 37,
+     "median": 0.22984641850946033,
+     "share_positive": 0.7297297297297297
+    }
+   },
+   "south of 32 N": {
+    "model": {
+     "sites": 8,
+     "median": 0.31315694057661514,
+     "share_positive": 0.875
+    },
+    "temperature": {
+     "sites": 8,
+     "median": 0.32555712215501803,
+     "share_positive": 0.75
+    },
+    "rain_28d": {
+     "sites": 8,
+     "median": 0.22834089339149763,
+     "share_positive": 0.75
+    },
+    "abundance_given_temperature": {
+     "sites": 8,
+     "median": 0.2632193042044093,
+     "share_positive": 0.75
+    },
+    "rain_28d_given_temperature": {
+     "sites": 8,
+     "median": 0.18606287710843006,
+     "share_positive": 0.875
+    },
+    "model_in_season": {
+     "sites": 8,
+     "median": 0.28176005142060984,
+     "share_positive": 0.75
+    },
+    "temperature_in_season": {
+     "sites": 8,
+     "median": 0.13280945854796233,
+     "share_positive": 0.5
+    }
+   },
+   "32-40 N": {
+    "model": {
+     "sites": 17,
+     "median": 0.6233556024054729,
+     "share_positive": 0.9411764705882353
+    },
+    "temperature": {
+     "sites": 17,
+     "median": 0.6590872382300672,
+     "share_positive": 0.9411764705882353
+    },
+    "rain_28d": {
+     "sites": 17,
+     "median": 0.12432786354197266,
+     "share_positive": 0.7058823529411765
+    },
+    "abundance_given_temperature": {
+     "sites": 17,
+     "median": 0.2045833837771682,
+     "share_positive": 0.8823529411764706
+    },
+    "rain_28d_given_temperature": {
+     "sites": 17,
+     "median": 0.13389208913479303,
+     "share_positive": 0.7058823529411765
+    },
+    "model_in_season": {
+     "sites": 16,
+     "median": 0.17458493365921512,
+     "share_positive": 0.75
+    },
+    "temperature_in_season": {
+     "sites": 16,
+     "median": 0.18677429504822918,
+     "share_positive": 0.8125
+    }
+   },
+   "40-50 N": {
+    "model": {
+     "sites": 16,
+     "median": 0.6817552781988026,
+     "share_positive": 1.0
+    },
+    "temperature": {
+     "sites": 16,
+     "median": 0.6392658996168193,
+     "share_positive": 1.0
+    },
+    "rain_28d": {
+     "sites": 16,
+     "median": 0.11755124516389072,
+     "share_positive": 0.8125
+    },
+    "abundance_given_temperature": {
+     "sites": 16,
+     "median": 0.29332505100279205,
+     "share_positive": 0.75
+    },
+    "rain_28d_given_temperature": {
+     "sites": 16,
+     "median": 0.16957793055704828,
+     "share_positive": 0.8125
+    },
+    "model_in_season": {
+     "sites": 12,
+     "median": 0.3856888323278707,
+     "share_positive": 1.0
+    },
+    "temperature_in_season": {
+     "sites": 12,
+     "median": 0.2883923327149214,
+     "share_positive": 0.8333333333333334
+    }
+   },
+   "north of 50 N": {
+    "model": {
+     "sites": 4,
+     "median": 0.1401887960647587,
+     "share_positive": 1.0
+    },
+    "temperature": {
+     "sites": 4,
+     "median": 0.31600601703709374,
+     "share_positive": 1.0
+    },
+    "rain_28d": {
+     "sites": 4,
+     "median": -0.2542899870869441,
+     "share_positive": 0.0
+    },
+    "abundance_given_temperature": {
+     "sites": 4,
+     "median": -0.47834079797551754,
+     "share_positive": 0.0
+    },
+    "rain_28d_given_temperature": {
+     "sites": 4,
+     "median": -0.42234056416868815,
+     "share_positive": 0.0
+    },
+    "model_in_season": {
+     "sites": 1,
+     "median": 0.058954393770856504,
+     "share_positive": 1.0
+    },
+    "temperature_in_season": {
+     "sites": 1,
+     "median": -0.13597419250978568,
+     "share_positive": 0.0
+    }
+   }
+  }
+ },
+ "no_snowpack": {
+  "floodwater": {
+   "all sites": {
+    "with": 0.3759560025726839,
+    "without": 0.3819396157496765
+   },
+   "40-50 N": {
+    "with": 0.21027471832907205,
+    "without": 0.1921806740287984
+   },
+   "north of 50 N": {
+    "with": 0.05031651588481777,
+    "without": -0.04752951305020907
+   }
+  },
+  "culex": {
+   "all sites": {
+    "with": 0.21428320985797275,
+    "without": 0.2090467207887253
+   },
+   "40-50 N": {
+    "with": 0.29332505100279205,
+    "without": 0.2691786664431379
+   },
+   "north of 50 N": {
+    "with": -0.47834079797551754,
+    "without": -0.5883671720138186
+   }
+  }
+ },
+ "timing": {
+  "floodwater": {
+   "-14": 0.3548550266177,
+   "-7": 0.3988161204700642,
+   "0": 0.3759560025726839,
+   "7": 0.30342583780768706,
+   "14": 0.18908769230546435,
+   "21": 0.07586417349806099
+  },
+  "culex": {
+   "-14": 0.22293938121554188,
+   "-7": 0.21974751571496184,
+   "0": 0.21428320985797275,
+   "7": 0.1801293667072179,
+   "14": 0.11335571009494659,
+   "21": 0.10792367125178452
+  }
+ }
+}
