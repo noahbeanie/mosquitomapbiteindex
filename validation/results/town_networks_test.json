@@ -6,8 +6,8 @@
    "years": "2007-2023",
    "floodwater": {
     "timing": 0.06498273896029721,
-    "beyond_the_calendar": 0.13136850862570296,
-    "level_doublings": -1.2752188287642012,
+    "beyond_the_calendar": 0.12627308298225104,
+    "level_doublings": -0.3166356212914222,
     "temperature_alone": 0.34066346831721095,
     "per_trap_night": 10.83372429906542
    },
@@ -20,8 +20,8 @@
    },
    "culex": {
     "timing": 0.6328093449807063,
-    "beyond_the_calendar": 0.23072955526317251,
-    "level_doublings": -0.5730974480200268,
+    "beyond_the_calendar": 0.23729214132614906,
+    "level_doublings": 0.2889379044443543,
     "temperature_alone": 0.7169430271944295,
     "per_trap_night": 1.2537609034267914
    }
@@ -110,8 +110,8 @@
    "years": "2014-2016",
    "floodwater": {
     "timing": 0.19883608443744083,
-    "beyond_the_calendar": 0.25950006843431983,
-    "level_doublings": -1.2506151252293405,
+    "beyond_the_calendar": 0.2615314129777811,
+    "level_doublings": 0.38986149399049846,
     "temperature_alone": 0.008304263348001547,
     "per_trap_night": 6.021849056603773
    },
@@ -124,8 +124,8 @@
    },
    "culex": {
     "timing": 0.16227525454543693,
-    "beyond_the_calendar": 0.377111716952599,
-    "level_doublings": -4.491123595153539,
+    "beyond_the_calendar": 0.37231607662140986,
+    "level_doublings": -3.3020240642660283,
     "temperature_alone": -0.07796301019429835,
     "per_trap_night": 7.8742264150943395
    }
@@ -288,7 +288,7 @@
    "culex": {
     "timing": 0.29810479616955665,
     "beyond_the_calendar": NaN,
-    "level_doublings": -7.050537159741924,
+    "level_doublings": -6.762145407699751,
     "temperature_alone": 0.11962697942749,
     "per_trap_night": 76.05366666666666
    }
@@ -299,8 +299,8 @@
    "years": "2013-2017",
    "floodwater": {
     "timing": 0.18956846232015734,
-    "beyond_the_calendar": 0.2826040651016276,
-    "level_doublings": -6.889708609085285,
+    "beyond_the_calendar": 0.2789649741243531,
+    "level_doublings": -6.137657284929565,
     "temperature_alone": 0.5621946066234478,
     "per_trap_night": 442.00695121951225
    },
@@ -313,8 +313,8 @@
    },
    "culex": {
     "timing": 0.7955676895432573,
-    "beyond_the_calendar": 0.10757818945473639,
-    "level_doublings": -6.598899918987988,
+    "beyond_the_calendar": 0.1317482937073427,
+    "level_doublings": -5.887772278872546,
     "temperature_alone": 0.8373910900766001,
     "per_trap_night": 138.96358536585365
    }

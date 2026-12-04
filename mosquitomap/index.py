@@ -15,7 +15,7 @@ from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta, tzinfo
 from typing import Dict, Iterable, List, Optional, Sequence, Tuple, Union
 
-from . import activity, learned, ranges
+from . import activity, habitat as habitat_mod, learned, ranges
 from .abundance import DailyWeather, simulate_all, water_balance
 from .guilds import ALL_GUILDS, SETTINGS, TIGER_DIEL, Setting
 
@@ -151,13 +151,35 @@ def _resolve_container_presence(
     return raw
 
 
+def _apply_habitat_priors(
+    catch: Optional[Dict[str, List[Optional[float]]]],
+    lat: float,
+    lon: float,
+    annual_precip_mm: Optional[float],
+    habitat: Optional[Dict[str, float]],
+) -> None:
+    if catch is None:
+        return
+    mults = habitat_mod.guild_multipliers(lat, lon, annual_precip_mm=annual_precip_mm, habitat=habitat)
+    for g, mult in mults.items():
+        if mult == 1.0:
+            continue
+        series = catch.get(g)
+        if series is None:
+            continue
+        for k, v in enumerate(series):
+            if v is not None:
+                series[k] = v * mult
+
+
 def compute(hours: Iterable[HourlyWeather], lat: float, lon: float,
             setting: Union[str, Setting] = "suburban",
             start: Optional[datetime] = None,
             history: Optional[Sequence[DailyWeather]] = None,
             local: bool = False,
             river: Optional[Dict[date, float]] = None,
-            container: Optional[Tuple[float, float]] = None) -> List[HourResult]:
+            container: Optional[Tuple[float, float]] = None,
+            habitat: Optional[Dict[str, float]] = None) -> List[HourResult]:
     """Compute the hourly mosquito score.
 
     ``hours`` is the hourly weather for the period of interest plus what precedes it.
@@ -203,6 +225,7 @@ def compute(hours: Iterable[HourlyWeather], lat: float, lon: float,
     if climate is not None:
         catch = learned.predict_catch(days, lat, climate, water, sim,
                                       first=0 if local else max(0, day_pos.get(first_day, 0) - 1), river=river)
+        _apply_habitat_priors(catch, lat, lon, climate.annual_precip_mm, habitat)
 
     # How tonight compares with this place's own past. The level of a place is the
     # model's weakest part and its timing the strongest (docs/SCIENCE.md 5.12), so the
@@ -303,7 +326,8 @@ def compute_multi(hours: Iterable[HourlyWeather], lat: float, lon: float,
                   history: Optional[Sequence[DailyWeather]] = None,
                   local: bool = False,
                   river: Optional[Dict[date, float]] = None,
-                  container: Optional[Tuple[float, float]] = None) -> Dict[str, List[HourResult]]:
+                  container: Optional[Tuple[float, float]] = None,
+                  habitat: Optional[Dict[str, float]] = None) -> Dict[str, List[HourResult]]:
     """Compute hourly scores for multiple habitat settings while sharing hydrology and GBDTs once."""
     hours = sorted(hours, key=lambda h: h.time)
     if not hours:
@@ -327,6 +351,7 @@ def compute_multi(hours: Iterable[HourlyWeather], lat: float, lon: float,
     if climate is not None:
         catch = learned.predict_catch(days, lat, climate, water, sim,
                                       first=0 if local else max(0, day_pos.get(first_day, 0) - 1), river=river)
+        _apply_habitat_priors(catch, lat, lon, climate.annual_precip_mm, habitat)
 
     cfgs = {s: SETTINGS[s] for s in settings}
     past_by_s: Dict[str, List[float]] = {s: [] for s in settings}

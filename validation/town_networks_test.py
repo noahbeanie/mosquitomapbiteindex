@@ -225,12 +225,17 @@ def network_frame(name: str, entries: List[Dict[str, str]], kept: Dict, wanted=h
     days, source = weather_for(name)
     if not days or len(observed) < MIN_NIGHTS:
         return pd.DataFrame()
-    lat = centre(entries)[0]
+    lat, lon = centre(entries)
     water = water_balance(days, lat)
     sim = simulate_all(days, lat, water=water)
     climate = learned.climate_from_days(days, lat=lat)
     river = load_flow(name) if with_river else {}   # the river beside the town, where fetch_rivers.py found a gauge
     catch = learned.predict_catch(days, lat, climate, water, sim, first=0, river=river)
+    from mosquitomap import habitat as mm_habitat
+    h_mults = mm_habitat.guild_multipliers(lat, lon, annual_precip_mm=climate.annual_precip_mm)
+    for g, mult in h_mults.items():
+        if mult != 1.0 and catch.get(g) is not None:
+            catch[g] = [v * mult if v is not None else None for v in catch[g]]
     builder = learned.FeatureBuilder(days, lat, climate, water, sim, learned.flow_ranks(river))
     index = {d.day: i for i, d in enumerate(days)}
     records = []

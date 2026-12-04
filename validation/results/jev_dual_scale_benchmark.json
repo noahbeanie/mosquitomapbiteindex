@@ -1,0 +1,345 @@
+{
+  "tiles_scored": 168,
+  "neon_plots_scored": 117,
+  "town_points_scored": 51,
+  "tokens": {
+    "input": 510630,
+    "output": 41328
+  },
+  "neon_within_site": {
+    "djev_local_standing_water": {
+      "mean_hi_minus_lo": 0.01684210526315789,
+      "hi_gt_lo": 0.47368421052631576
+    },
+    "djev_local_waterway": {
+      "mean_hi_minus_lo": -0.004473684210526315,
+      "hi_gt_lo": 0.5
+    },
+    "djev_water_proximity": {
+      "mean_hi_minus_lo": -0.013347484380126281,
+      "hi_gt_lo": 0.5526315789473685
+    },
+    "djev_ctx_freshwater_wetland": {
+      "mean_hi_minus_lo": 0.007105263157894739,
+      "hi_gt_lo": 0.4473684210526316
+    },
+    "djev_local_canopy_cover": {
+      "mean_hi_minus_lo": 0.11710526315789477,
+      "hi_gt_lo": 0.5789473684210527
+    },
+    "survey_dep_m": {
+      "mean_hi_minus_lo": 61.12105263157892,
+      "hi_gt_lo": 0.8421052631578947
+    },
+    "wc_water": {
+      "mean_hi_minus_lo": 0.009726315789473682,
+      "hi_gt_lo": 0.39473684210526316
+    },
+    "nwi_emergent_share": {
+      "mean_hi_minus_lo": 0.013334210526315787,
+      "hi_gt_lo": 0.4473684210526316
+    }
+  },
+  "neon_domain_cv": {
+    "WorldCover_only": {
+      "spearman": 0.12769544624264748,
+      "mae_log": 1.95102948850581
+    },
+    "DualJev_only": {
+      "spearman": 0.573955851279054,
+      "mae_log": 1.501171364455213
+    },
+    "DualJev+DEM_ring": {
+      "spearman": 0.573955851279054,
+      "mae_log": 1.501171364455213
+    },
+    "WorldCover+NWI": {
+      "spearman": 0.36018822401055006,
+      "mae_log": 3.0346132592964894
+    },
+    "WorldCover+NWI+DEM_ring": {
+      "spearman": 0.36018822401055006,
+      "mae_log": 3.0346132592964894
+    },
+    "WorldCover+NWI+DualJev": {
+      "spearman": 0.5784891126796445,
+      "mae_log": 2.76459992455388
+    },
+    "WorldCover+NWI+DEM_ring+DualJev": {
+      "spearman": 0.5784891126796445,
+      "mae_log": 2.76459992455388
+    }
+  },
+  "town_loto_cv": {
+    "raw_packaged_hurdle": {
+      "median_abs_gap": 1.349674597556127,
+      "mean_abs_gap": 2.1418154032808254
+    },
+    "LOO_constant_offset": {
+      "median_abs_gap": 0.9321063567691363,
+      "mean_abs_gap": 1.9671203750105601,
+      "spearman_pred_gap": 0.0
+    },
+    "MODIS_greenness": {
+      "median_abs_gap": 1.0352717011461596,
+      "mean_abs_gap": 2.1357332038554846,
+      "spearman_pred_gap": -0.16923076923076924
+    },
+    "DEM_ring_only": {
+      "median_abs_gap": 0.9321063567691363,
+      "mean_abs_gap": 1.9671203750105601,
+      "spearman_pred_gap": 0.0
+    },
+    "CIR_oasis_2feat": {
+      "median_abs_gap": 1.1712775085864944,
+      "mean_abs_gap": 1.7900237593187078,
+      "spearman_pred_gap": 0.06813186813186813
+    },
+    "CIR_oasis_canals_3feat": {
+      "median_abs_gap": 1.3665869757623499,
+      "mean_abs_gap": 2.0143119348960785,
+      "spearman_pred_gap": 0.04175824175824176
+    },
+    "CIR_oasis_wetland_4feat": {
+      "median_abs_gap": 1.8560983779418165,
+      "mean_abs_gap": 2.0759317319846486,
+      "spearman_pred_gap": 0.02417582417582418
+    },
+    "CIR_oasis_tidal_ret_5feat": {
+      "median_abs_gap": 1.748610911606121,
+      "mean_abs_gap": 2.1527579151189062,
+      "spearman_pred_gap": 0.15604395604395604
+    },
+    "DualJev_all": {
+      "median_abs_gap": 2.8190730725791315,
+      "mean_abs_gap": 2.7169864351425033,
+      "spearman_pred_gap": 0.054945054945054944
+    }
+  },
+  "town_loto_per_guild": {
+    "floodwater": {
+      "raw_median": 1.872448263400871,
+      "raw_mean": 2.090048119862721,
+      "CIR_oasis_2feat": {
+        "median": 2.052826447868507,
+        "mean": 2.0264371000028336,
+        "spearman": -0.2087912087912088
+      },
+      "CIR_oasis_wet_ret_4feat": {
+        "median": 2.145582840034965,
+        "mean": 2.2724559362793086,
+        "spearman": -0.39010989010989006
+      }
+    },
+    "marsh": {
+      "raw_median": 1.7668948935037714,
+      "raw_mean": 1.819319879346382,
+      "CIR_oasis_2feat": {
+        "median": 1.390634585525977,
+        "mean": 1.836818925979739,
+        "spearman": -0.3054945054945055
+      },
+      "CIR_oasis_wet_ret_4feat": {
+        "median": 1.330098595844122,
+        "mean": 2.043024312406356,
+        "spearman": -0.6043956043956044
+      }
+    },
+    "culex": {
+      "raw_median": 1.421076116638272,
+      "raw_mean": 2.956119799977338,
+      "CIR_oasis_2feat": {
+        "median": 1.8597383000136243,
+        "mean": 2.6204624696598766,
+        "spearman": 0.14835164835164835
+      },
+      "CIR_oasis_wet_ret_4feat": {
+        "median": 2.8168046723837357,
+        "mean": 3.0664815292516883,
+        "spearman": 0.1043956043956044
+      }
+    },
+    "ALL_POOLED_SERIES": {
+      "n_series": 40,
+      "raw_median": 1.7340461419031485,
+      "raw_mean": 2.276766531719253,
+      "CIR_oasis_2feat_median": 1.9104916775046679,
+      "CIR_oasis_2feat_mean": 2.1531289842332897,
+      "CIR_oasis_wet_ret_4feat_median": 2.1408217747462785,
+      "CIR_oasis_wet_ret_4feat_mean": 2.450213185639798
+    }
+  },
+  "town_profiles": {
+    "Ada County (Boise), Idaho": {
+      "signed_gap": -0.74,
+      "cir_oasis": 0.375,
+      "cir_arid": 0.537,
+      "cir_ag_canals": 0.122,
+      "cir_tidal": 0.087,
+      "cir_fresh_wet": 0.245,
+      "cir_ret_ponds": 0.59,
+      "water_prox": 0.15,
+      "dem_dep_1500m": 0.0
+    },
+    "Collier County, Florida": {
+      "signed_gap": -0.83,
+      "cir_oasis": 0.057,
+      "cir_arid": 0.103,
+      "cir_ag_canals": 0.117,
+      "cir_tidal": 0.17,
+      "cir_fresh_wet": 0.277,
+      "cir_ret_ponds": 0.357,
+      "water_prox": 0.162,
+      "dem_dep_1500m": 0.0
+    },
+    "Columbus, Ohio": {
+      "signed_gap": 1.27,
+      "cir_oasis": 0.055,
+      "cir_arid": 0.105,
+      "cir_ag_canals": 0.158,
+      "cir_tidal": 0.102,
+      "cir_fresh_wet": 0.32,
+      "cir_ret_ponds": 0.337,
+      "water_prox": 0.089,
+      "dem_dep_1500m": 0.0
+    },
+    "Hernando County, Florida": {
+      "signed_gap": 2.9,
+      "cir_oasis": 0.077,
+      "cir_arid": 0.16,
+      "cir_ag_canals": 0.188,
+      "cir_tidal": 0.113,
+      "cir_fresh_wet": 0.483,
+      "cir_ret_ponds": 0.412,
+      "water_prox": 0.241,
+      "dem_dep_1500m": 0.0
+    },
+    "Las Vegas, Nevada": {
+      "signed_gap": -1.69,
+      "cir_oasis": 0.28,
+      "cir_arid": 0.93,
+      "cir_ag_canals": 0.08,
+      "cir_tidal": 0.155,
+      "cir_fresh_wet": 0.165,
+      "cir_ret_ponds": 0.275,
+      "water_prox": 0.24,
+      "dem_dep_1500m": 0.0
+    },
+    "Lee County, Florida": {
+      "signed_gap": -0.64,
+      "cir_oasis": 0.102,
+      "cir_arid": 0.202,
+      "cir_ag_canals": 0.077,
+      "cir_tidal": 0.105,
+      "cir_fresh_wet": 0.415,
+      "cir_ret_ponds": 0.745,
+      "water_prox": 0.179,
+      "dem_dep_1500m": 0.0
+    },
+    "Manatee County, Florida": {
+      "signed_gap": -1.04,
+      "cir_oasis": 0.058,
+      "cir_arid": 0.07,
+      "cir_ag_canals": 0.125,
+      "cir_tidal": 0.368,
+      "cir_fresh_wet": 0.688,
+      "cir_ret_ponds": 0.927,
+      "water_prox": 0.864,
+      "dem_dep_1500m": 0.0
+    },
+    "Maryland statewide": {
+      "signed_gap": 0.05,
+      "cir_oasis": 0.035,
+      "cir_arid": 0.06,
+      "cir_ag_canals": 0.125,
+      "cir_tidal": 0.07,
+      "cir_fresh_wet": 0.25,
+      "cir_ret_ponds": 0.547,
+      "water_prox": 0.171,
+      "dem_dep_1500m": 0.0
+    },
+    "Norfolk County, Massachusetts": {
+      "signed_gap": -3.66,
+      "cir_oasis": 0.035,
+      "cir_arid": 0.04,
+      "cir_ag_canals": 0.065,
+      "cir_tidal": 0.055,
+      "cir_fresh_wet": 0.21,
+      "cir_ret_ponds": 0.655,
+      "water_prox": 0.144,
+      "dem_dep_1500m": 0.0
+    },
+    "Orange County, Florida": {
+      "signed_gap": 4.32,
+      "cir_oasis": 0.043,
+      "cir_arid": 0.08,
+      "cir_ag_canals": 0.04,
+      "cir_tidal": 0.047,
+      "cir_fresh_wet": 0.337,
+      "cir_ret_ponds": 0.697,
+      "water_prox": 0.668,
+      "dem_dep_1500m": 0.0
+    },
+    "Riverside County, California": {
+      "signed_gap": -4.49,
+      "cir_oasis": 0.62,
+      "cir_arid": 0.865,
+      "cir_ag_canals": 0.085,
+      "cir_tidal": 0.095,
+      "cir_fresh_wet": 0.125,
+      "cir_ret_ponds": 0.607,
+      "water_prox": 0.17,
+      "dem_dep_1500m": 0.0
+    },
+    "Salt Lake City, Utah": {
+      "signed_gap": -5.87,
+      "cir_oasis": 0.48,
+      "cir_arid": 0.24,
+      "cir_ag_canals": 0.285,
+      "cir_tidal": 0.1,
+      "cir_fresh_wet": 0.307,
+      "cir_ret_ponds": 0.297,
+      "water_prox": 0.08,
+      "dem_dep_1500m": 0.0
+    },
+    "South Bend, Indiana": {
+      "signed_gap": -1.43,
+      "cir_oasis": 0.06,
+      "cir_arid": 0.127,
+      "cir_ag_canals": 0.197,
+      "cir_tidal": 0.113,
+      "cir_fresh_wet": 0.26,
+      "cir_ret_ponds": 0.39,
+      "water_prox": 0.34,
+      "dem_dep_1500m": 0.0
+    },
+    "Suffolk, Virginia": {
+      "signed_gap": -1.07,
+      "cir_oasis": 0.035,
+      "cir_arid": 0.088,
+      "cir_ag_canals": 0.09,
+      "cir_tidal": 0.917,
+      "cir_fresh_wet": 0.712,
+      "cir_ret_ponds": 0.67,
+      "water_prox": 0.632,
+      "dem_dep_1500m": 0.0
+    }
+  },
+  "neon_domain_cv_per_guild": {
+    "floodwater": {
+      "WorldCover+NWI": 0.22475324130274407,
+      "DualJev+DEM": 0.41107787075927893,
+      "All": 0.4309684333303547
+    },
+    "snowmelt": {
+      "WorldCover+NWI": -0.10660950467759939,
+      "DualJev+DEM": 0.1412240264734245,
+      "All": 0.06219718961273548
+    },
+    "culex": {
+      "WorldCover+NWI": 0.6410093100844867,
+      "DualJev+DEM": 0.6173538392415431,
+      "All": 0.7574583669011441
+    }
+  }
+}
