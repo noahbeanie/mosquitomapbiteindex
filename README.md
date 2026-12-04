@@ -1,6 +1,6 @@
 # MosquitoMap.US Forecasting Model
 
-[![Tests](https://github.com/noahbeanie/mosquitomapus/actions/workflows/tests.yml/badge.svg)](https://github.com/noahbeanie/mosquitomapus/actions/workflows/tests.yml)
+[![Tests](https://github.com/noahbeanie/mosquitomapbiteindex/actions/workflows/tests.yml/badge.svg)](https://github.com/noahbeanie/mosquitomapbiteindex/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **Live interactive US & Puerto Rico map:** [mosquitomap.us](https://mosquitomap.us) · **Public validation scorecard:** [mosquitomap.us/validation](https://mosquitomap.us/validation/) · **Live rankings:** [mosquitomap.us/rankings](https://mosquitomap.us/rankings/)
@@ -131,7 +131,7 @@ a perfect match and the traps' own noise caps a perfect model at about 0.97.
 | Is tonight worse than other nights here, over the year? | 0.44–0.70 | Lowest for marsh mosquitoes |
 | Is tonight worse than other summer nights here? | 0.28–0.63 | The weakest part. Best for snowmelt mosquitoes, worst for marsh mosquitoes |
 | Is this place worse than that place? | 0.71–0.84 | Among wildland sites, where a place's level is uncertain by about one point |
-| Does it work where people live? | timing 0.40, level off by 3 points | Fourteen trap networks in towns across ten states. Timing carries over, best for *Culex* (0.5 to 0.75 in eight networks of thirteen). The level is off by a median of three points and by nine beside the Great Salt Lake |
+| Does it work where people live? | timing 0.40, level off by 1.56 points | Fourteen trap networks in towns across ten states. Timing carries over, best for *Culex* (0.5 to 0.75 in eight networks of thirteen). After the 2-stage Hurdle GBDT upgrade, median level error dropped from 3.25 to 1.56 doublings (though extreme irrigated/saline anomalies like Great Salt Lake still read low) |
 | Does the nearest river help? | summer nights 0.43 to 0.52 | For flood mosquitoes, which follow a river's flow by one to four weeks. Learned at wildland sites and held in 13 of 18 town series it had never seen. United States only |
 | How much does wind help? | measured | 19 % fewer catches per m/s of forecast wind, at 45 sites |
 
@@ -242,8 +242,8 @@ docs/SPECIES.md   the species the traps catch, what times each, and where the gr
 The forecasting engine uses only the Python 3.9+ standard library:
 
 ```bash
-git clone https://github.com/noahbeanie/mosquitomapus.git
-cd mosquitomapus
+git clone https://github.com/noahbeanie/mosquitomapbiteindex.git
+cd mosquitomapbiteindex
 pip install -e .
 python -m mosquitomap --city minneapolis
 ```

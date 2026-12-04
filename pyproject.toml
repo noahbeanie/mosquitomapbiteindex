@@ -17,7 +17,7 @@ keywords = ["mosquito", "entomology", "weather", "forecasting", "ecology", "usgs
 
 [project.urls]
 Homepage = "https://mosquitomap.us"
-Repository = "https://github.com/noahbeanie/mosquitomapus"
+Repository = "https://github.com/noahbeanie/mosquitomapbiteindex"
 Validation = "https://mosquitomap.us/validation/"
 
 [project.optional-dependencies]
