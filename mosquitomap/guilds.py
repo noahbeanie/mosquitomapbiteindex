@@ -168,6 +168,27 @@ TIGER_DIEL = DielPattern(day=0.34, night=0.26, dusk=(0.66, -2.05, 0.88), dawn=(0
 TIGER_TEMP_PEAK_C = 26.5
 TIGER_TEMP_WIDTH_C = 5.0
 
+# Species-specific thermal life-history curves for Aedes albopictus, verbatim from
+# Mordecai et al. (2017, PLoS Negl Trop Dis 11:e0005568, S2 Text Table A). [fit]
+# Compared with Ae. aegypti (CONTAINER), Ae. albopictus develops and survives ~3-4.5 C
+# cooler (T0 = 8.60 / 9.04 C vs 11.36 / 13.56 C) and has a narrower adult upper thermal
+# limit (Tm = 31.51 C vs 37.73 C), matching its temperate eastern-US dominance and desert
+# Southwest absence.
+CONTAINER_TIGER = Guild(
+    key="container_tiger",
+    label="Asian tiger mosquito (container day biter)",
+    species="Aedes albopictus",
+    bite_rate=Briere(1.93e-4, 10.25, 38.32),                 # Mordecai 2017 Table A [fit]
+    development=Briere(6.38e-5, 8.60, 39.66),                # Mordecai 2017 Table A [fit]
+    immature_survival=Quadratic(3.61e-3, 9.04, 39.33, cap=1.0),  # Mordecai 2017 Table A [fit]
+    lifespan=Quadratic(1.43, 13.41, 31.51),                  # Mordecai 2017 Table A [fit]
+    diel=TIGER_DIEL,
+    recruitment="continuous",
+    dev_scale=1.0,
+    baseline_habitat=0.5,
+    moon_gain=0.0,
+)
+
 SNOWMELT = Guild(
     key="snowmelt",
     label="Snowmelt & spring woodland mosquitoes",

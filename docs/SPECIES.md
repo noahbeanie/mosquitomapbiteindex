@@ -102,9 +102,12 @@ differs, and that is the point.
   of *Ae. abserratus* and *Ae. punctor* were caught before 1 July, but 39 % of
   *Ae. excrucians* and *Ae. stimulans* after it [P]. *Ae. canadensis* bites June
   to September and hatches again after very heavy summer rain [P][s].
-- Three on the model's list belong elsewhere: *Ae. campestris* has several broods
-  on the prairies, and with *Ae. spencerii* and *Ae. flavescens* fits rain-pool
-  species better [s].
+- Three formerly on the model's snowmelt list (*Ae. campestris*, *Ae. spencerii*,
+  and *Ae. flavescens*) have several broods on the prairies and have now been moved
+  out of `SNOWMELT_AEDES` into floodwater (`validation/taxonomy.py`). All 163 recorded
+  taxa are mapped to official NCBI Taxonomy IDs in `validation/data/ncbi_taxonomy_map.json`,
+  and US vertebrate blood-meal literature grounding is recorded in
+  `validation/data/us_hbi_literature.json`.
 - In the Arctic the hatch is at ice-out and development takes 21 days at 11 °C and
   10 days at 19 °C; a thaw two weeks earlier moved emergence from 15 June to
   1 June [P]. No activity below 8 °C or above 6 m/s of wind [s].

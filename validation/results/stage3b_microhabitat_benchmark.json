@@ -1,0 +1,98 @@
+{
+  "neon_within_site": {
+    "jev_linear_waterway": {
+      "mean_hi_minus_lo": 0.09947368421052631,
+      "hi_gt_lo": 0.6842105263157895
+    },
+    "jev_standing_water_visible": {
+      "mean_hi_minus_lo": 0.04552631578947368,
+      "hi_gt_lo": 0.631578947368421
+    },
+    "jev_arid_bare_surround": {
+      "mean_hi_minus_lo": -0.044736842105263165,
+      "hi_gt_lo": 0.3684210526315789
+    },
+    "hand_proxy_m": {
+      "mean_hi_minus_lo": -61.12105263157892,
+      "hi_gt_lo": 0.15789473684210525
+    },
+    "depression_m": {
+      "mean_hi_minus_lo": 61.12105263157892,
+      "hi_gt_lo": 0.8421052631578947
+    },
+    "wc_water": {
+      "mean_hi_minus_lo": 0.009726315789473682,
+      "hi_gt_lo": 0.39473684210526316
+    },
+    "nwi_emergent_share": {
+      "mean_hi_minus_lo": 0.013334210526315787,
+      "hi_gt_lo": 0.4473684210526316
+    }
+  },
+  "neon_domain_cv": {
+    "WorldCover_only": {
+      "spearman": 0.08766194765150566,
+      "mae_log": 2.101665591904022
+    },
+    "Elev_HAND_only": {
+      "spearman": 0.4338572819585478,
+      "mae_log": 1.8246837523577197
+    },
+    "Jev_only": {
+      "spearman": 0.11291240405164454,
+      "mae_log": 2.0935823113540875
+    },
+    "WorldCover+NWI": {
+      "spearman": 0.4211105350345857,
+      "mae_log": 2.7596256154459406
+    },
+    "WorldCover+NWI+Elev": {
+      "spearman": 0.5804448715841121,
+      "mae_log": 2.6097980004459105
+    },
+    "WorldCover+NWI+Jev": {
+      "spearman": 0.5368681950960431,
+      "mae_log": 2.619486643616872
+    },
+    "WorldCover+NWI+Elev+Jev": {
+      "spearman": 0.6091756344920901,
+      "mae_log": 2.5031986598019738
+    }
+  },
+  "town_loto_cv": {
+    "raw_packaged_hurdle": {
+      "median_abs_gap": 1.349674597556127,
+      "mean_abs_gap": 2.1418154032808254
+    },
+    "LOO_constant_offset": {
+      "median_abs_gap": 0.9321063567691363,
+      "mean_abs_gap": 1.9671203750105601,
+      "spearman_pred_gap": 0.0
+    },
+    "MODIS_greenness": {
+      "median_abs_gap": 1.0352717011461594,
+      "mean_abs_gap": 2.135733203855484,
+      "spearman_pred_gap": -0.16923076923076924
+    },
+    "Jev_arid_oasis_2feat": {
+      "median_abs_gap": 0.774121620673637,
+      "mean_abs_gap": 1.6742617406883975,
+      "spearman_pred_gap": 0.2527472527472528
+    },
+    "Jev_water_canopy_4feat": {
+      "median_abs_gap": 1.2102904426506482,
+      "mean_abs_gap": 1.8184765127047697,
+      "spearman_pred_gap": 0.27472527472527475
+    },
+    "Jev_all_8feat": {
+      "median_abs_gap": 1.445482129646304,
+      "mean_abs_gap": 1.896353110020732,
+      "spearman_pred_gap": 0.2175824175824176
+    },
+    "Jev_oasis+MODIS_green": {
+      "median_abs_gap": 0.8016356808878191,
+      "mean_abs_gap": 1.8040857222865474,
+      "spearman_pred_gap": 0.0945054945054945
+    }
+  }
+}

@@ -64,6 +64,8 @@ class HourResult:
                                                              # for guilds where it was used
     usual: Optional[float] = None     # share of nights in this place's own record with fewer biting
                                       # mosquitoes about than tonight (compute(..., local=True))
+    index_lo: Optional[float] = None  # lower bound of calibrated 80% split-conformal PI (0-10)
+    index_hi: Optional[float] = None  # upper bound of calibrated 80% split-conformal PI (0-10)
 
 
 def category(index: float) -> str:
@@ -227,6 +229,7 @@ def compute(hours: Iterable[HourlyWeather], lat: float, lon: float,
         past = sorted(v for v in (about(k) for k in range(day_pos.get(first_day, 0))) if v is not None)
 
     night_temp = [0.5 * (d.tmean_c + days[min(k + 1, len(days) - 1)].tmin_c) for k, d in enumerate(days)]
+    q80 = learned.conformal_halfwidth("q80") if catch is not None else None
 
     results: List[HourResult] = []
     for h in hours:
@@ -273,6 +276,13 @@ def compute(hours: Iterable[HourlyWeather], lat: float, lon: float,
             contributions[g.key] = cfg.weights.get(g.key, 0.0) * a * act
         pressure = sum(contributions.values())
         score = to_index(pressure)
+        index_lo = index_hi = None
+        if q80 is not None and caught:
+            if pressure <= 0.0:
+                index_lo = index_hi = 0.0
+            else:
+                index_lo = max(0.0, score - q80)
+                index_hi = min(10.0, score + q80)
         usual = None
         if len(past) >= 365:
             tonight = about(night)
@@ -282,6 +292,7 @@ def compute(hours: Iterable[HourlyWeather], lat: float, lon: float,
             time=h.time, index=score, category=category(score), bite_pressure=pressure,
             contributions=contributions, abundance=abundance,
             factors={"wind": wind, "rain": rain}, catch=caught, usual=usual,
+            index_lo=index_lo, index_hi=index_hi,
         ))
     return results
 
@@ -344,6 +355,7 @@ def compute_multi(hours: Iterable[HourlyWeather], lat: float, lon: float,
             past_by_s[s] = sorted(vals)
 
     night_temp = [0.5 * (d.tmean_c + days[min(k + 1, len(days) - 1)].tmin_c) for k, d in enumerate(days)]
+    q80 = learned.conformal_halfwidth("q80") if catch is not None else None
     out: Dict[str, List[HourResult]] = {s: [] for s in settings}
     diel_by_guild = {g.key: activity.northern_diel_pattern(g, lat) for g in ALL_GUILDS}
 
@@ -387,15 +399,29 @@ def compute_multi(hours: Iterable[HourlyWeather], lat: float, lon: float,
             contributions = {g.key: cfg.weights.get(g.key, 0.0) * abundance[g.key] * base_act[g.key] * wind for g in ALL_GUILDS}
             pressure = sum(contributions.values())
             score = to_index(pressure)
+            index_lo = index_hi = None
+            if q80 is not None and caught:
+                if pressure <= 0.0:
+                    index_lo = index_hi = 0.0
+                else:
+                    index_lo = max(0.0, score - q80)
+                    index_hi = min(10.0, score + q80)
             usual = None
             past = past_by_s[s]
             if len(past) >= 365 and catch is not None:
-                tonight = sum(cfg.weights.get(g.key, 0.0) * abundance[g.key] for g in ALL_GUILDS)
+                tonight = 0.0
+                for g in ALL_GUILDS:
+                    if g.key == "container":
+                        a_n = sim["container"][night] * yellow + sim.get("container_tiger", sim["container"])[night] * tiger
+                    else:
+                        a_n = abundance[g.key]
+                    tonight += cfg.weights.get(g.key, 0.0) * a_n
                 usual = bisect.bisect_left(past, tonight) / len(past)
             out[s].append(HourResult(
                 time=h.time, index=score, category=category(score), bite_pressure=pressure,
                 contributions=contributions, abundance=abundance,
                 factors={"wind": wind, "rain": rain}, catch=caught, usual=usual,
+                index_lo=index_lo, index_hi=index_hi,
             ))
     return out
 
@@ -411,6 +437,8 @@ class DaySummary:
     best_evening_hour: Optional[datetime]
     dominant_guild: str
     usual: Optional[float] = None   # share of past nights here with fewer biting mosquitoes about
+    peak_lo: Optional[float] = None
+    peak_hi: Optional[float] = None
 
 
 def summarize_days(results: Sequence[HourResult]) -> List[DaySummary]:
@@ -431,5 +459,7 @@ def summarize_days(results: Sequence[HourResult]) -> List[DaySummary]:
             best_evening_hour=min(evening, key=lambda r: r.index).time if evening else None,
             dominant_guild=max(totals, key=totals.get),  # type: ignore[arg-type]
             usual=peak.usual,
+            peak_lo=peak.index_lo,
+            peak_hi=peak.index_hi,
         ))
     return out

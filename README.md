@@ -248,7 +248,7 @@ pip install -e .
 python -m mosquitomap --city minneapolis
 ```
 
-Run the unit test suite (124 tests):
+Run the unit test suite (133 tests):
 
 ```bash
 python -m unittest discover -s tests -t .

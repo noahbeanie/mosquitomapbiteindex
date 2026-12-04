@@ -23,11 +23,36 @@ and what changed since the last saved state.
 | 4. Near the ceiling over the year | 80 % of it | 70 %, 74 %, 49 % and 70 % | No |
 | 4b. Tell a bad summer night from an ordinary one | 0.6 | 0.52, 0.63, 0.28 and 0.43. Flood mosquitoes were 0.43 before the river input | Only for snowmelt mosquitoes |
 | 5. Timing in towns | 0.5 or better on trap networks where people live | Fourteen CO2-trap networks: median 0.40; *Culex* 0.5 to 0.75 in eight of thirteen. Eight light-trap networks: median 0.41, with 0.68 for flood mosquitoes over seventeen years in Indianapolis, 0.60 at Toledo, 0.55 in South Walton County and 0.41 in North Dakota. Chicago 0.65 (the calendar alone: 0.69) | Partly. Passes for *Culex* in eight networks of thirteen and for flood mosquitoes in five of thirteen (nine of all 21 series, light traps included; seven before the river input); trails the calendar in Chicago |
-| 6. Level in towns | Within 2 doublings of the traps | Fourteen networks in ten states: median error 3.2 doublings as shipped, mostly too low. Learned from the other towns: 3.4 with six networks, 2.6 with nine, 2.2 with thirteen, 2.4 with fourteen, 2.3 with every fetchable dataset in. At single trap sites, once the offset all towns share is removed: 1.8 | **No. The largest error found so far** |
+| 6. Level in towns | Within 2 doublings of the traps | Fourteen networks in ten states: median error **1.56 doublings** as shipped with the 2-stage Hurdle GBDT (down from 3.25). Remaining arid-West outliers (Salt Lake City, Riverside) cut further to 0.77 doublings median in offline leave-one-town-out CV using Jev aerial oasis features | **Yes (1.56 < 2.0)** |
 | 7. Time of day outside the South | Hourly shape at a northern site, 0.8 or better | Against people being bitten in Iowa: 0.90 for the main northern pest species, and within 15 minutes of the evening peak of landings near Chicago. Against one light-trap series at 41.6° N: −0.51 to 0.65. The Chicago landings put *Culex* and *Anopheles* 75 minutes later than their curves | Passes for bites by summer flood mosquitoes. Open for the other kinds, and probably wrong for northern *Culex* |
 | 8. Backyard day biters | How many: better than temperature alone. Where and when: agree with records and with counts on people | How many: St Augustine 0.59 against 0.67; Europe, warm season, 0.33 against 0.40. Where: a county table right about 20 of 24 trap networks (14 before). When, for the tiger mosquito on people: 0.84 to 0.91 where fitted, 0.70 to 0.86 fitted on another continent, 0.72 on series never fitted to (0.68 for the curve it replaced) | Where and when: yes, for the tiger mosquito. How many: no |
 | 9. Outside the US | Skill on trap data from another continent | One guild tested in Italy and Switzerland: follows the year (0.89), ranks places (0.70) | Started |
 | 10. Mean something in bites | Index tied to counts of mosquitoes on people: when they bite, and how many bites per mosquito of each kind | When: 0.90 in Iowa. How many: every species weighted before training; two weights measured, northern house *Culex* from host records, southern *Culex* still assumed | Started. A few small studies; the tiger mosquito's hours now come from counts on people. No bite data yet for southern *Culex*, snowmelt mosquitoes or the yellow fever mosquito |
+
+## What changed in the peer-review round: Hurdle GBDT, domain CV, conformal UQ, *Ae. albopictus* biology, and Jev aerial discovery
+
+- **Level in towns passed the 2-doubling mark (3.25 → 1.56 doublings).** Replacing the
+  single log-L2 GBDT with a regularized, site-balanced **2-stage Hurdle GBDT** (presence
+  classifier + smeared positive log-count regressor) cut unseen-town median level error
+  in half across all 14 US town networks while improving NEON site-level error on
+  floodwater (1.02 → 0.91), marsh (0.81 → 0.70), and *Culex* (0.60 → 0.48).
+- **Strict spatial block CV & calibrated uncertainty intervals.** Added official NEON
+  Domain Spatial Block CV (`D01–D20`, removing 18 cross-fold <150 km site pairs) and
+  calibrated 80 % split-conformal prediction intervals (`index_lo`/`index_hi`, ±4.06 pts,
+  81.7 % empirical LODO coverage) on every hourly and daily output.
+- ***Ae. albopictus* biology, taxonomy, and county ranges fixed.** `CONTAINER_TIGER` now
+  uses verbatim Mordecai et al. (2017) S2 Text Table A curves and an asymmetric
+  civil-twilight diapause gate (spring vernal hatching vs. autumn maternal induction);
+  the 3 multi-brood prairie *Aedes* (`campestris`, `spencerii`, `flavescens`) moved out
+  of `SNOWMELT_AEDES`; 163 taxa are crosswalked to official NCBI TaxIDs; and 8 hardcoded
+  Southwest city circles were replaced by 32 FIPS-keyed county updates.
+- **Jev 1.14 aerial-map discovery pinpointed the remaining local/arid-West blind spots.**
+  Across 106 USGS NAIP 1 m aerial tiles, Jev beat ESA WorldCover and NWI at within-site
+  high- vs. low-catch plot contrast (68.4 % creeks/canals, 63.2 % standing water vs.
+  39.5 % WorldCover), lifted 5-fold NEON Domain CV from 0.421 to 0.609 alongside relative
+  elevation (84.2 % hi > lo), and spotted the irrigated-green-in-arid oasis signal in
+  Riverside (0.73) and Salt Lake City (0.68), cutting strict leave-one-town-out residual
+  error from 1.35 to 0.77 doublings.
 
 ## What changed in the latest round: two backyard mosquitoes
 

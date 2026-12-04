@@ -58,6 +58,18 @@ def tiger_thermal(temp_c: float) -> float:
 
 SNOWMELT_COLD_ZERO_C = 4.0   # below 4 C spring/woodland Aedes are immobilized
 SNOWMELT_COLD_FULL_C = 10.0  # at/above 10 C snowmelt biting uses its night catch unscaled
+SNOWMELT_HEAT_FULL_C = 34.0  # above 34 C cold-adapted snowmelt Aedes cease host-seeking
+SNOWMELT_HEAT_ZERO_C = 40.0  # lethal upper bound for snowmelt biting
+THERMAL_GATE_REF = 0.05      # relative thermal_factor below which physiological shutdown tapers to 0
+
+
+def _smoothstep(edge0: float, edge1: float, x: float) -> float:
+    if x <= edge0:
+        return 0.0
+    if x >= edge1:
+        return 1.0
+    t = (x - edge0) / (edge1 - edge0)
+    return t * t * (3.0 - 2.0 * t)
 
 
 def relative_thermal(guild: Guild, temp_c: float, night_temp_c: float) -> float:
@@ -65,20 +77,29 @@ def relative_thermal(guild: Guild, temp_c: float, night_temp_c: float) -> float:
 
     Used where abundance is a learned night catch, which already carries the night's
     temperature: applying the full thermal curve again would count it twice and
-    push cold places far too low. The ratio is held between a half and two. Guilds
-    with ``hourly_thermal=False`` (snowmelt) stay at 1.0 in active temperatures,
-    with a cold-inactivity cutoff below 10 C so sub-8 C Arctic/mountain nights do
-    not read as active.
+    push cold places far too low. Inside active temperatures (``thermal_factor >= 0.05``)
+    the ratio is held between a half and two. Near or beyond the published Brière
+    physiological limits (``Tmin`` / ``Tmax``), a smooth gate shuts activity down to 0
+    so freezing or lethal-heat hours do not read at 0.5. Guilds with
+    ``hourly_thermal=False`` (snowmelt) stay at 1.0 between 10 C and 34 C with smooth
+    cold (4-10 C) and heat (34-40 C) cutoffs.
     """
     if not guild.hourly_thermal:
-        if temp_c >= SNOWMELT_COLD_FULL_C:
-            return 1.0
-        if temp_c <= SNOWMELT_COLD_ZERO_C:
+        if temp_c <= SNOWMELT_COLD_ZERO_C or temp_c >= SNOWMELT_HEAT_ZERO_C:
             return 0.0
-        x = (temp_c - SNOWMELT_COLD_ZERO_C) / (SNOWMELT_COLD_FULL_C - SNOWMELT_COLD_ZERO_C)
-        return x * x * (3.0 - 2.0 * x)  # smoothstep: 0 at 4 C, 0.5 at 7 C, 1.0 at 10 C
-    reference = max(thermal_factor(guild, night_temp_c), 0.05)
-    return min(2.0, max(0.5, thermal_factor(guild, temp_c) / reference))
+        if temp_c < SNOWMELT_COLD_FULL_C:
+            return _smoothstep(SNOWMELT_COLD_ZERO_C, SNOWMELT_COLD_FULL_C, temp_c)
+        if temp_c > SNOWMELT_HEAT_FULL_C:
+            return 1.0 - _smoothstep(SNOWMELT_HEAT_FULL_C, SNOWMELT_HEAT_ZERO_C, temp_c)
+        return 1.0
+    tf = thermal_factor(guild, temp_c)
+    if tf <= 0.0:
+        return 0.0
+    reference = max(thermal_factor(guild, night_temp_c), THERMAL_GATE_REF)
+    rel = min(2.0, max(0.5, tf / reference))
+    if tf < THERMAL_GATE_REF:
+        rel *= _smoothstep(0.0, THERMAL_GATE_REF, tf)
+    return rel
 
 
 @lru_cache(maxsize=4096)
@@ -150,9 +171,10 @@ def northern_diel_pattern(guild: Guild, lat: float) -> DielPattern:
     (Mitchell 1982 at 41.6 N; Uelmen et al. 2023 at 42.0 N). Leaves <= 32 N unchanged and
     preserves the two-hour post-sunset share at 42 N (Vaidyanathan & Edman 1997).
     """
-    if guild.key not in ("culex", "marsh") or lat <= 32.0:
+    alat = abs(lat)
+    if guild.key not in ("culex", "marsh") or alat <= 32.0:
         return guild.diel
-    t = 1.0 if lat >= 42.0 else ((lat - 32.0) / 10.0)
+    t = 1.0 if alat >= 42.0 else ((alat - 32.0) / 10.0)
     s = t * t * (3.0 - 2.0 * t)
     d = guild.diel
     dusk_h, dusk_c, dusk_s = d.dusk

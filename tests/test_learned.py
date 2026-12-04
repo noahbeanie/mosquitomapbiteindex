@@ -54,6 +54,20 @@ class TreeEnsemble(unittest.TestCase):
         low = learned.Trees(dict(self.SPEC, baseline=-20.0, smear=3.0))
         self.assertEqual(low.catch([4.0, 1.0]), 0.0)
 
+    def test_hurdle_trees_combine_occurrence_probability_with_positive_intensity(self):
+        hurdle_spec = dict(self.SPEC, smear=2.0, clf_baseline=0.0, clf_trees=[self.SPEC["trees"][0]])
+        h = learned.Trees(hurdle_spec)
+        self.assertTrue(h.is_hurdle)
+        p = 1.0 / (1.0 + math.exp(-(-0.5)))   # x[0]=4 <= 5 -> leaf -0.5
+        self.assertAlmostEqual(h.prob([4.0, 1.0]), p)
+        self.assertAlmostEqual(h.catch([4.0, 1.0]), p * 2.0 * math.exp(0.6))
+        a = learned.Trees(dict(hurdle_spec, baseline=1.0, clf_baseline=0.0))
+        b = learned.Trees(dict(hurdle_spec, baseline=3.0, clf_baseline=2.0))
+        row = {"a": 4.0, "b": 1.0}
+        p_avg = 0.5 * (a.prob([4.0, 1.0]) + b.prob([4.0, 1.0]))
+        lp_avg = 0.5 * (a.predict([4.0, 1.0]) + b.predict([4.0, 1.0]))
+        self.assertAlmostEqual(learned.ensemble_catch([a, b], row, smear=2.0), p_avg * 2.0 * math.exp(lp_avg))
+
 
 class PackagedModel(unittest.TestCase):
     def test_it_loads_and_matches_the_feature_lists_in_the_code(self):
@@ -288,6 +302,35 @@ class Integration(unittest.TestCase):
         last = summarize_days(ranked)[-1]
         peak = max((r for r in ranked if r.time.date() == last.day), key=lambda r: r.index)
         self.assertEqual(last.usual, peak.usual)
+
+    def test_compute_multi_matches_compute_including_overnight_usual_rank(self):
+        from mosquitomap.index import compute_multi
+        single = compute(self.hours, LAT, LON, setting="suburban", history=self.history, local=True)
+        multi = compute_multi(self.hours, LAT, LON, settings=("suburban",), history=self.history, local=True)["suburban"]
+        self.assertEqual(len(single), len(multi))
+        for a, b in zip(single, multi):
+            self.assertAlmostEqual(a.index, b.index, places=9)
+            self.assertEqual(a.usual, b.usual)
+            self.assertAlmostEqual(a.index_lo, b.index_lo, places=9)
+            self.assertAlmostEqual(a.index_hi, b.index_hi, places=9)
+
+    def test_calibrated_conformal_intervals_present_when_learned_and_absent_in_fallback(self):
+        learned_run = compute(self.hours, LAT, LON, history=self.history)
+        fallback = compute(self.hours, LAT, LON)
+        r = learned_run[-1]
+        self.assertIsNotNone(r.index_lo)
+        self.assertIsNotNone(r.index_hi)
+        self.assertTrue(0.0 <= r.index_lo <= r.index <= r.index_hi <= 10.0)
+        summary = summarize_days(learned_run)[-1]
+        self.assertIsNotNone(summary.peak_lo)
+        self.assertIsNotNone(summary.peak_hi)
+        self.assertIsNone(fallback[-1].index_lo)
+        self.assertIsNone(fallback[-1].index_hi)
+        # Freezing weather yields exact [0.0, 0.0] interval when pressure is zero.
+        frozen = [HourlyWeather(h.time, -10.0, h.rh_pct, h.wind_ms, 0.0, h.cloud_pct, 0.0) for h in self.hours[-24:]]
+        fr = compute(frozen, LAT, LON, history=self.history, container=(0.0, 0.0))[-1]
+        self.assertEqual(fr.index, 0.0)
+        self.assertEqual((fr.index_lo, fr.index_hi), (0.0, 0.0))
 
     def test_every_guild_is_reported(self):
         last = compute(self.hours, LAT, LON, history=self.history)[-1]

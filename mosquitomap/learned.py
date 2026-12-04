@@ -343,8 +343,21 @@ def _compile_ensemble(baseline: float, trees: List[Dict]):
     return ns["_predict"]
 
 
+def _sigmoid(z: float) -> float:
+    if z >= 30.0:
+        return 1.0
+    if z <= -30.0:
+        return 0.0
+    return 1.0 / (1.0 + math.exp(-z))
+
+
 class Trees:
-    """A gradient-boosted tree ensemble stored as parallel arrays."""
+    """A gradient-boosted tree ensemble stored as parallel arrays.
+
+    Supports both legacy log(catch + floor) L2 ensembles and two-stage Hurdle
+    ensembles (``clf_trees`` predicting P(catch > 0 | x) via logistic link, paired
+    with ``trees`` predicting log(catch | catch > 0, x)).
+    """
 
     def __init__(self, spec: Dict):
         self.features: List[str] = spec["features"]
@@ -353,14 +366,37 @@ class Trees:
         self.smear: float = float(spec.get("smear", 1.0))
         self.trees = spec["trees"]   # each: {"f": [...], "t": [...], "l": [...], "r": [...], "v": [...]}
         self._compiled = _compile_ensemble(self.baseline, self.trees)
+        self.is_hurdle: bool = "clf_trees" in spec
+        self.clf_baseline: Optional[float] = spec.get("clf_baseline")
+        self.clf_trees = spec.get("clf_trees")
+        self._clf_compiled = (
+            _compile_ensemble(self.clf_baseline, self.clf_trees)
+            if self.is_hurdle and self.clf_baseline is not None and self.clf_trees is not None
+            else None
+        )
 
     def predict(self, x: Sequence[float]) -> float:
         return self._compiled(x)
 
+    def prob(self, x: Sequence[float]) -> float:
+        """Predicted probability of non-zero catch P(catch > 0 | x)."""
+        if self._clf_compiled is None:
+            return 1.0
+        return _sigmoid(self._clf_compiled(x))
+
     def catch(self, x: Sequence[float]) -> float:
-        """Predicted females per trap-hour (the trees work on log(catch + floor))."""
+        """Predicted females per trap-hour."""
+        if self.is_hurdle:
+            return self.prob(x) * self.smear * math.exp(self._compiled(x))
         raw = math.exp(self._compiled(x)) - self.floor
         return self.smear * raw if raw > 0.0 else 0.0
+
+
+# Default out-of-domain 80% split-conformal half-width on the 0-10 MosquitoMap Index scale,
+# calibrated via nested leave-one-domain-out CV across all 20 NEON eco-climatic domains
+# (4,310 active site-nights; empirical LODO coverage = 81.9%). Overridden by metadata stored
+# inside abundance_trees.json when present.
+DEFAULT_CONFORMAL_Q80_INDEX = 3.92
 
 
 @lru_cache(maxsize=1)
@@ -385,11 +421,27 @@ def load_model() -> Optional[Dict]:
     return spec
 
 
+def conformal_halfwidth(level: str = "q80") -> float:
+    """Out-of-domain split-conformal half-width (in 0-10 index points) for learned predictions."""
+    model = load_model()
+    unc = (model or {}).get("uncertainty") or {}
+    key = f"conformal_{level}_index"
+    if key in unc:
+        return float(unc[key])
+    return DEFAULT_CONFORMAL_Q80_INDEX
+
+
 def ensemble_catch(members: Sequence[Trees], row: Dict[str, float], smear: Optional[float] = None) -> float:
-    """Females per trap-hour from the average of the members' log-scale predictions."""
+    """Females per trap-hour from the ensemble members (supports legacy log-L2 and 2-stage Hurdle)."""
+    factor = members[0].smear if smear is None else smear
+    if members[0].is_hurdle:
+        n = len(members)
+        vecs = [[row[name] for name in m.features] for m in members]
+        p = sum(m.prob(v) for m, v in zip(members, vecs)) / n
+        lp = sum(m.predict(v) for m, v in zip(members, vecs)) / n
+        return p * factor * math.exp(lp)
     mean = sum(m.predict([row[name] for name in m.features]) for m in members) / len(members)
     raw = math.exp(mean) - members[0].floor
-    factor = members[0].smear if smear is None else smear
     return factor * raw if raw > 0.0 else 0.0
 
 
@@ -424,7 +476,7 @@ def predict_catch(days: Sequence[DailyWeather], lat: float, climate: Climate,
                 fid = -1
             else:
                 fid = feat_ids.setdefault(ft, len(feat_ids))
-            bound.append((m._compiled, ft, fid))
+            bound.append((m._compiled, m._clf_compiled, ft, fid))
         return bound
 
     guild_specs = []
@@ -433,14 +485,17 @@ def predict_catch(days: Sequence[DailyWeather], lat: float, climate: Climate,
         base_ms = _bind(guild_trees[gk])
         base_floor = guild_trees[gk][0].floor
         base_sm = guild_smear.get(gk, 1.0)
+        base_hurdle = guild_trees[gk][0].is_hurdle
         riv_ms = _bind(river_trees[gk]) if gk in river_trees else None
         riv_floor = river_trees[gk][0].floor if gk in river_trees else base_floor
         riv_sm = river_smear.get(gk, base_sm)
-        needs_thermal = any(fid < 0 for _, _, fid in base_ms) or (
-            riv_ms is not None and any(fid < 0 for _, _, fid in riv_ms)
+        riv_hurdle = river_trees[gk][0].is_hurdle if gk in river_trees else base_hurdle
+        needs_thermal = any(fid < 0 for _, _, _, fid in base_ms) or (
+            riv_ms is not None and any(fid < 0 for _, _, _, fid in riv_ms)
         )
         thermal_guild = CULEX if gk in ("culex", "marsh") else FLOODWATER
-        guild_specs.append((gk, base_ms, base_floor, base_sm, riv_ms, riv_floor, riv_sm, needs_thermal, thermal_guild))
+        guild_specs.append((gk, base_ms, base_floor, base_sm, base_hurdle,
+                            riv_ms, riv_floor, riv_sm, riv_hurdle, needs_thermal, thermal_guild))
 
     for d in range(first, len(days)):
         row = builder.row(d)
@@ -452,15 +507,17 @@ def predict_catch(days: Sequence[DailyWeather], lat: float, climate: Climate,
             and row["river_before"] != NO_RIVER
         )
         vec_cache: Dict[int, List[float]] = {}
-        for gk, base_ms, base_floor, base_sm, riv_ms, riv_floor, riv_sm, needs_thermal, thermal_guild in guild_specs:
+        for (gk, base_ms, base_floor, base_sm, base_hurdle,
+             riv_ms, riv_floor, riv_sm, riv_hurdle, needs_thermal, thermal_guild) in guild_specs:
             if needs_thermal:
                 row["thermal"] = round(activity.thermal_factor(thermal_guild, row["t_night"]), 6)
             if riv_ms is not None and has_river:
-                ms, floor, sm = riv_ms, riv_floor, riv_sm
+                ms, floor, sm, is_hurdle = riv_ms, riv_floor, riv_sm, riv_hurdle
             else:
-                ms, floor, sm = base_ms, base_floor, base_sm
+                ms, floor, sm, is_hurdle = base_ms, base_floor, base_sm, base_hurdle
             total = 0.0
-            for pred, feats, fid in ms:
+            prob_total = 0.0
+            for pred, clf_pred, feats, fid in ms:
                 if fid < 0:
                     vec = [row[name] for name in feats]
                 else:
@@ -469,6 +526,12 @@ def predict_catch(days: Sequence[DailyWeather], lat: float, climate: Climate,
                         vec = [row[name] for name in feats]
                         vec_cache[fid] = vec
                 total += pred(vec)
-            raw = exp(total / len(ms)) - floor
-            out[gk][d] = sm * raw if raw > 0.0 else 0.0
+                if is_hurdle and clf_pred is not None:
+                    prob_total += _sigmoid(clf_pred(vec))
+            n = len(ms)
+            if is_hurdle:
+                out[gk][d] = (prob_total / n) * sm * exp(total / n)
+            else:
+                raw = exp(total / n) - floor
+                out[gk][d] = sm * raw if raw > 0.0 else 0.0
     return out

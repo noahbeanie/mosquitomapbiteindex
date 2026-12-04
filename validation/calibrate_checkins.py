@@ -27,11 +27,18 @@ RECOMMEND_MIN_N = 250    # minimum total reports before recommending parameter c
 
 def hour_bucket(rec: Dict) -> str:
     """Group report timestamp/hour into morning, daytime, evening, or night."""
-    hr = rec.get("local_hour")
+    hr = rec.get("hour_local")
+    if not isinstance(hr, int):
+        hr = rec.get("local_hour")
     if not isinstance(hr, int):
         ts = rec.get("ts")
         if isinstance(ts, (int, float)):
             hr = datetime.utcfromtimestamp(ts).hour
+        elif isinstance(ts, str) and ts:
+            try:
+                hr = datetime.fromisoformat(ts.replace("Z", "+00:00")).hour
+            except ValueError:
+                return "unknown"
         else:
             return "unknown"
     if 5 <= hr <= 8:

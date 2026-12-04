@@ -57,6 +57,14 @@ def abundance(out: Dict[str, Tuple[float, bool]]) -> None:
             out[f"abundance / {guild} / timing over the year, no river record"] = (s["within_site"], True)
             out[f"abundance / {guild} / timing in the warm season, no river record"] = (s["warm_season"], True)
             out[f"abundance / {guild} / ranking places, no river record"] = (s["between_sites"], True)
+    for guild, s in (data.get("domain_cv") or {}).items():
+        out[f"domain CV / {guild} / timing over the year"] = (s["within_site"], True)
+        out[f"domain CV / {guild} / ranking places"] = (s["between_sites"], True)
+        out[f"domain CV / {guild} / level error, doublings (median site)"] = (s["level_error_doublings_median"], False)
+    unc = data.get("uncertainty") or {}
+    if "conformal_q80_index" in unc:
+        out["uncertainty / 80% conformal PI half-width (0-10 index)"] = (unc["conformal_q80_index"], False)
+        out["uncertainty / 80% conformal LODO coverage"] = (unc["domain_lodo_coverage_80"], True)
 
 
 def time_of_day(out: Dict[str, Tuple[float, bool]]) -> None:

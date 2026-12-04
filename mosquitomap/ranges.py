@@ -48,6 +48,7 @@ from pathlib import Path
 from typing import List, Optional, Tuple
 
 TABLE = Path(__file__).resolve().parent / "data" / "container_ranges.csv"
+UPDATES_TABLE = Path(__file__).resolve().parent / "data" / "container_range_updates.csv"
 MAX_KM = 250.0     # further than this from every county centre is outside the table
 SURE = 0.9         # with no record, the tiger mosquito counts only where the ensemble is this sure
 
@@ -61,20 +62,6 @@ NON_CONUS_PRESENCE = (
     ((17.5, 18.7), (-67.5, -64.5), (0.98, 0.05)),      # Puerto Rico & USVI
 )
 
-# Post-2016 established Ae. aegypti range updates (CDC ArboNET / CDPH / SNHD / Maricopa Vector Control)
-# where Monaghan et al. (2019, 1995-2016 records) lags actual establishment or misassigns arid Southwest
-# cities to Ae. albopictus: (lat, lon, radius_km, min_yellow, max_tiger).
-POST_2016_AEGYPTI = (
-    (36.17, -115.14, 75.0, 0.72, 0.05),   # Clark County / Las Vegas, NV (established since 2017)
-    (33.45, -112.07, 90.0, 0.80, 0.05),   # Maricopa / Phoenix metro, AZ (Ae. aegypti dominant)
-    (32.69, -114.63, 75.0, 0.78, 0.05),   # Yuma / Imperial Valley, AZ-CA (Ae. aegypti dominant)
-    (37.10, -113.58, 55.0, 0.65, 0.05),   # Washington County / St. George, UT
-    (36.75, -119.77, 130.0, 0.78, 0.10),  # San Joaquin Valley (Fresno/Visalia/Bakersfield), CA
-    (38.58, -121.49, 85.0, 0.70, 0.10),   # Sacramento / Stockton / Placer, CA
-    (34.05, -118.24, 110.0, 0.80, 0.65),  # Greater Los Angeles / Inland Empire, CA (both established)
-    (32.72, -117.16, 70.0, 0.78, 0.40),   # San Diego County, CA
-)
-
 
 def weight(species: str, record: str, chance: float) -> float:
     """How much a county's record and ensemble chance count for, 0 to 1."""
@@ -86,12 +73,30 @@ def weight(species: str, record: str, chance: float) -> float:
 
 
 @lru_cache(maxsize=1)
+def _range_updates() -> dict:
+    if not UPDATES_TABLE.exists():
+        return {}
+    with open(UPDATES_TABLE, newline="") as handle:
+        return {
+            r["fips"]: (float(r["min_yellow"]), float(r["max_tiger"]))
+            for r in csv.DictReader(handle)
+        }
+
+
+@lru_cache(maxsize=1)
 def _counties() -> List[Tuple[float, float, float, float]]:
+    updates = _range_updates()
+    out: List[Tuple[float, float, float, float]] = []
     with open(TABLE, newline="") as handle:
-        return [(float(r["lat"]), float(r["lon"]),
-                 weight("yellow_fever", r["yellow_fever_record"], float(r["yellow_fever_chance"])),
-                 weight("tiger", r["tiger_record"], float(r["tiger_chance"])))
-                for r in csv.DictReader(handle)]
+        for r in csv.DictReader(handle):
+            yellow = weight("yellow_fever", r["yellow_fever_record"], float(r["yellow_fever_chance"]))
+            tiger = weight("tiger", r["tiger_record"], float(r["tiger_chance"]))
+            upd = updates.get(r["fips"])
+            if upd is not None:
+                yellow = max(yellow, upd[0])
+                tiger = min(tiger, upd[1])
+            out.append((float(r["lat"]), float(r["lon"]), yellow, tiger))
+    return out
 
 
 @lru_cache(maxsize=4096)
@@ -109,13 +114,6 @@ def container_presence(lat: float, lon: float) -> Optional[Tuple[float, float]]:
         km = 111.2 * math.hypot(clat - lat, (clon - lon) * width)
         if km < best:
             best, found = km, (yellow, tiger)
-    if found is not None:
-        yellow, tiger = found
-        for rlat, rlon, rad_km, min_y, max_t in POST_2016_AEGYPTI:
-            if 111.2 * math.hypot(rlat - lat, (rlon - lon) * width) <= rad_km:
-                yellow = max(yellow, min_y)
-                tiger = min(tiger, max_t)
-        found = (yellow, tiger)
     return found
 
 

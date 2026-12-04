@@ -4,7 +4,7 @@ from datetime import date, timedelta
 
 from mosquitomap import abundance
 from mosquitomap.abundance import DailyWeather
-from mosquitomap.guilds import CONTAINER, CULEX, FLOODWATER
+from mosquitomap.guilds import CONTAINER, CONTAINER_TIGER, CULEX, FLOODWATER
 
 from .helpers import TAMPA, daily
 
@@ -152,20 +152,37 @@ class Populations(unittest.TestCase):
         self.assertEqual(abundance.microclimate_temp(CONTAINER, 30.0), 30.0)
         self.assertEqual(abundance.microclimate_temp(FLOODWATER, 38.0), 38.0)
 
-    def test_tiger_diapause_gate_is_inactive_in_tropics_and_suppresses_northern_autumn(self):
+    def test_tiger_diapause_gate_is_inactive_in_tropics_and_asymmetric_in_temperate_zones(self):
         # Tropical populations (<= 25 N) do not undergo photoperiodic egg diapause.
         self.assertEqual(abundance.tiger_diapause_gate(21.3, 355), 1.0)
         self.assertEqual(abundance.tiger_diapause_gate(18.5, 15), 1.0)
-        # Temperate populations (40 N) are active in summer solstice and suppressed to the
-        # residual non-diapausing floor (~0.15) in late autumn.
+        # Temperate populations (40 N) break diapause in spring (Apr 15 > 0.90), stay active
+        # at summer solstice, enter progressive diapause in September, and shut down (~0.02)
+        # by late autumn/winter rather than leaking a symmetric 15% winter floor.
+        self.assertGreater(abundance.tiger_diapause_gate(40.0, 105), 0.90)
         self.assertGreater(abundance.tiger_diapause_gate(40.0, 172), 0.98)
-        self.assertLess(abundance.tiger_diapause_gate(40.0, 290), 0.20)
-        self.assertAlmostEqual(abundance.tiger_diapause_gate(40.0, 315), 0.15, delta=0.01)
-        # Higher latitudes have a longer critical photoperiod so diapause starts earlier in fall.
+        self.assertLess(abundance.tiger_diapause_gate(40.0, 290), 0.10)
+        self.assertLess(abundance.tiger_diapause_gate(40.0, 315), 0.03)
+        self.assertLess(abundance.tiger_diapause_gate(40.0, 15), 0.03)
+        # Higher latitudes have a longer critical photoperiod and deeper diapause in fall.
         self.assertLess(
             abundance.tiger_diapause_gate(41.0, 265),
             abundance.tiger_diapause_gate(30.0, 265),
         )
+        # Southern hemisphere symmetry: -40 S in austral summer (~Dec 21, doy 355) is active
+        # and in austral winter (~Jun 21, doy 172) is dormant.
+        self.assertGreater(abundance.tiger_diapause_gate(-40.0, 355), 0.98)
+        self.assertLess(abundance.tiger_diapause_gate(-40.0, 172), 0.03)
+
+    def test_container_tiger_uses_albopictus_thermal_curves(self):
+        # Mordecai et al. (2017) Table A: Ae. albopictus tolerates cooler immature temps
+        # (T0 = 8.60 / 9.04 C) than Ae. aegypti (11.36 / 13.56 C) and less desert heat.
+        self.assertGreater(CONTAINER_TIGER.development(11.0), 0.0)
+        self.assertEqual(CONTAINER.development(11.0), 0.0)
+        self.assertGreater(CONTAINER_TIGER.immature_survival(12.0), 0.0)
+        self.assertEqual(CONTAINER.immature_survival(12.0), 0.0)
+        # Exophilic Ae. albopictus does not get desert indoor microclimate buffering.
+        self.assertEqual(abundance.microclimate_temp(CONTAINER_TIGER, 38.0), 38.0)
 
     def test_simulate_all_separates_diapausing_tiger_from_tropical_container(self):
         # Warm autumn days at 40 N: non-diapausing Ae. aegypti stays active while Ae. albopictus

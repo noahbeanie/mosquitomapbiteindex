@@ -53,6 +53,12 @@ class Places(unittest.TestCase):
         self.assertGreaterEqual(sac_y, 0.70)
         phx_y, phx_t = ranges.container_presence(33.45, -112.07)                       # Phoenix, AZ
         self.assertGreater(phx_y, phx_t)
+        self.assertEqual(phx_t, 0.0)
+        la_y, la_t = ranges.container_presence(34.05, -118.24)                         # Los Angeles, CA (both)
+        self.assertGreaterEqual(la_y, 0.75)
+        self.assertGreaterEqual(la_t, 0.50)
+        reno_y, reno_t = ranges.container_presence(39.53, -119.81)                     # Reno, NV (neither)
+        self.assertEqual((reno_y, reno_t), (0.0, 0.0))
         self.assertEqual(ranges.tiger_winter_factor(0.3), 1.0)    # NYC/NJ
         self.assertEqual(ranges.tiger_winter_factor(-1.0), 1.0)   # St. Louis / Philadelphia
         self.assertLess(ranges.tiger_winter_factor(-3.8), 0.40)   # Chicago / Detroit

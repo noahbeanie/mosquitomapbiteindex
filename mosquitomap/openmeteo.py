@@ -7,12 +7,15 @@ previous 92 days, which is what the population model needs for spin-up.
 from __future__ import annotations
 
 import json
+import os
+import re
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
-from typing import Any, Dict, List, Optional
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Tuple
 
 from .abundance import DailyWeather
 from .index import HourlyWeather
@@ -20,6 +23,8 @@ from .tz import zone
 
 FORECAST_URL = "https://api.open-meteo.com/v1/forecast"
 ARCHIVE_URL = "https://archive-api.open-meteo.com/v1/archive"
+CUSTOMER_FORECAST_URL = "https://customer-api.open-meteo.com/v1/forecast"
+CUSTOMER_ARCHIVE_URL = "https://customer-archive-api.open-meteo.com/v1/archive"
 HOURLY_VARS = (
     "temperature_2m,relative_humidity_2m,wind_speed_10m,precipitation,snowfall,"
     "cloud_cover,et0_fao_evapotranspiration"
@@ -29,24 +34,114 @@ DAILY_VARS = ("temperature_2m_mean,temperature_2m_min,temperature_2m_max,"
 SNOW_CM_TO_MM_WATER = 10.0 / 7.0  # Open-Meteo: 7 cm of snowfall is 10 mm of water
 ARCHIVE_LAG_DAYS = 6              # the reanalysis archive trails real time by about five days
 USER_AGENT = "mosquitomap.us/0.1"
+_APIKEY_RE = re.compile(r"(apikey=)[^&\s'\"]+", re.IGNORECASE)
+_ENV_LOADED = False
+
+
+def _read_env_file(path: Path) -> Optional[str]:
+    if not path.is_file():
+        return None
+    try:
+        lines = path.read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return None
+    raw_lines: List[str] = []
+    for line in lines:
+        s = line.strip()
+        if not s or s.startswith("#"):
+            continue
+        if s.startswith("export "):
+            s = s[7:].strip()
+        if "=" in s:
+            k, v = s.split("=", 1)
+            if k.strip() == "OPEN_METEO_API_KEY":
+                val = v.strip().strip('"').strip("'").strip()
+                if val:
+                    return val
+        else:
+            raw_lines.append(s)
+    if len(raw_lines) == 1 and re.fullmatch(r"[A-Za-z0-9._-]{8,128}", raw_lines[0]):
+        return raw_lines[0]
+    return None
+
+
+def api_key() -> Optional[str]:
+    """Return the configured Open-Meteo commercial API key, or None for the public tier."""
+    global _ENV_LOADED
+    val = (os.environ.get("OPEN_METEO_API_KEY") or "").strip()
+    if val:
+        return val
+    if not _ENV_LOADED:
+        _ENV_LOADED = True
+        repo_root = Path(__file__).resolve().parents[1]
+        for candidate in (repo_root / ".env", Path.home() / ".mosquitomap.env"):
+            found = _read_env_file(candidate)
+            if found:
+                os.environ["OPEN_METEO_API_KEY"] = found
+                return found
+    return None
+
+
+def archive_commercial() -> bool:
+    return (os.environ.get("OPEN_METEO_ARCHIVE_COMMERCIAL") or "").strip().lower() in ("1", "true", "yes")
+
+
+def forecast_url(key: Optional[str] = None) -> str:
+    k = api_key() if key is None else key
+    return CUSTOMER_FORECAST_URL if k else FORECAST_URL
+
+
+def archive_url(key: Optional[str] = None) -> str:
+    k = api_key() if key is None else key
+    return CUSTOMER_ARCHIVE_URL if (k and archive_commercial()) else ARCHIVE_URL
+
+
+def redact_key(text: str) -> str:
+    """Strip any Open-Meteo API key before logging or raising errors."""
+    out = _APIKEY_RE.sub(r"\1REDACTED", str(text))
+    k = api_key()
+    if k:
+        out = out.replace(k, "REDACTED")
+    return out
+
+
+def prepare_request(url: str, params: Dict[str, Any]) -> Tuple[str, Dict[str, Any]]:
+    """Route Open-Meteo URLs to customer subdomains and attach apikey when permitted by plan.
+
+    Standard commercial plans cover ``customer-api.open-meteo.com`` (forecast + up to 92 past days).
+    Set ``OPEN_METEO_ARCHIVE_COMMERCIAL=1`` on Professional/Enterprise plans to also route
+    historical archive requests to ``customer-archive-api.open-meteo.com``.
+    """
+    k = api_key()
+    out_params = dict(params)
+    out_url = url
+    if k:
+        if out_url == FORECAST_URL or out_url == CUSTOMER_FORECAST_URL:
+            out_url = CUSTOMER_FORECAST_URL
+            out_params["apikey"] = k
+        elif (out_url == ARCHIVE_URL or out_url == CUSTOMER_ARCHIVE_URL) and archive_commercial():
+            out_url = CUSTOMER_ARCHIVE_URL
+            out_params["apikey"] = k
+    return out_url, out_params
 
 
 def _get(url: str, params: Dict[str, Any], retries: int = 6,
          timeout: float = 90.0) -> Dict[str, Any]:
-    full = url + "?" + urllib.parse.urlencode(params)
+    req_url, req_params = prepare_request(url, params)
+    full = req_url + "?" + urllib.parse.urlencode(req_params)
     request = urllib.request.Request(full, headers={"User-Agent": USER_AGENT})
     delay = 2.0
-    last: Optional[Exception] = None
+    last: Optional[str] = None
     for _ in range(retries):
         try:
             with urllib.request.urlopen(request, timeout=timeout) as response:
                 return json.load(response)
         except urllib.error.HTTPError as err:
             if err.code not in (429, 500, 502, 503, 504):
-                raise
-            last = err
+                raise RuntimeError(f"Open-Meteo HTTP {err.code}: {redact_key(err)}") from None
+            last = redact_key(err)
         except (urllib.error.URLError, ConnectionError, TimeoutError) as err:
-            last = err
+            last = redact_key(err)
         time.sleep(delay)
         delay = min(delay * 1.5, 20.0)
     raise RuntimeError(f"Open-Meteo request failed after {retries} attempts: {last}")

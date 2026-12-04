@@ -83,7 +83,7 @@ def site_table() -> pd.DataFrame:
         lat = centre(entries)[0]
         water = water_balance(days, lat)
         sim = simulate_all(days, lat, water=water)
-        climate = learned.climate_from_days(days)
+        climate = learned.climate_from_days(days, lat=lat)
         catch = learned.predict_catch(days, lat, climate, water, sim, first=0, river=load_flow(name))
         index = {d.day: i for i, d in enumerate(days)}
         sums: Dict[str, Dict[str, float]] = defaultdict(lambda: defaultdict(float))

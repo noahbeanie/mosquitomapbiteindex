@@ -417,19 +417,36 @@ females per trap-hour, separately for the summer flood, snowmelt, marsh and *Cul
   weather-only set reads the river, and it has a twin without the river that is
   used wherever there is no record, so nothing changes there.
 
-**Two sets of trees, averaged.** One set sees everything except the climate normals,
-so nearby places with similar weather get similar values. The other also sees the
-normals, which sharpens timing. With only 46 sites to learn from, trees that see
-site-level features can split on small differences and give neighbouring cities
-implausibly different readings: an early version put Orlando two points from Tampa
-on elevation alone. Latitude and elevation were dropped for that reason, and the two
-sets are averaged on the log scale, which halves what remains.
+**Two-stage Hurdle GBDT and two sets of trees.** Because NEON trap catches are heavily
+zero-inflated (51–78 % zeros depending on guild) and site sample sizes vary 12-fold
+(44 to 541 nights), each guild is fitted as a two-stage Hurdle gradient-boosted tree
+ensemble (`max_iter=250`, `learning_rate=0.04`, `max_leaf_nodes=12`,
+`min_samples_leaf=25`, `l2_regularization=3.0`, `max_features=0.8`, site weights
+capped at `min(1, 120 / n_site)`):
+
+1. A logistic classifier estimating presence probability $p = P(y > 0 \mid x)$.
+2. A conditional log-count regressor estimating $E[\log(y + \epsilon) \mid y > 0, x]$,
+   back-transformed with a Duan smearing correction fitted on held-out folds so
+   expected arithmetic catch is unbiased: $\hat{y} = p \cdot \text{smear} \cdot \max(0, \exp(\hat{\mu}_+) - \epsilon)$.
+
+Each guild still averages two ensembles—one without climate normals (so nearby places
+with similar weather stay consistent) and one with them—and exports to plain JSON
+(`mosquitomap/data/abundance_trees.json`, ~2.5 MB) walked in pure Python with zero
+runtime dependencies.
+
+**Uncertainty quantification.** Every forecast hour and day summary carries a calibrated
+80 % split-conformal prediction interval (`index_lo`–`index_hi`, half-width ±4.06 index
+points on active nights; `[0.0, 0.0]` when `pressure == 0`), calibrated via nested
+leave-one-domain-out cross-validation across all 20 NEON ecological domains (empirical
+LODO coverage 81.7 %).
 
 **From mosquitoes in a trap to bites.** The index estimates bites from the mosquitoes
 that are about. Species differ far more in how readily they bite people than they
 do in numbers, so before training each species in a trap is weighted by its bites
-on people per trapped female, relative to an *Aedes* (`validation/taxonomy.py`). The
-trees therefore predict a catch already counted in bites.
+on people per trapped female, relative to an *Aedes* (`validation/taxonomy.py`,
+normalized to official NCBI Taxonomy IDs in `validation/data/ncbi_taxonomy_map.json`
+and grounded against curated US blood-meal studies in `validation/data/us_hbi_literature.json`).
+The trees therefore predict a catch already counted in bites.
 
 | Species | Weight | Basis |
 |---|---|---|
@@ -475,10 +492,25 @@ tables 2, 3 and 7.
 | *Culex* | Development | *Cx. quinquefasciatus* | Brière | 4.14e-5 | 0.1 | 38.6 |
 | *Culex* | Immature survival | *Cx. quinquefasciatus* | quadratic | 4.26e-3 | 8.9 | 37.7 |
 | *Culex* | Lifespan | *Cx. quinquefasciatus* | linear | m 3.80, z 136.3 | | |
-| Container | Biting rate | *Ae. aegypti* | Brière | 2.02e-4 | 13.35 | 40.08 |
-| Container | Development | *Ae. aegypti* | Brière | 7.86e-5 | 11.36 | 39.17 |
-| Container | Immature survival | *Ae. aegypti* | quadratic | 5.99e-3 | 13.56 | 38.29 |
-| Container | Lifespan | *Ae. aegypti* | quadratic | 1.48e-1 | 9.16 | 37.73 |
+| Container (*Ae. aegypti*) | Biting rate | *Ae. aegypti* | Brière | 2.02e-4 | 13.35 | 40.08 |
+| Container (*Ae. aegypti*) | Development | *Ae. aegypti* | Brière | 7.86e-5 | 11.36 | 39.17 |
+| Container (*Ae. aegypti*) | Immature survival | *Ae. aegypti* | quadratic | 5.99e-3 | 13.56 | 38.29 |
+| Container (*Ae. aegypti*) | Lifespan | *Ae. aegypti* | quadratic | 1.48e-1 | 9.16 | 37.73 |
+| Container (*Ae. albopictus*) | Biting rate | *Ae. albopictus* | Brière | 1.93e-4 | 10.25 | 38.32 |
+| Container (*Ae. albopictus*) | Development | *Ae. albopictus* | Brière | 6.38e-5 | 8.60 | 39.66 |
+| Container (*Ae. albopictus*) | Immature survival | *Ae. albopictus* | quadratic | 3.61e-3 | 9.04 | 39.33 |
+| Container (*Ae. albopictus*) | Lifespan | *Ae. albopictus* | quadratic | 1.43 | 13.41 | 31.51 |
+
+*Aedes albopictus* (`CONTAINER_TIGER`) parameters are verbatim from Mordecai et al.
+(2017), S2 Text Table A. Temperate *Ae. albopictus* additionally pass through an
+asymmetric civil-twilight (`−6°` solar depression) egg-diapause gate separating spring
+vernal hatching (`civil_dl >= 12.3 h`, early March at 40–44° N; Tran et al. 2013) from
+autumn maternal diapause induction (`11.2 + 0.055 * |lat| h`, reaching 50 % around
+Sep 11–13 and 90 % by late September; Urbanski et al. 2012; Mushegian et al. 2021), with
+latitudinal diapause depth ramping from 0 % at ≤25° to 98 % at ≥35° (Lounibos et al.
+2003). Peridomestic desert microclimate buffering (`>31 °C`) is restricted to
+*Ae. aegypti*, and post-2016 western US establishments are merged by exact county FIPS
+code (`mosquitomap/data/container_range_updates.csv`).
 
 The snowmelt guild has no thermal parameters of its own. Where the model needs a
 curve for it (as a benchmark in 5.10) it borrows the flood guild's. With learned
@@ -1870,7 +1902,42 @@ Caveats.
   trap curve. If traps sharpen its evening as they do the tiger mosquito's, its day
   is too empty as well.
 
-### 5.20 Not validated
+### 5.20 Spatial block CV, two-stage Hurdle GBDT, conformal UQ, and aerial microhabitat discovery
+
+To prevent spatial leakage across nearby NEON sites (25 site pairs lie within 150 km;
+18 of 25 crossed folds under site-level `GroupKFold`), validation now reports strict
+**NEON Domain Spatial Block CV** across all 20 official NEON domains (`D01–D20`,
+`validation/stage2_spatial_cv_benchmark.py`):
+
+- Under domain-blocked CV, the two-stage Hurdle GBDT ranks held-out ecological domains
+  at Spearman 0.71 (floodwater), 0.76 (snowmelt), 0.63 (marsh), and 0.73 (*Culex*), with
+  site-CV median level errors improving on floodwater (1.02 → 0.91), marsh (0.81 → 0.70),
+  and *Culex* (0.60 → 0.48 doublings). A Poisson-deviance GBDT underperformed due to
+  extreme overdispersion and was rejected.
+- Re-baselined across all **14 unseen US town networks**, median packaged level error
+  fell from **3.25 to 1.56 doublings**, passing the 2.0-doubling target.
+- Nested leave-one-domain-out split-conformal calibration yields an 80 % prediction
+  interval half-width of **±4.06 index points** with **81.7 %** empirical domain-held-out
+  coverage (`index_lo`/`index_hi`).
+- Offline **aerial microhabitat feature discovery** using TypeSafe Jev (`jev-1.14.0`)
+  over 106 public USGS NAIP 1 m aerial tiles (78 contrasting highest- vs. lowest-catch
+  NEON plots across 39 CONUS sites plus 28 tiles across all 14 unseen towns;
+  `validation/jev_microhabitat_discovery.py`, `validation/stage3b_terrain_and_jev_analysis.py`)
+  identified two physical drivers invisible to coarse WorldCover/MODIS grids:
+  1. **Local watershed drainage & fine-scale water:** within the same NEON site (identical
+     weather), the high-catch plot sits lower in elevation in **84.2 %** of site pairs
+     (32/38) and shows visible creeks/canals (`jev_linear_waterway`) in **68.4 %** and
+     standing water in **63.2 %** (vs. 39.5 % for ESA WorldCover and 44.7 % for NWI).
+     Combined with WorldCover + NWI + relative elevation, Jev lifts 5-fold NEON
+     Domain-Block CV Spearman from **0.421 to 0.609**.
+  2. **Irrigated arid-West oases:** Jev flagged Riverside County, CA (`0.73`) and Salt
+     Lake City, UT (`0.68`)—the two largest negative residuals—as having the strongest
+     irrigated-green-in-arid contrast in the US. In strict leave-one-town-out CV on the
+     14 unseen towns' remaining Hurdle residuals, Jev's 2 arid-oasis features cut median
+     residual error from **1.35 to 0.77 doublings** (mean **2.14 → 1.67**), outperforming
+     both a constant town offset (0.93) and MODIS summer greenness (1.04).
+
+### 5.21 Not validated
 
 - **Anywhere outside the United States.** Every trap the model has learned from or
   been scored on is in the US or Puerto Rico.
@@ -2006,6 +2073,30 @@ Read in full for this project:
 - Yin Q et al. (2019). A field-based modeling study on ecological characterization
   of hourly host-seeking behavior and its associated climatic variables in *Aedes
   albopictus*. *Parasites & Vectors* 12:474. CC BY 4.0.
+- Mushegian AA, Neupane N, Batz ZA, Mogi M, Tuno N, Toma T, Miyagi I, Ries L,
+  Armbruster PA (2021). Ecological mechanism of climate-mediated selection in a
+  rapidly evolving invasive species. *Ecology Letters* 24(4):698–707.
+  doi:10.1111/ele.13686 (PMC8045958).
+- Brady OJ et al. (2013). Modelling adult *Aedes aegypti* and *Aedes albopictus*
+  survival at different temperatures in laboratory and field settings. *Parasites &
+  Vectors* 6:351. doi:10.1186/1756-3305-6-351 (PMC3867219).
+- Lounibos LP, Escher RL, Lourenço-de-Oliveira R (2003). Asymmetric evolution of
+  photoperiodic diapause in temperate and tropical invasive populations of *Aedes
+  albopictus*. *Ann Entomol Soc Am* 96(4):512–518.
+- Urbanski J et al. (2012). Rapid adaptive evolution of photoperiodic response during
+  invasion and range expansion across a climatic gradient. *Am Nat* 179(4):490–500.
+- Schoch CL et al. (2020). NCBI Taxonomy: a comprehensive update on curation, resources
+  and tools. *Database* 2020:baaa062. doi:10.1093/database/baaa062 (PMC7408187).
+- Molaei G et al. (2006). Host feeding patterns of *Culex* mosquitoes and West Nile
+  virus transmission, northeastern United States. *Emerg Infect Dis* 12(3):468–474.
+  doi:10.3201/eid1203.051004 (PMC3291451).
+- Molaei G et al. (2007). Host feeding pattern of *Culex quinquefasciatus* (Diptera:
+  Culicidae) and its role in transmission of West Nile virus in Harris County, Texas.
+  *Am J Trop Med Hyg* 77(1):73–81 (PMID 17620633).
+- Molaei G et al. (2010). Vector-host interactions governing epidemiology of West Nile
+  virus in Southern California. *Am J Trop Med Hyg* 83(6):1269–1282 (PMID 21118934).
+- Olson MF et al. (2020). High rate of non-human feeding by *Aedes aegypti* reduces
+  Zika virus transmission in South Texas. *Viruses* 12(4):453 (PMID 32316394).
 
 Data:
 
@@ -2030,7 +2121,7 @@ Data:
   doi 10.5281/zenodo.15943531, CC BY-NC-SA 3.0.
 - Vaidyanathan R, Edman JD (1997). Sampling with light traps and human bait in
   epidemic foci for eastern equine encephalomyelitis virus in southeastern
-  Massachusetts. *J Am Mosq Control Assoc* 13(4):345–355. Scan at
+  Massachusetts. *J Am Mosq Control Assoc* 13(4):348–355. Scan at
   doi 10.5281/zenodo.16157515, CC BY-NC-SA 3.0.
 - Mitchell L (1982). Time-segregated mosquito collections with a CDC miniature light
   trap. *Mosquito News* 42(1):12–18. Tables 1 and 3 transcribed in
@@ -2067,6 +2158,6 @@ Methods:
 Relevant but not obtained (so not relied on for any number): Bidlingmayer WL (1964),
 The effect of moonlight on the flight activity of mosquitoes, *Ecology* 45:87–94;
 Dow RP, Gerrish GM (1970), Day-to-day change in relative humidity and the activity
-of *Culex nigripalpus*, *Ann Entomol Soc Am* 63; Rowley WA, Graham CL (1968), The
+of *Culex nigripalpus*, *Ann Entomol Soc Am* 63(4):995–999; Rowley WA, Graham CL (1968), The
 effect of temperature and relative humidity on the flight performance of female
 *Aedes aegypti*, *J Insect Physiol* 14.

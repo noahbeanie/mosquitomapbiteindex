@@ -28,7 +28,7 @@ from train_abundance import FLOOR, SETTINGS, TARGETS, build_table, evaluate, mat
 
 def eval_arith_level(table: pd.DataFrame, guild: str, log_pred: np.ndarray, smear: float = 1.0) -> Dict[str, float]:
     """Median/p90 arithmetic-mean level error in doublings (same metric as town_networks_test.py)."""
-    pred_lin = np.maximum(0.0, smear * np.exp(log_pred) - FLOOR)
+    pred_lin = smear * np.maximum(0.0, np.exp(log_pred) - FLOOR)
     errs = []
     for _, idx in table.groupby("site").indices.items():
         y = table[guild].to_numpy()[idx]

@@ -1,0 +1,254 @@
+{
+  "tiles_scored": 106,
+  "tokens": {
+    "input": 156735,
+    "output": 17384
+  },
+  "neon_within_site": {
+    "jev_standing_water_visible": {
+      "n_pairs": 38,
+      "mean_hi_minus_lo": 0.04552631578947368,
+      "hi_gt_lo_share": 0.631578947368421
+    },
+    "jev_linear_waterway": {
+      "n_pairs": 38,
+      "mean_hi_minus_lo": 0.09947368421052631,
+      "hi_gt_lo_share": 0.6842105263157895
+    },
+    "jev_irrigated_green_in_arid": {
+      "n_pairs": 38,
+      "mean_hi_minus_lo": -0.012105263157894739,
+      "hi_gt_lo_share": 0.4473684210526316
+    },
+    "jev_marsh_or_swamp_vegetation": {
+      "n_pairs": 38,
+      "mean_hi_minus_lo": 0.04421052631578948,
+      "hi_gt_lo_share": 0.5789473684210527
+    },
+    "jev_stormwater_or_impoundment": {
+      "n_pairs": 38,
+      "mean_hi_minus_lo": 0.013947368421052632,
+      "hi_gt_lo_share": 0.5789473684210527
+    },
+    "jev_arid_bare_surround": {
+      "n_pairs": 38,
+      "mean_hi_minus_lo": -0.044736842105263165,
+      "hi_gt_lo_share": 0.3684210526315789
+    },
+    "jev_urban_built_density": {
+      "n_pairs": 38,
+      "mean_hi_minus_lo": 0.11973684210526318,
+      "hi_gt_lo_share": 0.5789473684210527
+    },
+    "jev_tree_canopy_shade": {
+      "n_pairs": 38,
+      "mean_hi_minus_lo": 0.08657894736842109,
+      "hi_gt_lo_share": 0.5263157894736842
+    },
+    "wc_water": {
+      "n_pairs": 38,
+      "mean_hi_minus_lo": 0.009726315789473682,
+      "hi_gt_lo_share": 0.39473684210526316
+    },
+    "wc_wetland": {
+      "n_pairs": 38,
+      "mean_hi_minus_lo": -8.157894736842104e-05,
+      "hi_gt_lo_share": 0.10526315789473684
+    },
+    "wc_tree": {
+      "n_pairs": 38,
+      "mean_hi_minus_lo": -0.00881578947368421,
+      "hi_gt_lo_share": 0.42105263157894735
+    },
+    "nwi_emergent_share": {
+      "n_pairs": 38,
+      "mean_hi_minus_lo": 0.013334210526315787,
+      "hi_gt_lo_share": 0.4473684210526316
+    },
+    "nwi_forested_share": {
+      "n_pairs": 38,
+      "mean_hi_minus_lo": -0.0017921052631578976,
+      "hi_gt_lo_share": 0.4473684210526316
+    }
+  },
+  "neon_domain_cv": {
+    "WorldCover_only": {
+      "spearman": 0.08766194765150566,
+      "mae_log": 2.101665591904022
+    },
+    "WorldCover+NWI": {
+      "spearman": 0.4211105350345857,
+      "mae_log": 2.7596256154459406
+    },
+    "Jev_only": {
+      "spearman": 0.11291240405164454,
+      "mae_log": 2.0935823113540875
+    },
+    "WorldCover+NWI+Jev": {
+      "spearman": 0.5368681950960431,
+      "mae_log": 2.619486643616872
+    }
+  },
+  "town_residuals": {
+    "jev_standing_water_visible": {
+      "spearman_signed_gap": 0.4972500258690302,
+      "spearman_abs_gap": -0.3498351951910434
+    },
+    "jev_linear_waterway": {
+      "spearman_signed_gap": -0.34323453113083496,
+      "spearman_abs_gap": 0.16721682285861195
+    },
+    "jev_irrigated_green_in_arid": {
+      "spearman_signed_gap": -0.3494505494505495,
+      "spearman_abs_gap": -0.09010989010989012
+    },
+    "jev_marsh_or_swamp_vegetation": {
+      "spearman_signed_gap": 0.30143032541618203,
+      "spearman_abs_gap": -0.4356438279737521
+    },
+    "jev_stormwater_or_impoundment": {
+      "spearman_signed_gap": 0.16043956043956045,
+      "spearman_abs_gap": -0.27912087912087913
+    },
+    "jev_arid_bare_surround": {
+      "spearman_signed_gap": -0.4185032178572393,
+      "spearman_abs_gap": 0.1850224752632005
+    },
+    "jev_urban_built_density": {
+      "spearman_signed_gap": -0.06373626373626373,
+      "spearman_abs_gap": 0.3362637362637363
+    },
+    "jev_tree_canopy_shade": {
+      "spearman_signed_gap": 0.5220276980640302,
+      "spearman_abs_gap": -0.10792977723686697
+    }
+  },
+  "town_table": [
+    {
+      "town": "Salt Lake City, Utah",
+      "signed_gap": -5.87,
+      "irrig_arid": 0.68,
+      "arid": 0.51,
+      "water": 0.11,
+      "marsh": 0.12,
+      "urban": 1.95
+    },
+    {
+      "town": "Riverside County, California",
+      "signed_gap": -4.49,
+      "irrig_arid": 0.73,
+      "arid": 0.91,
+      "water": 0.12,
+      "marsh": 0.04,
+      "urban": 1.96
+    },
+    {
+      "town": "Norfolk County, Massachusetts",
+      "signed_gap": -3.66,
+      "irrig_arid": 0.15,
+      "arid": 0.04,
+      "water": 0.15,
+      "marsh": 0.21,
+      "urban": 1.98
+    },
+    {
+      "town": "Las Vegas, Nevada",
+      "signed_gap": -1.69,
+      "irrig_arid": 0.03,
+      "arid": 0.91,
+      "water": 0.11,
+      "marsh": 0.07,
+      "urban": 0.26
+    },
+    {
+      "town": "South Bend, Indiana",
+      "signed_gap": -1.43,
+      "irrig_arid": 0.16,
+      "arid": 0.34,
+      "water": 0.58,
+      "marsh": 0.23,
+      "urban": 1.2
+    },
+    {
+      "town": "Suffolk, Virginia",
+      "signed_gap": -1.07,
+      "irrig_arid": 0.37,
+      "arid": 0.21,
+      "water": 0.93,
+      "marsh": 0.71,
+      "urban": 1.89
+    },
+    {
+      "town": "Manatee County, Florida",
+      "signed_gap": -1.04,
+      "irrig_arid": 0.4,
+      "arid": 0.12,
+      "water": 0.95,
+      "marsh": 0.83,
+      "urban": 1.32
+    },
+    {
+      "town": "Collier County, Florida",
+      "signed_gap": -0.83,
+      "irrig_arid": 0.44,
+      "arid": 0.16,
+      "water": 0.17,
+      "marsh": 0.24,
+      "urban": 1.54
+    },
+    {
+      "town": "Ada County (Boise), Idaho",
+      "signed_gap": -0.74,
+      "irrig_arid": 0.42,
+      "arid": 0.36,
+      "water": 0.17,
+      "marsh": 0.17,
+      "urban": 1.1
+    },
+    {
+      "town": "Lee County, Florida",
+      "signed_gap": -0.64,
+      "irrig_arid": 0.39,
+      "arid": 0.34,
+      "water": 0.51,
+      "marsh": 0.35,
+      "urban": 1.12
+    },
+    {
+      "town": "Maryland statewide",
+      "signed_gap": 0.05,
+      "irrig_arid": 0.28,
+      "arid": 0.04,
+      "water": 0.19,
+      "marsh": 0.12,
+      "urban": 2.43
+    },
+    {
+      "town": "Columbus, Ohio",
+      "signed_gap": 1.27,
+      "irrig_arid": 0.12,
+      "arid": 0.04,
+      "water": 0.48,
+      "marsh": 0.21,
+      "urban": 2.46
+    },
+    {
+      "town": "Hernando County, Florida",
+      "signed_gap": 2.9,
+      "irrig_arid": 0.12,
+      "arid": 0.41,
+      "water": 0.55,
+      "marsh": 0.49,
+      "urban": 0.9
+    },
+    {
+      "town": "Orange County, Florida",
+      "signed_gap": 4.32,
+      "irrig_arid": 0.26,
+      "arid": 0.08,
+      "water": 0.55,
+      "marsh": 0.18,
+      "urban": 1.94
+    }
+  ]
+}

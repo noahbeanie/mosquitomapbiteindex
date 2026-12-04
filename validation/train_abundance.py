@@ -29,14 +29,14 @@ from typing import Dict, List, Sequence
 
 import numpy as np
 import pandas as pd
-from sklearn.ensemble import HistGradientBoostingRegressor
+from sklearn.ensemble import HistGradientBoostingClassifier, HistGradientBoostingRegressor
 from sklearn.model_selection import GroupKFold
 
 from fetch_rivers import load_flow
-from neon_common import HERE, TRAP_GUILDS, load_bouts, load_sites, load_weather, spearman
+from neon_common import HERE, NEON_DOMAIN, TRAP_GUILDS, load_bouts, load_sites, load_weather, spearman
 from neon_transfer import MIN_BOUTS, MIN_NONZERO, night_rows
 
-from mosquitomap import learned  # noqa: E402
+from mosquitomap import index as mm_index, learned  # noqa: E402
 from mosquitomap.abundance import simulate_all, water_balance  # noqa: E402
 
 FLOOR = 0.01   # females per trap-hour added before taking logs
@@ -46,6 +46,9 @@ BANDS = (("south of 32 N", -90.0, 32.0), ("32-40 N", 32.0, 40.0),
          ("40-50 N", 40.0, 50.0), ("north of 50 N", 50.0, 90.0))
 SETTINGS = dict(max_iter=300, learning_rate=0.05, max_leaf_nodes=15, min_samples_leaf=20,
                 l2_regularization=1.0, random_state=0)
+HURDLE_SETTINGS = dict(max_iter=250, learning_rate=0.04, max_leaf_nodes=12, min_samples_leaf=25,
+                       l2_regularization=3.0, max_features=0.8, random_state=0)
+SITE_WEIGHT_CAP = 120.0   # cap per-site training weight so large SE sites do not dominate loss
 
 
 def build_table() -> pd.DataFrame:
@@ -59,7 +62,7 @@ def build_table() -> pd.DataFrame:
         nights = night_rows(bouts[site.key], days)
         if len(nights) < MIN_BOUTS:
             continue
-        climate = learned.climate_from_days(days)
+        climate = learned.climate_from_days(days, lat=site.lat)
         water = water_balance(days, site.lat)
         sim = simulate_all(days, site.lat)
         river = learned.flow_ranks(load_flow(f"neon {site.key}"))
@@ -92,10 +95,18 @@ def matrix(table: pd.DataFrame, guild: str, names: Sequence[str]) -> np.ndarray:
     return np.column_stack([table[f"thermal_{guild}" if n == "thermal" else n].to_numpy() for n in names])
 
 
-def held_out(table: pd.DataFrame, guild: str, names: Sequence[str], target: np.ndarray) -> np.ndarray:
+def site_weights(table: pd.DataFrame, cap: float = SITE_WEIGHT_CAP) -> np.ndarray:
+    """Inverse-capped site weights preventing high-bout southeastern sites from dominating loss."""
+    counts = table.groupby("site")["site"].transform("count").to_numpy(dtype=float)
+    return np.minimum(1.0, cap / counts)
+
+
+def held_out(table: pd.DataFrame, guild: str, names: Sequence[str], target: np.ndarray,
+             groups: np.ndarray | None = None, n_splits: int = 5) -> np.ndarray:
     x = matrix(table, guild, names)
+    grp = table["site"].to_numpy() if groups is None else groups
     out = np.zeros(len(table))
-    for train, test in GroupKFold(n_splits=5).split(x, groups=table["site"].to_numpy()):
+    for train, test in GroupKFold(n_splits=n_splits).split(x, groups=grp):
         out[test] = HistGradientBoostingRegressor(**SETTINGS).fit(x[train], target[train]).predict(x[test])
     return out
 
@@ -107,10 +118,85 @@ def duan_smear(target: np.ndarray, oof: np.ndarray) -> float:
     return round(float(np.clip(np.mean(np.exp(np.clip(resid, -4.0, 3.0))), 1.0, 5.0)), 4)
 
 
-def held_out_ensemble(table: pd.DataFrame, guild: str, target: np.ndarray, river: bool = False) -> np.ndarray:
-    """Held-out predictions of the packaged design: the mean of the guild's members, or of its river members."""
+def positive_smear(y_raw: np.ndarray, oof_log_pos: np.ndarray) -> float:
+    """Out-of-fold Duan smearing factor on positive nights (y > 0) for the Hurdle positive stage."""
+    pos = y_raw > 0.0
+    resid = np.log(y_raw[pos]) - oof_log_pos[pos]
+    return round(float(np.clip(np.mean(np.exp(np.clip(resid, -4.0, 3.0))), 1.0, 5.0)), 4)
+
+
+def held_out_ensemble(table: pd.DataFrame, guild: str, target: np.ndarray, river: bool = False,
+                      groups: np.ndarray | None = None, n_splits: int = 5) -> np.ndarray:
+    """Held-out predictions of the legacy log-L2 design: mean of members on log(y + FLOOR)."""
     members = learned.river_members(guild) if river else learned.GUILD_MEMBERS[guild]
-    return np.mean([held_out(table, guild, names, target) for names in members], axis=0)
+    return np.mean([held_out(table, guild, names, target, groups=groups, n_splits=n_splits) for names in members], axis=0)
+
+
+def held_out_hurdle(table: pd.DataFrame, guild: str, names: Sequence[str],
+                    groups: np.ndarray | None = None, n_splits: int = 5) -> tuple[np.ndarray, np.ndarray]:
+    """Out-of-fold (P(y > 0 | x), E[log(y) | y > 0, x]) for one Hurdle member."""
+    x = matrix(table, guild, names)
+    y_raw = table[guild].to_numpy()
+    y_pos = (y_raw > 0.0).astype(int)
+    w = site_weights(table)
+    grp = table["site"].to_numpy() if groups is None else groups
+    oof_p = np.zeros(len(table))
+    oof_lp = np.zeros(len(table))
+    for train, test in GroupKFold(n_splits=n_splits).split(x, groups=grp):
+        clf = HistGradientBoostingClassifier(**HURDLE_SETTINGS).fit(x[train], y_pos[train], sample_weight=w[train])
+        oof_p[test] = clf.predict_proba(x[test])[:, 1]
+        tr_pos = train[y_raw[train] > 0.0]
+        reg = HistGradientBoostingRegressor(**HURDLE_SETTINGS).fit(
+            x[tr_pos], np.log(y_raw[tr_pos]), sample_weight=w[tr_pos])
+        oof_lp[test] = reg.predict(x[test])
+    return oof_p, oof_lp
+
+
+def held_out_hurdle_ensemble(table: pd.DataFrame, guild: str, river: bool = False,
+                             groups: np.ndarray | None = None, n_splits: int = 5
+                             ) -> tuple[np.ndarray, np.ndarray, float]:
+    """Held-out (log_pred, linear_pred, smear) for the 2-stage Hurdle ensemble."""
+    members = learned.river_members(guild) if river else learned.GUILD_MEMBERS[guild]
+    outs = [held_out_hurdle(table, guild, names, groups=groups, n_splits=n_splits) for names in members]
+    p_avg = np.mean([o[0] for o in outs], axis=0)
+    lp_avg = np.mean([o[1] for o in outs], axis=0)
+    sm = positive_smear(table[guild].to_numpy(), lp_avg)
+    lin = p_avg * sm * np.exp(lp_avg)
+    return np.log(lin + FLOOR), lin, sm
+
+
+def conformal_index_uncertainty(table: pd.DataFrame, ood_catch: Dict[str, np.ndarray],
+                                dom_groups: np.ndarray) -> Dict[str, float]:
+    """Calibrate split-conformal prediction intervals on the 0-10 index scale via nested LODO CV."""
+    obs_tot = sum(table[g].to_numpy() for g in TARGETS)
+    pred_tot = sum(ood_catch[g] for g in TARGETS)
+
+    def to_idx(catch_arr: np.ndarray) -> np.ndarray:
+        bp = 0.35 * (catch_arr / learned.CATCH_REFERENCE["floodwater"])
+        return np.where(bp <= 0.0, 0.0, np.clip(10.0 + np.log2(np.maximum(bp, 1e-12) / mm_index.B10), 0.0, 10.0))
+
+    i_obs, i_pred = to_idx(obs_tot), to_idx(pred_tot)
+    err = np.abs(i_obs - i_pred)
+    active = (i_obs > 0.0) | (i_pred > 0.0)
+    err_act = err[active]
+    # Nested leave-one-domain-out check for finite-sample 80% coverage guarantee
+    alpha = 0.20
+    covs = []
+    for dom in np.unique(dom_groups):
+        te = (dom_groups == dom) & active
+        cal = (dom_groups != dom) & active
+        if te.sum() == 0 or cal.sum() < 10:
+            continue
+        q = float(np.quantile(err[cal], min(1.0, (1.0 - alpha) * (1.0 + 1.0 / cal.sum()))))
+        covs.append(float(np.mean(err[te] <= q)))
+    return {
+        "conformal_q50_index": round(float(np.quantile(err_act, 0.50)), 2),
+        "conformal_q80_index": round(float(np.quantile(err_act, 0.80)), 2),
+        "conformal_q90_index": round(float(np.quantile(err_act, 0.90)), 2),
+        "domain_mae_index": round(float(np.mean(err_act)), 2),
+        "domain_lodo_coverage_80": round(float(np.mean(covs)), 3) if covs else float("nan"),
+        "active_site_nights": int(active.sum()),
+    }
 
 
 def evaluate(table: pd.DataFrame, guild: str, prediction: np.ndarray, lats: Dict[str, float],
@@ -138,7 +224,7 @@ def evaluate(table: pd.DataFrame, guild: str, prediction: np.ndarray, lats: Dict
             "level_error_doublings_p90": float(np.percentile(np.abs(level), 90))}
 
 
-def export(estimator: HistGradientBoostingRegressor, names: Sequence[str]) -> Dict:
+def _extract_trees(estimator) -> List[Dict]:
     trees = []
     for (predictor,) in estimator._predictors:
         nodes = predictor.nodes
@@ -150,37 +236,101 @@ def export(estimator: HistGradientBoostingRegressor, names: Sequence[str]) -> Di
             "l": [int(v) for v in nodes["left"]], "r": [int(v) for v in nodes["right"]],
             "v": [float(f"{v:.6g}") for v in nodes["value"]],
         })
-    return {"features": list(names), "floor": FLOOR,
-            "baseline": float(np.ravel(estimator._baseline_prediction)[0]), "trees": trees}
+    return trees
+
+
+def export(estimator: HistGradientBoostingRegressor, names: Sequence[str],
+           classifier: HistGradientBoostingClassifier | None = None) -> Dict:
+    spec: Dict = {
+        "features": list(names), "floor": FLOOR,
+        "baseline": float(np.ravel(estimator._baseline_prediction)[0]),
+        "trees": _extract_trees(estimator),
+    }
+    if classifier is not None:
+        spec["clf_baseline"] = float(np.ravel(classifier._baseline_prediction)[0])
+        spec["clf_trees"] = _extract_trees(classifier)
+    return spec
 
 
 def main() -> None:
+    legacy = "--legacy-log" in sys.argv
     table = build_table()
     lats = {s.key: s.lat for s in load_sites()}
-    report: Dict = {"site_nights": len(table), "sites": int(table["site"].nunique()), "scores": {}}
+    report: Dict = {"site_nights": len(table), "sites": int(table["site"].nunique()),
+                    "model_type": "log_l2" if legacy else "hurdle_reg_bal", "scores": {}}
     package: Dict = {"trained_on": {"site_nights": len(table), "sites": int(table["site"].nunique()),
+                                    "model_type": "log_l2" if legacy else "hurdle_reg_bal",
                                     "source": "NEON DP1.10043.001 RELEASE-2026 night CO2-trap catches"},
                      "guilds": {}}
     with_river = int(table.loc[table["river_brood"] != learned.NO_RIVER, "site"].nunique())
     report["sites_with_a_river_record"] = with_river
-    print(f"{len(table)} site-nights at {table['site'].nunique()} sites, {with_river} of them with a river record\n")
+    print(f"{len(table)} site-nights at {table['site'].nunique()} sites, {with_river} of them with a river record "
+          f"({'legacy log-L2' if legacy else '2-stage Hurdle GBDT'})\n")
     held_out_catch: Dict[str, np.ndarray] = {}
+    domain_oof_catch: Dict[str, np.ndarray] = {}
+    dom_groups = table["site"].map(NEON_DOMAIN).to_numpy()
+    report["domain_cv"] = {}
+    w_all = site_weights(table)
     for guild in TARGETS:
         members = learned.GUILD_MEMBERS[guild]
-        target = np.log(table[guild].to_numpy() + FLOOR)
-        predictions = {
-            "mechanistic model": table[f"mechanistic_{guild}"].to_numpy(),
-            "learned, weather only": held_out(table, guild, members[0], target),
-            "learned, with climate": held_out(table, guild, members[1], target),
-            "learned model": held_out_ensemble(table, guild, target),
-        }
-        if guild in learned.RIVER_GUILDS:
-            predictions["learned model, with the river"] = held_out_ensemble(table, guild, target, river=True)
-        smear = duan_smear(target, predictions["learned model"])
-        river_smear = duan_smear(target, predictions["learned model, with the river"]) if guild in learned.RIVER_GUILDS else None
-        held_out_catch[guild] = np.maximum(0.0, np.exp(predictions["learned model"]) - FLOOR)
+        y_raw = table[guild].to_numpy()
+        target = np.log(y_raw + FLOOR)
+        if legacy:
+            predictions = {
+                "mechanistic model": table[f"mechanistic_{guild}"].to_numpy(),
+                "learned, weather only": held_out(table, guild, members[0], target),
+                "learned, with climate": held_out(table, guild, members[1], target),
+                "learned model": held_out_ensemble(table, guild, target),
+            }
+            if guild in learned.RIVER_GUILDS:
+                predictions["learned model, with the river"] = held_out_ensemble(table, guild, target, river=True)
+            smear = duan_smear(target, predictions["learned model"])
+            river_smear = duan_smear(target, predictions["learned model, with the river"]) if guild in learned.RIVER_GUILDS else None
+            held_out_catch[guild] = np.maximum(0.0, np.exp(predictions["learned model"]) - FLOOR)
+            dom_oof = held_out_ensemble(table, guild, target, river=guild in learned.RIVER_GUILDS,
+                                        groups=dom_groups, n_splits=5)
+            dom_smear = duan_smear(target, dom_oof)
+            domain_oof_catch[guild] = dom_smear * np.maximum(0.0, np.exp(dom_oof) - FLOOR)
+            report["domain_cv"][guild] = evaluate(table, guild, dom_oof, lats)
+        else:
+            p0, lp0 = held_out_hurdle(table, guild, members[0])
+            p1, lp1 = held_out_hurdle(table, guild, members[1])
+            p_ens, lp_ens = 0.5 * (p0 + p1), 0.5 * (lp0 + lp1)
+            # evaluate() compares p.mean() against mean(log(y + FLOOR)) (geometric scale),
+            # so pass un-smeared log predictions to evaluate() just like legacy log-L2, while
+            # arithmetic catches (conformal UQ, town_networks_test, export) apply positive_smear.
+            predictions = {
+                "mechanistic model": table[f"mechanistic_{guild}"].to_numpy(),
+                "learned, weather only": np.log(p0 * np.exp(lp0) + FLOOR),
+                "learned, with climate": np.log(p1 * np.exp(lp1) + FLOOR),
+                "learned model": np.log(p_ens * np.exp(lp_ens) + FLOOR),
+            }
+            if guild in learned.RIVER_GUILDS:
+                pr0, lpr0 = held_out_hurdle(table, guild, learned.river_members(guild)[0])
+                p_riv, lp_riv = 0.5 * (pr0 + p1), 0.5 * (lpr0 + lp1)
+                predictions["learned model, with the river"] = np.log(p_riv * np.exp(lp_riv) + FLOOR)
+            held_out_catch[guild] = p_ens * np.exp(lp_ens)
+            # Strict NEON Eco-Climatic Domain spatial block CV (zero within-domain spatial leakage)
+            dp0, dlp0 = held_out_hurdle(table, guild, members[0], groups=dom_groups, n_splits=5)
+            dp1, dlp1 = held_out_hurdle(table, guild, members[1], groups=dom_groups, n_splits=5)
+            dp_base, dlp_base = 0.5 * (dp0 + dp1), 0.5 * (dlp0 + dlp1)
+            smear = positive_smear(y_raw, dlp_base)
+            river_smear = None
+            if guild in learned.RIVER_GUILDS:
+                dpr0, dlpr0 = held_out_hurdle(table, guild, learned.river_members(guild)[0],
+                                              groups=dom_groups, n_splits=5)
+                dp_riv, dlp_riv = 0.5 * (dpr0 + dp1), 0.5 * (dlpr0 + dlp1)
+                river_smear = positive_smear(y_raw, dlp_riv)
+                dom_lin = dp_riv * river_smear * np.exp(dlp_riv)
+                dom_log_geo = np.log(dp_riv * np.exp(dlp_riv) + FLOOR)
+            else:
+                dom_lin = dp_base * smear * np.exp(dlp_base)
+                dom_log_geo = np.log(dp_base * np.exp(dlp_base) + FLOOR)
+            domain_oof_catch[guild] = dom_lin
+            report["domain_cv"][guild] = evaluate(table, guild, dom_log_geo, lats)
+
         report["scores"][guild] = {}
-        print(f"{guild}: scores on held-out sites (Duan smear={smear:.2f}"
+        print(f"{guild}: scores on held-out sites (smear={smear:.2f}"
               + (f", river_smear={river_smear:.2f})" if river_smear is not None else ")"))
         print(f"  {'':<34}{'sites':>6}{'within site':>13}{'warm season':>13}{'between sites':>15}")
         for name, prediction in predictions.items():
@@ -199,11 +349,23 @@ def main() -> None:
 
         def fitted(names: Sequence[str]) -> Dict:
             x = matrix(table, guild, names)
-            final = HistGradientBoostingRegressor(**SETTINGS).fit(x, target)
-            spec = export(final, names)
+            if legacy:
+                final = HistGradientBoostingRegressor(**SETTINGS).fit(x, target)
+                spec = export(final, names)
+                check = learned.Trees(spec)
+                worst = max(abs(check.predict(list(row)) - p) for row, p in zip(x[:400], final.predict(x[:400])))
+                assert worst < 1e-4, f"exported trees disagree with the fitted model by {worst}"
+                return spec
+            y_pos = (y_raw > 0.0).astype(int)
+            clf = HistGradientBoostingClassifier(**HURDLE_SETTINGS).fit(x, y_pos, sample_weight=w_all)
+            pos_mask = y_raw > 0.0
+            reg = HistGradientBoostingRegressor(**HURDLE_SETTINGS).fit(
+                x[pos_mask], np.log(y_raw[pos_mask]), sample_weight=w_all[pos_mask])
+            spec = export(reg, names, classifier=clf)
             check = learned.Trees(spec)
-            worst = max(abs(check.predict(list(row)) - p) for row, p in zip(x[:400], final.predict(x[:400])))
-            assert worst < 1e-4, f"exported trees disagree with the fitted model by {worst}"
+            worst_r = max(abs(check.predict(list(row)) - p) for row, p in zip(x[:400], reg.predict(x[:400])))
+            worst_p = max(abs(check.prob(list(row)) - p) for row, p in zip(x[:400], clf.predict_proba(x[:400])[:, 1]))
+            assert worst_r < 1e-4 and worst_p < 1e-4, f"exported hurdle trees disagree: reg={worst_r}, clf={worst_p}"
             return spec
 
         package["guilds"][guild] = {"members": [fitted(names) for names in members], "smear": smear}
@@ -222,6 +384,12 @@ def main() -> None:
     print(f"marsh + culex against their summed catch: within {s['within_site']:+.2f}, warm season "
           f"{s['warm_season']:+.2f}, between sites {s['between_sites']:+.2f}, level error "
           f"{s['level_error_doublings_median']:.1f} / {s['level_error_doublings_p90']:.1f} doublings\n")
+
+    unc = conformal_index_uncertainty(table, domain_oof_catch, dom_groups)
+    report["uncertainty"] = unc
+    package["uncertainty"] = unc
+    print(f"domain-grouped conformal UQ (0-10 index, active nights): MAE {unc['domain_mae_index']:.2f}, "
+          f"q80 ±{unc['conformal_q80_index']:.2f} pts (LODO coverage {unc['domain_lodo_coverage_80']:.3f})\n")
 
     out = HERE / "results" / "abundance_training.json"
     out.write_text(json.dumps(report, indent=1) + "\n")

@@ -1,0 +1,700 @@
+{
+  "source": "NCBI Taxonomy (Schoch et al., Database 2020, PMC7408187; U.S. Government Public Domain / CC0 1.0)",
+  "root_taxon": "7157 Culicidae",
+  "summary": {
+    "species": 130,
+    "genus": 17,
+    "family_or_unidentified": 4,
+    "source_typo": 12
+  },
+  "taxa": {
+    "Aedes": {
+      "ncbi_term": "7158 Aedes",
+      "status": "species"
+    },
+    "Aedes abserratus": {
+      "ncbi_term": "329100 Ochlerotatus abserratus",
+      "status": "species"
+    },
+    "Aedes aegypti": {
+      "ncbi_term": "7159 Aedes aegypti",
+      "status": "species"
+    },
+    "Aedes albopictus": {
+      "ncbi_term": "7160 Aedes albopictus",
+      "status": "species"
+    },
+    "Aedes atlanticus": {
+      "ncbi_term": "1205936 Ochlerotatus atlanticus",
+      "status": "species"
+    },
+    "Aedes atlanticus-tormentor": {
+      "ncbi_term": "7158 Aedes",
+      "status": "species_complex"
+    },
+    "Aedes atropalpus": {
+      "ncbi_term": "28624 Aedes atropalpus",
+      "status": "species"
+    },
+    "Aedes aurifer": {
+      "ncbi_term": "329101 Ochlerotatus aurifer",
+      "status": "species"
+    },
+    "Aedes barbari": {
+      "ncbi_term": "32644 unidentified",
+      "status": "source_typo",
+      "likely_species": "Anopheles barberi",
+      "likely_ncbi_term": "2918032 Anopheles barberi",
+      "note": "probable genus/spelling typo for Anopheles barberi"
+    },
+    "Aedes c.": {
+      "ncbi_term": "7158 Aedes",
+      "status": "genus_level"
+    },
+    "Aedes campestris": {
+      "ncbi_term": "909054 Ochlerotatus campestris",
+      "status": "species"
+    },
+    "Aedes canadensis": {
+      "ncbi_term": "228917 Ochlerotatus canadensis",
+      "status": "species"
+    },
+    "Aedes cantator": {
+      "ncbi_term": "329102 Ochlerotatus cantator",
+      "status": "species"
+    },
+    "Aedes cataphylla": {
+      "ncbi_term": "120871 Ochlerotatus cataphylla",
+      "status": "species"
+    },
+    "Aedes churchillensis": {
+      "ncbi_term": "1315706 Ochlerotatus churchillensis",
+      "status": "species"
+    },
+    "Aedes cinereus": {
+      "ncbi_term": "120872 Aedes cinereus",
+      "status": "species"
+    },
+    "Aedes communis": {
+      "ncbi_term": "329099 Ochlerotatus communis",
+      "status": "species"
+    },
+    "Aedes decticus": {
+      "ncbi_term": "7158 Aedes",
+      "status": "genus_fallback_not_in_ncbi"
+    },
+    "Aedes diantaeus": {
+      "ncbi_term": "1129559 Ochlerotatus diantaeus",
+      "status": "species"
+    },
+    "Aedes dorsalis": {
+      "ncbi_term": "663928 Ochlerotatus dorsalis",
+      "status": "species"
+    },
+    "Aedes dupreei": {
+      "ncbi_term": "2067447 Ochlerotatus dupreei",
+      "status": "species"
+    },
+    "Aedes epactius": {
+      "ncbi_term": "173086 Ochlerotatus epactius",
+      "status": "species"
+    },
+    "Aedes euedes": {
+      "ncbi_term": "743690 Ochlerotatus euedes",
+      "status": "species"
+    },
+    "Aedes excrucians": {
+      "ncbi_term": "329103 Ochlerotatus excrucians",
+      "status": "species"
+    },
+    "Aedes fitchii": {
+      "ncbi_term": "743691 Ochlerotatus fitchii",
+      "status": "species"
+    },
+    "Aedes flavescens": {
+      "ncbi_term": "662894 Ochlerotatus flavescens",
+      "status": "species"
+    },
+    "Aedes fulvus": {
+      "ncbi_term": "1285602 Ochlerotatus fulvus",
+      "status": "species"
+    },
+    "Aedes grossbecki": {
+      "ncbi_term": "228920 Ochlerotatus grossbecki",
+      "status": "species"
+    },
+    "Aedes hendersoni": {
+      "ncbi_term": "104516 Ochlerotatus hendersoni",
+      "status": "species"
+    },
+    "Aedes hexodontus": {
+      "ncbi_term": "767797 Ochlerotatus hexodontus",
+      "status": "species"
+    },
+    "Aedes idahoensis": {
+      "ncbi_term": "7158 Aedes",
+      "status": "genus_fallback_not_in_ncbi"
+    },
+    "Aedes impiger": {
+      "ncbi_term": "1386052 Ochlerotatus impiger",
+      "status": "species"
+    },
+    "Aedes implicatus": {
+      "ncbi_term": "743692 Ochlerotatus implicatus",
+      "status": "species"
+    },
+    "Aedes increpitus": {
+      "ncbi_term": "1205938 Ochlerotatus increpitus",
+      "status": "species"
+    },
+    "Aedes infirmatus": {
+      "ncbi_term": "980429 Ochlerotatus infirmatus",
+      "status": "species"
+    },
+    "Aedes intrudens": {
+      "ncbi_term": "228921 Ochlerotatus intrudens",
+      "status": "species"
+    },
+    "Aedes japonicus": {
+      "ncbi_term": "140438 Aedes japonicus",
+      "status": "species"
+    },
+    "Aedes melanimon": {
+      "ncbi_term": "767022 Ochlerotatus melanimon",
+      "status": "species"
+    },
+    "Aedes mercurator": {
+      "ncbi_term": "7158 Aedes",
+      "status": "genus_fallback_not_in_ncbi"
+    },
+    "Aedes mitchellae": {
+      "ncbi_term": "1206303 Ochlerotatus mitchellae",
+      "status": "species"
+    },
+    "Aedes nevadensis": {
+      "ncbi_term": "7158 Aedes",
+      "status": "genus_fallback_not_in_ncbi"
+    },
+    "Aedes nigripes": {
+      "ncbi_term": "508662 Ochlerotatus nigripes",
+      "status": "species"
+    },
+    "Aedes nigromaculis": {
+      "ncbi_term": "767023 Ochlerotatus nigromaculis",
+      "status": "species"
+    },
+    "Aedes niphadopsis": {
+      "ncbi_term": "1205941 Ochlerotatus niphadopsis",
+      "status": "species"
+    },
+    "Aedes notoscriptus": {
+      "ncbi_term": "508665 Aedes notoscriptus",
+      "status": "species"
+    },
+    "Aedes pionips": {
+      "ncbi_term": "1315219 Ochlerotatus pionips",
+      "status": "species"
+    },
+    "Aedes provocans": {
+      "ncbi_term": "743693 Ochlerotatus provocans",
+      "status": "species"
+    },
+    "Aedes pullatus": {
+      "ncbi_term": "120876 Ochlerotatus pullatus",
+      "status": "species"
+    },
+    "Aedes punctipennis": {
+      "ncbi_term": "32644 unidentified",
+      "status": "source_typo",
+      "likely_species": "Anopheles punctipennis",
+      "likely_ncbi_term": "102899 Anopheles punctipennis",
+      "note": "probable genus typo for Anopheles punctipennis"
+    },
+    "Aedes punctor": {
+      "ncbi_term": "46209 Ochlerotatus punctor",
+      "status": "species"
+    },
+    "Aedes rempeli": {
+      "ncbi_term": "1891864 Ochlerotatus rempeli",
+      "status": "species"
+    },
+    "Aedes riparius": {
+      "ncbi_term": "743694 Ochlerotatus riparius",
+      "status": "species"
+    },
+    "Aedes schizopinax": {
+      "ncbi_term": "1206307 Ochlerotatus schizopinax",
+      "status": "species"
+    },
+    "Aedes sierrensis": {
+      "ncbi_term": "1205942 Ochlerotatus sierrensis",
+      "status": "species"
+    },
+    "Aedes sollicitans": {
+      "ncbi_term": "310513 Ochlerotatus sollicitans",
+      "status": "species"
+    },
+    "Aedes sp.": {
+      "ncbi_term": "37951 Aedes sp.",
+      "status": "species"
+    },
+    "Aedes spencerii": {
+      "ncbi_term": "1205943 Ochlerotatus spencerii",
+      "status": "species"
+    },
+    "Aedes spp.": {
+      "ncbi_term": "7158 Aedes",
+      "status": "genus_level"
+    },
+    "Aedes sticticus": {
+      "ncbi_term": "120878 Ochlerotatus sticticus",
+      "status": "species"
+    },
+    "Aedes stimulans": {
+      "ncbi_term": "228919 Ochlerotatus stimulans",
+      "status": "species"
+    },
+    "Aedes taeniorhynchus": {
+      "ncbi_term": "329105 Ochlerotatus taeniorhynchus",
+      "status": "species"
+    },
+    "Aedes tahoensis": {
+      "ncbi_term": "767025 Ochlerotatus tahoensis",
+      "status": "species"
+    },
+    "Aedes thelcter": {
+      "ncbi_term": "1205944 Ochlerotatus thelcter",
+      "status": "species"
+    },
+    "Aedes thibaulti": {
+      "ncbi_term": "1205945 Ochlerotatus thibaulti",
+      "status": "species"
+    },
+    "Aedes togoi": {
+      "ncbi_term": "55967 Aedes togoi",
+      "status": "species"
+    },
+    "Aedes tormentor": {
+      "ncbi_term": "1379453 Ochlerotatus tormentor",
+      "status": "species"
+    },
+    "Aedes triseriatus": {
+      "ncbi_term": "7162 Ochlerotatus triseriatus",
+      "status": "species"
+    },
+    "Aedes trivittatus": {
+      "ncbi_term": "228918 Ochlerotatus trivittatus",
+      "status": "species"
+    },
+    "Aedes ventrovittis": {
+      "ncbi_term": "1205948 Ochlerotatus ventrovittis",
+      "status": "species"
+    },
+    "Aedes vexans": {
+      "ncbi_term": "7163 Aedes vexans",
+      "status": "species"
+    },
+    "Aedes washinoi": {
+      "ncbi_term": "3014956 Ochlerotatus washinoi",
+      "status": "species"
+    },
+    "Aedes zoosophus": {
+      "ncbi_term": "1206036 Ochlerotatus zoosophus",
+      "status": "species"
+    },
+    "Anopheles": {
+      "ncbi_term": "7164 Anopheles",
+      "status": "species"
+    },
+    "Anopheles albopictus": {
+      "ncbi_term": "32644 unidentified",
+      "status": "source_typo",
+      "likely_species": "Aedes albopictus",
+      "likely_ncbi_term": "7160 Aedes albopictus",
+      "note": "probable genus typo for Aedes albopictus"
+    },
+    "Anopheles atropos": {
+      "ncbi_term": "190376 Anopheles atropos",
+      "status": "species"
+    },
+    "Anopheles barberi": {
+      "ncbi_term": "2918032 Anopheles barberi",
+      "status": "species"
+    },
+    "Anopheles bradleyi": {
+      "ncbi_term": "49917 Anopheles bradleyi",
+      "status": "species"
+    },
+    "Anopheles crucians": {
+      "ncbi_term": "869064 Anopheles crucians",
+      "status": "species"
+    },
+    "Anopheles earlei": {
+      "ncbi_term": "49918 Anopheles earlei",
+      "status": "species"
+    },
+    "Anopheles franciscanus": {
+      "ncbi_term": "2785382 Anopheles franciscanus",
+      "status": "species"
+    },
+    "Anopheles freeborni": {
+      "ncbi_term": "7170 Anopheles freeborni",
+      "status": "species"
+    },
+    "Anopheles georgianus": {
+      "ncbi_term": "7164 Anopheles",
+      "status": "genus_fallback_not_in_ncbi"
+    },
+    "Anopheles hermsi": {
+      "ncbi_term": "7171 Anopheles hermsi",
+      "status": "species"
+    },
+    "Anopheles perplexens": {
+      "ncbi_term": "3898085 Anopheles perplexens",
+      "status": "species"
+    },
+    "Anopheles perturbans": {
+      "ncbi_term": "32644 unidentified",
+      "status": "source_typo",
+      "likely_species": "Coquillettidia perturbans",
+      "likely_ncbi_term": "329111 Coquillettidia perturbans",
+      "note": "probable genus typo for Coquillettidia perturbans"
+    },
+    "Anopheles punctipennis": {
+      "ncbi_term": "102899 Anopheles punctipennis",
+      "status": "species"
+    },
+    "Anopheles quadrimaculatus": {
+      "ncbi_term": "7166 Anopheles quadrimaculatus",
+      "status": "species"
+    },
+    "Anopheles sp.": {
+      "ncbi_term": "38782 Anopheles sp.",
+      "status": "species"
+    },
+    "Anopheles spp.": {
+      "ncbi_term": "7164 Anopheles",
+      "status": "genus_level"
+    },
+    "Anopheles vexans": {
+      "ncbi_term": "32644 unidentified",
+      "status": "source_typo",
+      "likely_species": "Aedes vexans",
+      "likely_ncbi_term": "7163 Aedes vexans",
+      "note": "probable genus typo for Aedes vexans"
+    },
+    "Anopheles walkeri": {
+      "ncbi_term": "49923 Anopheles walkeri",
+      "status": "species"
+    },
+    "BLANK": {
+      "ncbi_term": "32644 unidentified",
+      "status": "unidentified"
+    },
+    "Coquillettidia perturbans": {
+      "ncbi_term": "329111 Coquillettidia perturbans",
+      "status": "species"
+    },
+    "Coquillettidia sp.": {
+      "ncbi_term": "2989696 Coquillettidia sp.",
+      "status": "species"
+    },
+    "Coquillettidia spp.": {
+      "ncbi_term": "329110 Coquillettidia",
+      "status": "genus_level"
+    },
+    "Culex": {
+      "ncbi_term": "7174 Culex",
+      "status": "species"
+    },
+    "Culex Sp.": {
+      "ncbi_term": "2912049 Culex sp.",
+      "status": "species"
+    },
+    "Culex coronator": {
+      "ncbi_term": "526217 Culex coronator",
+      "status": "species"
+    },
+    "Culex declarator": {
+      "ncbi_term": "707281 Culex declarator",
+      "status": "species"
+    },
+    "Culex erraticus": {
+      "ncbi_term": "42427 Culex erraticus",
+      "status": "species"
+    },
+    "Culex erythrothorax": {
+      "ncbi_term": "42428 Culex erythrothorax",
+      "status": "species"
+    },
+    "Culex iolambdis": {
+      "ncbi_term": "1085689 Culex iolambdis",
+      "status": "species"
+    },
+    "Culex nigripalpus": {
+      "ncbi_term": "42429 Culex nigripalpus",
+      "status": "species"
+    },
+    "Culex peccator": {
+      "ncbi_term": "1085691 Culex peccator",
+      "status": "species"
+    },
+    "Culex pilosus": {
+      "ncbi_term": "42430 Culex pilosus",
+      "status": "species"
+    },
+    "Culex pipiens": {
+      "ncbi_term": "7175 Culex pipiens",
+      "status": "species"
+    },
+    "Culex punctipennis": {
+      "ncbi_term": "102899 Anopheles punctipennis",
+      "status": "species"
+    },
+    "Culex quadrimaculatus": {
+      "ncbi_term": "32644 unidentified",
+      "status": "source_typo",
+      "likely_species": "Anopheles quadrimaculatus",
+      "likely_ncbi_term": "7166 Anopheles quadrimaculatus",
+      "note": "probable genus typo for Anopheles quadrimaculatus"
+    },
+    "Culex quinquefasciatus": {
+      "ncbi_term": "7176 Culex quinquefasciatus",
+      "status": "species"
+    },
+    "Culex restuans": {
+      "ncbi_term": "38742 Culex restuans",
+      "status": "species"
+    },
+    "Culex salinarius": {
+      "ncbi_term": "38743 Culex salinarius",
+      "status": "species"
+    },
+    "Culex sp.": {
+      "ncbi_term": "2912049 Culex sp.",
+      "status": "species"
+    },
+    "Culex spp.": {
+      "ncbi_term": "7174 Culex",
+      "status": "genus_level"
+    },
+    "Culex stigmatosoma": {
+      "ncbi_term": "1481111 Culex stigmatosoma",
+      "status": "species"
+    },
+    "Culex tarsalis": {
+      "ncbi_term": "7177 Culex tarsalis",
+      "status": "species"
+    },
+    "Culex territans": {
+      "ncbi_term": "42431 Culex territans",
+      "status": "species"
+    },
+    "Culex thriambus": {
+      "ncbi_term": "871895 Culex thriambus",
+      "status": "species"
+    },
+    "Culicidae": {
+      "ncbi_term": "7157 Culicidae",
+      "status": "family"
+    },
+    "Culiseta columbiae": {
+      "ncbi_term": "32644 unidentified",
+      "status": "source_typo",
+      "likely_species": "Psorophora columbiae",
+      "likely_ncbi_term": "869070 Psorophora columbiae",
+      "note": "probable genus typo for Psorophora columbiae"
+    },
+    "Culiseta impatiens": {
+      "ncbi_term": "174826 Culiseta impatiens",
+      "status": "species"
+    },
+    "Culiseta incidens": {
+      "ncbi_term": "1582038 Culiseta incidens",
+      "status": "species"
+    },
+    "Culiseta inornata": {
+      "ncbi_term": "704160 Culiseta inornata",
+      "status": "species"
+    },
+    "Culiseta melanura": {
+      "ncbi_term": "329109 Culiseta melanura",
+      "status": "species"
+    },
+    "Culiseta minnesotae": {
+      "ncbi_term": "329108 Culiseta minnesotae",
+      "status": "species"
+    },
+    "Culiseta morsitans": {
+      "ncbi_term": "329107 Culiseta morsitans",
+      "status": "species"
+    },
+    "Culiseta particeps": {
+      "ncbi_term": "1206282 Culiseta particeps",
+      "status": "species"
+    },
+    "Culiseta pipiens": {
+      "ncbi_term": "32644 unidentified",
+      "status": "source_typo",
+      "likely_species": "Culex pipiens",
+      "likely_ncbi_term": "7175 Culex pipiens",
+      "note": "probable genus typo for Culex pipiens"
+    },
+    "Culiseta restuans": {
+      "ncbi_term": "32644 unidentified",
+      "status": "source_typo",
+      "likely_species": "Culex restuans",
+      "likely_ncbi_term": "38742 Culex restuans",
+      "note": "probable genus typo for Culex restuans"
+    },
+    "Culiseta sp.": {
+      "ncbi_term": "3025212 Culiseta sp.",
+      "status": "species"
+    },
+    "Culiseta spp.": {
+      "ncbi_term": "174825 Culiseta",
+      "status": "genus_level"
+    },
+    "Culiseta territans": {
+      "ncbi_term": "32644 unidentified",
+      "status": "source_typo",
+      "likely_species": "Culex territans",
+      "likely_ncbi_term": "42431 Culex territans",
+      "note": "probable genus typo for Culex territans"
+    },
+    "Deinocerites cancer": {
+      "ncbi_term": "53525 Deinocerites cancer",
+      "status": "species"
+    },
+    "Mansonia dyari": {
+      "ncbi_term": "2663023 Mansonia dyari",
+      "status": "species"
+    },
+    "Mansonia genus": {
+      "ncbi_term": "149459 Mansonia",
+      "status": "species"
+    },
+    "Mansonia spp.": {
+      "ncbi_term": "149459 Mansonia",
+      "status": "genus_level"
+    },
+    "Mansonia titillans": {
+      "ncbi_term": "869066 Mansonia titillans",
+      "status": "species"
+    },
+    "Orthopodomyia signifera": {
+      "ncbi_term": "665339 Orthopodomyia signifera",
+      "status": "species"
+    },
+    "Orthopodomyia spp.": {
+      "ncbi_term": "139053 Orthopodomyia",
+      "status": "genus_level"
+    },
+    "Psorophora ciliata": {
+      "ncbi_term": "329106 Psorophora ciliata",
+      "status": "species"
+    },
+    "Psorophora columbiae": {
+      "ncbi_term": "869070 Psorophora columbiae",
+      "status": "species"
+    },
+    "Psorophora cyanescens": {
+      "ncbi_term": "869072 Psorophora cyanescens",
+      "status": "species"
+    },
+    "Psorophora ferox": {
+      "ncbi_term": "7183 Psorophora ferox",
+      "status": "species"
+    },
+    "Psorophora horrida": {
+      "ncbi_term": "2067438 Psorophora horrida",
+      "status": "species"
+    },
+    "Psorophora howardii": {
+      "ncbi_term": "869073 Psorophora howardii",
+      "status": "species"
+    },
+    "Psorophora mathesoni": {
+      "ncbi_term": "3014950 Psorophora mathesoni",
+      "status": "species"
+    },
+    "Psorophora punctipennis": {
+      "ncbi_term": "32644 unidentified",
+      "status": "source_typo",
+      "likely_species": "Anopheles punctipennis",
+      "likely_ncbi_term": "102899 Anopheles punctipennis",
+      "note": "probable genus typo for Anopheles punctipennis"
+    },
+    "Psorophora signipennis": {
+      "ncbi_term": "1206015 Psorophora signipennis",
+      "status": "species"
+    },
+    "Psorophora sp.": {
+      "ncbi_term": "3122449 Psorophora sp.",
+      "status": "species"
+    },
+    "Psorophora spp.": {
+      "ncbi_term": "7182 Psorophora",
+      "status": "genus_level"
+    },
+    "Psorophora varipes": {
+      "ncbi_term": "2488823 Psorophora varipes",
+      "status": "species"
+    },
+    "Toxorhynchites rutilus": {
+      "ncbi_term": "53553 Toxorhynchites rutilus",
+      "status": "species"
+    },
+    "Unknown unknown": {
+      "ncbi_term": "32644 unidentified",
+      "status": "unidentified"
+    },
+    "Uranotaenia lowii": {
+      "ncbi_term": "190385 Uranotaenia lowii",
+      "status": "species"
+    },
+    "Uranotaenia sapphirina": {
+      "ncbi_term": "139056 Uranotaenia sapphirina",
+      "status": "species"
+    },
+    "Uranotaenia sp.": {
+      "ncbi_term": "2905922 Uranotaenia sp.",
+      "status": "species"
+    },
+    "Uranotaenia spp.": {
+      "ncbi_term": "139055 Uranotaenia",
+      "status": "genus_level"
+    },
+    "Uranotaenia varipes": {
+      "ncbi_term": "32644 unidentified",
+      "status": "source_typo",
+      "likely_species": "Psorophora varipes",
+      "likely_ncbi_term": "2488823 Psorophora varipes",
+      "note": "probable genus typo for Psorophora varipes"
+    },
+    "Wyeomyia mitchellii": {
+      "ncbi_term": "857316 Wyeomyia mitchellii",
+      "status": "species"
+    },
+    "Wyeomyia smithii": {
+      "ncbi_term": "174621 Wyeomyia smithii",
+      "status": "species"
+    },
+    "Wyeomyia sp.": {
+      "ncbi_term": "3676308 Wyeomyia sp.",
+      "status": "species"
+    },
+    "Wyeomyia spp.": {
+      "ncbi_term": "174620 Wyeomyia",
+      "status": "genus_level"
+    },
+    "Wyeomyia vanduzeei": {
+      "ncbi_term": "857315 Wyeomyia vanduzeei",
+      "status": "species"
+    },
+    "spp.": {
+      "ncbi_term": "32644 unidentified",
+      "status": "unidentified"
+    }
+  }
+}

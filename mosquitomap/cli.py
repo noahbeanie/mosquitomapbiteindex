@@ -112,6 +112,8 @@ def render_json(results: Sequence[HourResult]) -> str:
     return json.dumps([
         {
             "time": r.time.isoformat(), "index": round(r.index, 2), "category": r.category,
+            "index_lo": round(r.index_lo, 2) if r.index_lo is not None else None,
+            "index_hi": round(r.index_hi, 2) if r.index_hi is not None else None,
             "bite_pressure": r.bite_pressure,
             "contributions": r.contributions, "abundance": r.abundance, "factors": r.factors,
             "catch_per_trap_hour": r.catch,

@@ -5,39 +5,64 @@ mosquito-control-district records (florida_districts_test.py).
 """
 from __future__ import annotations
 
+import json
+from functools import lru_cache
+from pathlib import Path
+from typing import Dict, Optional
+
 # Aedes that breed in containers and tree holes; every other Aedes is floodwater.
 CONTAINER_AEDES = {
     "aegypti", "albopictus", "triseriatus", "hendersoni", "japonicus", "atropalpus",
     "sierrensis", "epactius", "togoi", "notoscriptus", "zoosophus",
 }
 STANDING_WATER_GENERA = {"Culex", "Anopheles", "Coquillettidia", "Mansonia", "Culiseta", "Uranotaenia"}
-# Aedes with one generation a year, hatching in snowmelt and spring pools. They are
-# part of the floodwater guild but are also reported separately.
+# Univoltine Aedes hatching in snowmelt and spring woodland pools. They are part of the
+# floodwater guild but are also reported separately. Multi-brood prairie rain-pool species
+# (campestris, spencerii, flavescens; docs/SPECIES.md) are intentionally excluded so they
+# classify as summer floodwater Aedes.
 SNOWMELT_AEDES = {
-    "abserratus", "aurifer", "campestris", "canadensis", "cataphylla", "churchillensis",
-    "communis", "decticus", "diantaeus", "euedes", "excrucians", "fitchii", "flavescens",
+    "abserratus", "aurifer", "canadensis", "cataphylla", "churchillensis",
+    "communis", "decticus", "diantaeus", "euedes", "excrucians", "fitchii",
     "grossbecki", "hexodontus", "impiger", "implicatus", "increpitus", "intrudens",
     "mercurator", "nevadensis", "nigripes", "pionips", "provocans", "pullatus", "punctor",
-    "rempeli", "riparius", "spencerii", "stimulans", "tahoensis", "ventrovittis",
+    "rempeli", "riparius", "stimulans", "tahoensis", "ventrovittis",
 }
 
 
 # Other names the same genera are recorded under. Ochlerotatus is an older name for
 # most floodwater Aedes; Melanoconion is a subgenus of Culex.
 GENUS_SYNONYMS = {"Ochlerotatus": "Aedes", "Melanoconion": "Culex"}
+NCBI_MAP_PATH = Path(__file__).resolve().parent / "data" / "ncbi_taxonomy_map.json"
 
 
 def plain_name(name: object) -> str:
-    """A name as recorded, with "genus Culex" read as "Culex" and old genus names as the current ones.
+    """A name as recorded, with "genus Culex" / "Mansonia genus" read cleanly and old genus names updated.
 
     Some VecDyn uploads give a mosquito identified only to genus as "genus Culex"
-    where others give "Culex spp."; unread, those went uncounted.
+    or "Mansonia genus" where others give "Culex spp."; unread, those went uncounted.
     """
     text = str(name).strip()
     if text.lower().startswith("genus "):
         text = text[6:].strip()
+    if text.lower().endswith(" genus"):
+        text = text[:-6].strip()
     genus, _, rest = text.partition(" ")
     return f"{GENUS_SYNONYMS.get(genus, genus)} {rest}".strip()
+
+
+@lru_cache(maxsize=1)
+def _ncbi_map() -> Dict[str, Dict[str, Optional[str]]]:
+    if not NCBI_MAP_PATH.exists():
+        return {}
+    return json.loads(NCBI_MAP_PATH.read_text()).get("taxa", {})
+
+
+def ncbi_term(name: object) -> Optional[str]:
+    """Official NCBI Taxonomy ``<tax_id> <scientific name>`` for a mosquito taxon, if mapped."""
+    raw = str(name).strip()
+    taxa = _ncbi_map()
+    hit = taxa.get(raw) or taxa.get(plain_name(raw))
+    return hit.get("ncbi_term") if hit else None
 
 
 def guild_of(name: object) -> str:

@@ -14,7 +14,7 @@ from dataclasses import dataclass
 from datetime import date
 from typing import Dict, List, Optional, Sequence
 
-from .guilds import FIELD_MORTALITY_PER_DAY, GUILDS, REFERENCE_TEMP_C, Guild
+from .guilds import CONTAINER_TIGER, FIELD_MORTALITY_PER_DAY, GUILDS, REFERENCE_TEMP_C, Guild
 
 MAX_DEVELOPMENT_DAYS = 120
 
@@ -140,7 +140,7 @@ def flood_pulses(water: Sequence[WaterState],
 
 def wet_habitat(guild: Guild, w: WaterState, hydrology: Hydrology = DEFAULT_HYDROLOGY) -> float:
     """Fraction of a continuous breeder's larval habitat holding water (0-1)."""
-    if guild.key == "container":
+    if guild.key in ("container", "container_tiger"):
         wet = w.container_mm / hydrology.container_capacity_mm
     else:
         wet = min(1.0, w.pond_mm / hydrology.pond_reference_mm)
@@ -180,29 +180,57 @@ def _day_length_hours(lat: float, day_of_year: int) -> float:
     return 24.0 / math.pi * math.acos(max(-1.0, min(1.0, x)))
 
 
-def tiger_diapause_gate(lat: float, day_of_year: int) -> float:
-    """Photoperiodic egg-diapause activity fraction (0-1) for temperate Aedes albopictus.
+def _civil_day_length_hours(lat: float, day_of_year: int) -> float:
+    """Hours between morning and evening civil twilight (solar depression -6 deg).
 
-    Follows the latitudinal critical-photoperiod cline (Lounibos et al. 2003; Urbanski et al.
-    2012): critical photoperiod rises from ~12.8 h at 30 N to ~13.4 h at 40 N, while tropical
-    populations below 25 N do not enter photoperiodic diapause.
+    Photoperiodic insects sense civil twilight rather than geometric sunrise/sunset,
+    aligning laboratory critical photoperiods (Urbanski et al. 2012; Mushegian et al. 2021)
+    with observed field diapause dates (Tran et al. 2013).
     """
-    lat_gate = min(1.0, max(0.0, (abs(lat) - 25.0) / 5.0))
-    if lat_gate <= 0.0:
+    decl = 0.409 * math.sin(2.0 * math.pi * day_of_year / 365.0 - 1.39)
+    lat_r = math.radians(lat)
+    denom = max(1e-6, math.cos(lat_r) * math.cos(decl))
+    x = (math.sin(math.radians(-6.0)) - math.sin(lat_r) * math.sin(decl)) / denom
+    return 24.0 / math.pi * math.acos(max(-1.0, min(1.0, x)))
+
+
+def tiger_diapause_gate(lat: float, day_of_year: int) -> float:
+    """Asymmetric photoperiodic egg-diapause activity fraction (0-1) for Aedes albopictus.
+
+    Separates spring diapause termination from autumn maternal induction:
+    - Tropical populations (|lat| <= 25 deg) do not enter photoperiodic diapause (1.0).
+    - Maximum diapause incidence increases with latitude from 0% at 25 deg to ~50% at
+      30 deg and 98% at >=35 deg (Lounibos et al. 2003; Urbanski et al. 2012).
+    - Autumn (shortening days after summer solstice): maternal egg diapause is induced
+      around the latitudinal critical photoperiod cline (11.2 + 0.055 * |lat| h in civil
+      twilight; Urbanski et al. 2012; Mushegian et al. 2021), hitting 50% around Sep 11-13
+      and 90% by late September at 40-44 N (Tran et al. 2013).
+    - Spring (lengthening days before summer solstice): overwintered eggs terminate
+      diapause once winter chilling completes and civil photoperiod crosses ~12.3 h
+      (early March at 40-44 N; Tran et al. 2013), rather than waiting for autumn's CPP.
+    """
+    alat = abs(lat)
+    max_diapause = 0.98 * min(1.0, max(0.0, (alat - 25.0) / 10.0))
+    if max_diapause <= 0.0:
         return 1.0
-    cpp = 11.2 + 0.055 * min(45.0, max(25.0, abs(lat)))
-    dl = _day_length_hours(lat, day_of_year)
+    hem_doy = day_of_year if lat >= 0.0 else ((day_of_year + 182 - 1) % 365) + 1
+    dl = _civil_day_length_hours(lat, day_of_year)
+    if hem_doy <= 172:
+        cpp = 12.3
+    else:
+        cpp = 11.2 + 0.055 * min(45.0, max(25.0, alat))
     active = 1.0 / (1.0 + math.exp(-3.0 * (dl - cpp)))
-    return (1.0 - 0.85 * lat_gate) + 0.85 * lat_gate * active
+    return (1.0 - max_diapause) + max_diapause * active
 
 
 def microclimate_temp(guild: Guild, tmean_c: float) -> float:
-    """Shaded urban microclimate refuge temperature for container Aedes in extreme heat.
+    """Shaded urban microclimate refuge temperature for container Aedes aegypti in extreme heat.
 
-    Backyard Aedes aegypti / Ae. albopictus rest in shaded patios, irrigated vegetation,
+    Peridomestic Aedes aegypti rest inside homes, shaded patios, irrigated vegetation,
     and storm drains that stay 3-6 C cooler than open-air 2 m airport stations during
     desert heatwaves. Buffering above 31 C prevents unphysical 95 %/day die-offs in
-    Phoenix and Las Vegas while leaving <= 31 C climates untouched.
+    Phoenix and Las Vegas while leaving <= 31 C climates untouched. Exophilic
+    Ae. albopictus (container_tiger) does not receive desert indoor buffering.
     """
     if guild.key != "container" or tmean_c <= 31.0:
         return tmean_c
@@ -225,10 +253,10 @@ def simulate_adults(guild: Guild, days: Sequence[DailyWeather], water: Sequence[
     life_fn = guild.lifespan
     ref_life = life_fn(REFERENCE_TEMP_C)
     strand_depth = hydrology.stranding_depth_mm
-    is_container = guild.key == "container"
-    use_diapause = is_container and diapause_lat is not None
+    is_aegypti = guild.key == "container"
+    use_diapause = guild.key in ("container", "container_tiger") and diapause_lat is not None
     for i, (d, w) in enumerate(zip(days, water)):
-        tmean = microclimate_temp(guild, d.tmean_c) if is_container else d.tmean_c
+        tmean = microclimate_temp(guild, d.tmean_c) if is_aegypti else d.tmean_c
         life = life_fn(tmean)
         mort = 3.0 if life <= 0.0 else min(3.0, FIELD_MORTALITY_PER_DAY * ref_life / life)
         adults *= exp(-mort)
@@ -276,7 +304,8 @@ def simulate_all(days: Sequence[DailyWeather], lat: float,
         g.key: simulate_adults(g, days, water, hydrology) for g in guilds}
     for g in guilds:
         if g.key == "container":
-            result["container_tiger"] = simulate_adults(g, days, water, hydrology, diapause_lat=lat)
+            result["container_tiger"] = simulate_adults(
+                CONTAINER_TIGER, days, water, hydrology, diapause_lat=lat)
             break
     result["pond_mm"] = [w.pond_mm for w in water]
     result["container_mm"] = [w.container_mm for w in water]

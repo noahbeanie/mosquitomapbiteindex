@@ -19,6 +19,31 @@ from mosquitomap.abundance import DailyWeather  # noqa: E402
 CACHE = HERE / "cache"
 TRAP_GUILDS = ("floodwater", "culex")  # CO2 light traps barely catch container Aedes
 
+# Official NEON Eco-Climatic Domains (D01-D20) for all 47 terrestrial NEON sites.
+# Used for leak-free spatial block cross-validation (Roberts et al. 2017, Ecography).
+NEON_DOMAIN: Dict[str, str] = {
+    "HARV": "D01", "BART": "D01",
+    "SCBI": "D02", "SERC": "D02", "BLAN": "D02",
+    "OSBS": "D03", "DSNY": "D03", "JERC": "D03",
+    "GUAN": "D04", "LAJA": "D04",
+    "UNDE": "D05", "STEI": "D05", "TREE": "D05",
+    "KONZ": "D06", "KONA": "D06", "UKFS": "D06",
+    "ORNL": "D07", "GRSM": "D07", "MLBS": "D07",
+    "TALL": "D08", "DELA": "D08", "LENO": "D08",
+    "WOOD": "D09", "DCFS": "D09", "NOGP": "D09",
+    "CPER": "D10", "STER": "D10",
+    "CLBJ": "D11", "OAES": "D11",
+    "YELL": "D12",
+    "NIWO": "D13", "RMNP": "D13", "MOAB": "D13",
+    "SRER": "D14", "JORN": "D14",
+    "ONAQ": "D15",
+    "WREF": "D16", "ABBY": "D16",
+    "SJER": "D17", "SOAP": "D17", "TEAK": "D17",
+    "TOOL": "D18", "BARR": "D18",
+    "BONA": "D19", "DEJU": "D19", "HEAL": "D19",
+    "PUUM": "D20",
+}
+
 
 class Site(NamedTuple):
     key: str

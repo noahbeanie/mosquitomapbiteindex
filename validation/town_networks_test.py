@@ -228,7 +228,7 @@ def network_frame(name: str, entries: List[Dict[str, str]], kept: Dict, wanted=h
     lat = centre(entries)[0]
     water = water_balance(days, lat)
     sim = simulate_all(days, lat, water=water)
-    climate = learned.climate_from_days(days)
+    climate = learned.climate_from_days(days, lat=lat)
     river = load_flow(name) if with_river else {}   # the river beside the town, where fetch_rivers.py found a gauge
     catch = learned.predict_catch(days, lat, climate, water, sim, first=0, river=river)
     builder = learned.FeatureBuilder(days, lat, climate, water, sim, learned.flow_ranks(river))
@@ -318,6 +318,15 @@ def main() -> None:
             report["scorecard"]["town networks / timing on unbaited light traps, median"] = [float(np.median(timing)), True]
 
     if "--quick" in sys.argv:   # parts A and B only, and the saved results are left alone
+        return
+    out = HERE / "results" / "town_networks_test.json"
+    if "--save-packaged" in sys.argv:   # save Parts A and B, preserving prior Part C if present
+        if out.exists():
+            prior = json.loads(out.read_text())
+            if prior.get("learned_from_towns"):
+                report["learned_from_towns"] = prior["learned_from_towns"]
+        out.write_text(json.dumps(report, indent=1) + "\n")
+        print(f"\nwrote {out.relative_to(HERE.parent)} (packaged Parts A & B)")
         return
     if len(frames) >= 3:
         neon = build_table().assign(town=0.0, weight=1.0)

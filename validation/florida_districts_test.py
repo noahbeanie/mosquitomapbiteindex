@@ -99,10 +99,11 @@ def model(city: str) -> Dict[str, Dict[date, float]]:
     lat = SITES[city][0]
     water = water_balance(days, lat)
     sim = simulate_all(days, lat, water=water)
-    catch = learned.predict_catch(days, lat, learned.climate_from_days(days), water, sim, first=0)
+    climate = learned.climate_from_days(days, lat=lat)
+    catch = learned.predict_catch(days, lat, climate, water, sim, first=0)
     out: Dict[str, Dict[date, float]] = {g: {} for g in GUILDS}
     out.update({"container chain": {}, "container chain, tiger": {}, "temperature alone": {}, "features": {}})
-    builder = learned.FeatureBuilder(days, lat, learned.climate_from_days(days), water, sim)
+    builder = learned.FeatureBuilder(days, lat, climate, water, sim)
     for i, d in enumerate(days):
         for g in GUILDS:
             if catch[g][i] is not None:

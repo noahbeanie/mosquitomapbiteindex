@@ -54,21 +54,31 @@ class RelativeTemperature(unittest.TestCase):
     def test_warmer_hours_raise_biting_and_colder_ones_lower_it_within_bounds(self):
         self.assertGreater(activity.relative_thermal(FLOODWATER, 26.0, 20.0), 1.0)
         self.assertLess(activity.relative_thermal(FLOODWATER, 14.0, 20.0), 1.0)
-        for hour_temp in (-10.0, 0.0, 10.0, 25.0, 40.0):
+        for hour_temp in (10.0, 15.0, 25.0, 35.0):
             for night_temp in (-5.0, 5.0, 15.0, 30.0):
                 value = activity.relative_thermal(CULEX, hour_temp, night_temp)
                 self.assertTrue(0.5 <= value <= 2.0, (hour_temp, night_temp, value))
+
+    def test_extreme_cold_and_lethal_heat_shut_down_biting(self):
+        for guild in (FLOODWATER, CULEX):
+            self.assertEqual(activity.relative_thermal(guild, -5.0, 20.0), 0.0)
+            self.assertEqual(activity.relative_thermal(guild, 0.0, 20.0), 0.0)
+            self.assertEqual(activity.relative_thermal(guild, 42.0, 25.0), 0.0)
+        self.assertEqual(activity.relative_thermal(FLOODWATER, 9.0, 20.0), 0.0)
+        self.assertTrue(0.0 < activity.relative_thermal(FLOODWATER, 10.5, 20.0) < 0.5)
 
     def test_a_cold_place_is_not_penalised_twice(self):
         # At 12 C the full curve would cut flood-mosquito biting by more than 90 %.
         self.assertLess(activity.thermal_factor(FLOODWATER, 12.0), 0.1)
         self.assertAlmostEqual(activity.relative_thermal(FLOODWATER, 12.0, 12.0), 1.0)
 
-    def test_snowmelt_mosquitoes_stay_flat_when_warm_and_shut_down_below_freezing_cold(self):
+    def test_snowmelt_mosquitoes_stay_flat_when_warm_and_shut_down_at_thermal_extremes(self):
         self.assertEqual(activity.relative_thermal(SNOWMELT, 12.0, 20.0), 1.0)
         self.assertEqual(activity.relative_thermal(SNOWMELT, 22.0, 12.0), 1.0)
         self.assertEqual(activity.relative_thermal(SNOWMELT, 3.0, 15.0), 0.0)
         self.assertTrue(0.1 < activity.relative_thermal(SNOWMELT, 7.0, 15.0) < 0.9)
+        self.assertTrue(0.1 < activity.relative_thermal(SNOWMELT, 37.0, 20.0) < 0.9)
+        self.assertEqual(activity.relative_thermal(SNOWMELT, 42.0, 20.0), 0.0)
 
 
 class DielPatterns(unittest.TestCase):
@@ -116,6 +126,7 @@ class DielPatterns(unittest.TestCase):
         self.assertLess(north.dusk[0], CULEX.diel.dusk[0] * 0.5)
         self.assertGreater(north.dusk[1], CULEX.diel.dusk[1] + 1.0)
         self.assertEqual(north.night, CULEX.diel.night)
+        self.assertEqual(activity.northern_diel_pattern(CULEX, -42.0), north)
 
     def test_arctic_midnight_sun_preserves_low_sun_activity_peak(self):
         # Utqiagvik (71.3 N, -156.8 W) on June 21: sun never sets, but solar midnight

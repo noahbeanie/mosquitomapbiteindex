@@ -11,6 +11,20 @@ not tried twice.
 
 ## 1. What was tested this round
 
+### Peer-review round (Stages 1–3B)
+
+| Candidate | Tested on | Result | Decision |
+|---|---|---|---|
+| Thermal smoothstep shutdown at Brière bounds (`relative_thermal`), overnight `compute_multi` parity, `calibrate_checkins.py` `hour_local` key, `climate_from_days(..., lat=)` | Unit tests (135 tests) & regression audits | Eliminated 0.50 floor artifact at −5 °C / 42 °C, fixed Southern Hemisphere diel symmetry and check-in calibration key bug | **Adopted** |
+| Official NEON Domain Spatial Block CV (`D01–D20`) | 46 NEON sites, 6,078 site-nights | Exposed 25 site pairs <150 km (18 crossing site-KFold); between-site ranking dropped 0.05–0.13 under strict domain holdout | **Adopted** on scorecard |
+| Poisson-deviance GBDT vs. 2-stage Hurdle GBDT (site-balanced + regularized) | 20-domain spatial CV + 14 unseen US town networks | Poisson degraded under 5-order-of-magnitude overdispersion (**Rejected**). 2-stage Hurdle GBDT cut unseen-town median level error **3.25 → 1.56 doublings**, improved NEON median site level error on floodwater/marsh/*Culex*, and lifted light-trap timing (+0.15 → +0.24 on refreshed weather) | **Adopted** (`abundance_trees.json`) |
+| Split-conformal prediction intervals (`index_lo`/`index_hi`) | Nested 20-domain LODO CV on 0–10 index | Half-width ±4.06 pts on active nights; empirical LODO coverage **81.7 %** (target 80 %); unseen-town median MAE 1.97 pts | **Adopted** |
+| Verbatim Mordecai 2017 Table A curves for `CONTAINER_TIGER` + asymmetric civil-twilight diapause + FIPS-keyed `container_range_updates.csv` | US latitudinal climate suite & unit tests | Fixed 62 % April spring suppression, 15 % winter floor, and radius spillover into adjacent counties | **Adopted** |
+| Move 3 prairie *Aedes* (`campestris`, `spencerii`, `flavescens`) to floodwater + NCBI Taxonomy crosswalk (`ncbi_taxonomy_map.json`) + curated US HBI table (`us_hbi_literature.json`) | 163 taxa across NEON + 22 VecDyn networks | 130 species TaxIDs, 17 genus/complex IDs, 12 VecDyn source typos flagged; 11 primary PubMed HBI records curated | **Adopted** |
+| Jev (`jev-1.14.0`) aerial-imagery feature discovery (106 USGS NAIP 1 m tiles) + surveyed relative elevation (HAND proxy) | 38 NEON high/low plot pairs, 5-fold NEON Domain CV, 14 unseen US towns LOTO CV | Within-site: elevation 84.2 %, Jev linear waterway 68.4 %, standing water 63.2 % vs. WorldCover 39.5 %. Domain CV: 0.421 → **0.609**. Unseen towns LOTO residual: **1.35 → 0.77** doublings median (mean 2.14 → 1.67) vs. MODIS greenness 1.04 | **Offline discovery verified** (next physical target: open DEM HAND + OpenET/irrigated contrast) |
+
+### Earlier rounds
+
 | Candidate | Tested on | Result | Decision |
 |---|---|---|---|
 | Split the standing-water guild into marsh mosquitoes and *Culex* | 46 NEON sites held out in turn; Chicago | Together they score what the lumped guild did (0.71 over the year, 0.71 ranking places) and better in the warm season (0.42 against 0.38). *Culex* alone ranks places at 0.83. Chicago's season: 0.44 to 0.57 | **Adopted** |
