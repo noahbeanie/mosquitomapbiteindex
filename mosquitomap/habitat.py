@@ -27,6 +27,13 @@ from typing import Dict, List, Optional
 
 DATA_PATH = Path(__file__).resolve().parent / "data" / "habitat_priors.json"
 GUILDS = ("floodwater", "snowmelt", "marsh", "culex")
+# Landlocked interior states where large freshwater lakes (e.g., Yellowstone Lake, Great Lakes)
+# should not be classified as coastal tidal salt marsh.
+INLAND_STATES = frozenset({
+    "AR", "AZ", "CO", "IA", "ID", "IL", "IN", "KS", "KY", "MI", "MN", "MO",
+    "MT", "ND", "NE", "NM", "NV", "OH", "OK", "PA", "SD", "TN", "UT", "VT",
+    "WI", "WV", "WY",
+})
 
 
 @lru_cache(maxsize=1)
@@ -127,3 +134,21 @@ def guild_multipliers(
         total_doub = min(3.0, wet_doub + g_oasis)
         out[g] = 2.0 ** total_doub if total_doub > 0.0 else 1.0
     return out
+
+
+def suggested_spot(
+    lat: float,
+    lon: float,
+    state: str = "",
+    habitat: Optional[Dict[str, float]] = None,
+) -> Optional[str]:
+    """Return a high-confidence UI microhabitat suggestion ('coastal' or 'wetland'), or None."""
+    prior = habitat if habitat is not None else lookup(lat, lon)
+    if not prior:
+        return None
+    st = (state or "").strip().upper()
+    if float(prior.get("tidal", 0.0)) >= 0.55 and st not in INLAND_STATES:
+        return "coastal"
+    if float(prior.get("wet", 0.0)) >= 0.55:
+        return "wetland"
+    return None

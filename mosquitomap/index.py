@@ -304,8 +304,9 @@ def compute(hours: Iterable[HourlyWeather], lat: float, lon: float,
             if pressure <= 0.0:
                 index_lo = index_hi = 0.0
             else:
-                index_lo = max(0.0, score - q80)
-                index_hi = min(10.0, score + q80)
+                half = learned.conformal_halfwidth("q80", score=score)
+                index_lo = max(0.0, score - half)
+                index_hi = min(10.0, score + half)
         usual = None
         if len(past) >= 365:
             tonight = about(night)
@@ -441,8 +442,9 @@ def compute_multi(hours: Iterable[HourlyWeather], lat: float, lon: float,
                 if pressure <= 0.0:
                     index_lo = index_hi = 0.0
                 else:
-                    index_lo = max(0.0, score - q80)
-                    index_hi = min(10.0, score + q80)
+                    half = learned.conformal_halfwidth("q80", score=score)
+                    index_lo = max(0.0, score - half)
+                    index_hi = min(10.0, score + half)
             usual = None
             past = past_by_s[s]
             min_past = 50 if use_precomputed_past else 365

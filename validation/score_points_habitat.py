@@ -168,6 +168,17 @@ def load_targets() -> List[Dict]:
         {"id": p["id"], "name": p.get("name", p["id"]), "state": p.get("state", ""), "lat": float(p["lat"]), "lon": float(p["lon"])}
         for p in pts
     ]
+    # Also include the 32 National Parks & outdoor destinations when exported
+    parks_path = HERE / "cache" / "parks_32.json"
+    if parks_path.exists():
+        seen = {t["id"] for t in targets}
+        for pk in json.loads(parks_path.read_text()):
+            if pk["id"] not in seen:
+                targets.append({
+                    "id": pk["id"], "name": pk["name"], "state": pk.get("state", ""),
+                    "lat": float(pk["lat"]), "lon": float(pk["lon"]),
+                })
+                seen.add(pk["id"])
     # Also ensure every built-in CLI city is covered within 5 km
     for slug, info in sorted(getattr(mm_cli, "CITIES", {}).items()):
         lat, lon = float(info[0]), float(info[1])

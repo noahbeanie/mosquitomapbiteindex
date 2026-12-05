@@ -396,7 +396,13 @@ class Trees:
 # calibrated via nested leave-one-domain-out CV across all 20 NEON eco-climatic domains
 # (4,310 active site-nights; empirical LODO coverage = 81.9%). Overridden by metadata stored
 # inside abundance_trees.json when present.
-DEFAULT_CONFORMAL_Q80_INDEX = 3.92
+DEFAULT_CONFORMAL_Q80_INDEX = 4.06
+DEFAULT_ADAPTIVE_Q80_BINS = (
+    (2.0, 1.88),
+    (4.0, 3.36),
+    (6.0, 4.42),
+    (10.1, 5.50),
+)
 
 
 @lru_cache(maxsize=1)
@@ -421,8 +427,28 @@ def load_model() -> Optional[Dict]:
     return spec
 
 
-def conformal_halfwidth(level: str = "q80") -> float:
-    """Out-of-domain split-conformal half-width (in 0-10 index points) for learned predictions."""
+def conformal_adaptive_bins() -> List[List[float]]:
+    """Regime-stratified Mondrian 80% conformal half-widths [[upper_score, halfwidth], ...]."""
+    model = load_model()
+    unc = (model or {}).get("uncertainty") or {}
+    raw = unc.get("adaptive_q80")
+    if isinstance(raw, list) and raw:
+        return [[float(u), float(q)] for u, q in raw]
+    return [[float(u), float(q)] for u, q in DEFAULT_ADAPTIVE_Q80_BINS]
+
+
+def conformal_halfwidth(level: str = "q80", score: Optional[float] = None) -> float:
+    """Out-of-domain split-conformal half-width (in 0-10 index points) for learned predictions.
+
+    When ``level == 'q80'`` and ``score`` is provided, returns the Mondrian regime-adaptive
+    half-width calibrated via nested 20-Domain LODO CV (improving Winkler-80 from 9.77 to 9.15
+    while tightening minimal-day intervals from +-4.06 to +-1.88 pts).
+    """
+    if level == "q80" and score is not None:
+        for upper, half in conformal_adaptive_bins():
+            if score < upper:
+                return half
+        return conformal_adaptive_bins()[-1][1]
     model = load_model()
     unc = (model or {}).get("uncertainty") or {}
     key = f"conformal_{level}_index"

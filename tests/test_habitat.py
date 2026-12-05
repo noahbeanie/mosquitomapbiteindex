@@ -58,6 +58,23 @@ class HabitatPriorsTest(unittest.TestCase):
         mults = habitat.guild_multipliers(33.448, -112.074, annual_precip_mm=200.0, habitat={})
         self.assertEqual(mults, {"floodwater": 1.0, "snowmelt": 1.0, "marsh": 1.0, "culex": 1.0})
 
+    def test_suggested_spot_respects_coastal_wetland_and_inland_lakes(self) -> None:
+        # Miami FL -> coastal; Everglades -> wetland; Yellowstone WY (inland lake) -> NOT coastal!
+        self.assertEqual(habitat.suggested_spot(25.774, -80.194, state="FL"), "coastal")
+        self.assertEqual(habitat.suggested_spot(25.286, -80.898, state="FL"), "wetland")
+        self.assertIsNone(habitat.suggested_spot(44.428, -110.588, state="WY"))
+
+    def test_adaptive_conformal_halfwidth_scales_by_regime(self) -> None:
+        from mosquitomap import learned
+        q_min = learned.conformal_halfwidth("q80", score=1.0)
+        q_low = learned.conformal_halfwidth("q80", score=3.0)
+        q_mod = learned.conformal_halfwidth("q80", score=5.0)
+        q_hi = learned.conformal_halfwidth("q80", score=7.5)
+        self.assertLess(q_min, q_low)
+        self.assertLess(q_low, q_mod)
+        self.assertLess(q_mod, q_hi)
+        self.assertEqual(learned.conformal_halfwidth("q80"), 4.06)
+
 
 if __name__ == "__main__":
     unittest.main()
