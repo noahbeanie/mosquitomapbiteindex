@@ -7,19 +7,27 @@
  "weeks": 14367,
  "scores": {
   "hand-built chain": {
-   "within_cell": 0.8874791688968688,
-   "warm_season": 0.3331813360475249,
-   "between_years": 0.37014652014652016,
-   "beyond_the_calendar": 0.16620439477354063,
-   "between_cells": 0.7049120234604105,
+   "within_cell": 0.8335348830444915,
+   "warm_season": 0.266371803825581,
+   "between_years": 0.2582417582417582,
+   "beyond_the_calendar": 0.17535789896775317,
+   "between_cells": 0.6337796667919406,
+   "cells_scored": 32
+  },
+  "packaged hybrid (held out)": {
+   "within_cell": 0.8865352104464057,
+   "warm_season": 0.47832194081778606,
+   "between_years": 0.6043956043956045,
+   "beyond_the_calendar": 0.25461420919314987,
+   "between_cells": 0.7130418873316258,
    "cells_scored": 32
   },
   "temperature alone": {
-   "within_cell": 0.853018208178824,
-   "warm_season": 0.3970289303631489,
-   "between_years": 0.22172827172827175,
-   "beyond_the_calendar": 0.11788136713289835,
-   "between_cells": 0.5692815249266862,
+   "within_cell": 0.855737567162891,
+   "warm_season": 0.42828513912479793,
+   "between_years": 0.4010989010989011,
+   "beyond_the_calendar": 0.18478844314811588,
+   "between_cells": 0.5815590910101912,
    "cells_scored": 32
   },
   "the calendar alone": {
@@ -31,25 +39,25 @@
    "cells_scored": 32
   },
   "learned, cells held out": {
-   "within_cell": 0.891494033250784,
-   "warm_season": 0.6424753419897015,
-   "between_years": 0.6767399267399268,
-   "beyond_the_calendar": 0.4996650923826161,
-   "between_cells": 0.8779325513196479,
+   "within_cell": 0.8951117907338026,
+   "warm_season": 0.693399413230885,
+   "between_years": 0.7028804528804529,
+   "beyond_the_calendar": 0.579470377866878,
+   "between_cells": 0.76106681650409,
    "cells_scored": 32
   }
  },
  "scorecard": {
   "Europe, timing over the year": [
-   0.8874791688968688,
+   0.8865352104464057,
    true
   ],
   "Europe, timing in the warm season": [
-   0.3331813360475249,
+   0.47832194081778606,
    true
   ],
   "Europe, ranking places": [
-   0.7049120234604105,
+   0.7130418873316258,
    true
   ]
  }

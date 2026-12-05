@@ -140,6 +140,102 @@
       "pct_human": 51.0,
       "notes": "51% human bloodmeals; corroborates high anthropophily from Vaidyanathan & Edman (1997) paired HLC/CO2 ratio (0.93).",
       "title": "Jamestown Canyon virus (Bunyavirales: Peribunyaviridae) vector ecology in a focus of human transmission in New Hampshire, USA."
+    },
+    {
+      "species": "Culex salinarius / Culex pipiens complex",
+      "ncbi_term": "7175 Culex pipiens",
+      "region": "Suburban Chicago, Illinois, USA (55 sites, 2018-2019)",
+      "pmid": "36593496",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36593496/",
+      "evidence_type": "paired_HLC_vs_CO2",
+      "n_hlc": 223,
+      "notes": "223 human-landing mosquitoes (46 Culex = 20.6%); 34/46 (73.9%) of human-biting Culex were Cx. salinarius despite Cx. pipiens dominating traps. Gravid/CO2 light traps caught >7.5x more Culex per effort than HLC. Independently validates BITE_WEIGHT_SPECIES separating Cx. salinarius (1.2) from Cx. pipiens/restuans (0.03).",
+      "title": "Human biting mosquitoes and implications for West Nile virus transmission."
+    },
+    {
+      "species": "Culex quinquefasciatus / Culex nigripalpus / Anopheles quadrimaculatus / Aedes albopictus / Aedes triseriatus",
+      "ncbi_term": "7176 Culex quinquefasciatus",
+      "region": "Florida, USA (outdoor screened enclosures, 24h matched pairs)",
+      "pmid": "21205394",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21205394/",
+      "evidence_type": "paired_HLC_vs_CO2_and_diel",
+      "notes": "CO2 CDC light trap capture efficiency relative to human landing (HL) was <=15% for An. quadrimaculatus, Cx. nigripalpus, Ae. albopictus, and Ae. triseriatus vs 43% for Cx. quinquefasciatus (~3x lower human-biting rate per trapped CO2 female for Cx. quinquefasciatus, matching genus ratio Culex=0.31 vs Anopheles=0.93 / Aedes=1.0). Nocturnal trap-to-HLC link strongest for An. quadrimaculatus and Cx. nigripalpus.",
+      "title": "Relationship between mosquito (Diptera: Culicidae) landing rates on a human subject and numbers captured using CO2-baited light traps."
+    },
+    {
+      "species": "Culex tarsalis / Culex pipiens complex",
+      "ncbi_term": "7177 Culex tarsalis",
+      "region": "California statewide, USA",
+      "pmid": "22897051",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22897051/",
+      "n_bloodmeals": 1487,
+      "pct_human": 0.2,
+      "notes": "1,487 COI-sequenced bloodmeals across California biomes: Cx. tarsalis 0.2% human (more non-human mammal diversity than Cx. pipiens), Cx. pipiens complex 0.4% human. Confirms predominantly ornithophilic baseline with tangential human spillover at high abundance.",
+      "title": "Spatial variation in host feeding patterns of Culex tarsalis and the Culex pipiens complex (Diptera: Culicidae) in California."
+    },
+    {
+      "species": "Anopheles quadrimaculatus / Anopheles punctipennis",
+      "ncbi_term": "7172 Anopheles quadrimaculatus",
+      "region": "Central New York and New Jersey, USA",
+      "pmid": "19941600",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19941600/",
+      "n_bloodmeals": 653,
+      "pct_mammal": 97.7,
+      "notes": "NY: An. quadrimaculatus (n=131) 97.7% mammal, An. punctipennis (n=107) 97.2% mammal. NJ: An. quadrimaculatus (n=288) 100% mammal (including 2 human), An. punctipennis (n=127) 96.0% mammal. White-tailed deer 85.8-97.7%; confirms strong mammalophily.",
+      "title": "Identification of bloodmeals in Anopheles quadrimaculatus and Anopheles punctipennis from eastern equine encephalitis virus foci in northeastern U.S.A."
+    },
+    {
+      "species": "Culiseta melanura / Culiseta morsitans / Anopheles quadrimaculatus / Anopheles punctipennis / Coquillettidia perturbans",
+      "ncbi_term": "7182 Culiseta melanura",
+      "region": "Addison & Rutland Counties, Vermont, USA (2012)",
+      "pmid": "26453283",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26453283/",
+      "n_bloodmeals": 574,
+      "pct_avian": 94.3,
+      "pct_mammal": 5.7,
+      "notes": "Cs. melanura (n=331): 94.3% avian, 5.7% mammal; Cs. morsitans (n=4): 100% avian (supports BITE_WEIGHT_SPECIES=0.02); Cx. pipiens s.l. (n=6): 100% avian; An. quadrimaculatus (n=164): 97.0% mammal; An. punctipennis (n=56): 92.8% mammal; Ae. vexans (n=9): 77.8% mammal; Cq. perturbans (n=4): 75.0% mammal.",
+      "title": "Insights into the recent emergence and expansion of eastern equine encephalitis virus in a new focus in the Northern New England USA."
+    },
+    {
+      "species": "Anopheles quadrimaculatus / Culex erraticus",
+      "ncbi_term": "7172 Anopheles quadrimaculatus",
+      "region": "Falls Lake basin, North Carolina, USA (1985-1986)",
+      "pmid": "8360893",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8360893/",
+      "n_bloodmeals": 1289,
+      "pct_mammal": 99.0,
+      "notes": "An. quadrimaculatus (n=941): 99% mammalian (deer, horses). Cx. erraticus (n=348): 49% mammalian, 31% avian, 20% reptile/amphibian (opportunistic).",
+      "title": "Bionomics of Anopheles quadrimaculatus and Culex erraticus (Diptera: Culicidae) in the Falls Lake basin, North Carolina: seasonal changes in abundance and gonotrophic status, and host-feeding patterns."
+    },
+    {
+      "species": "Aedes vexans / Culex salinarius / Culex pipiens",
+      "ncbi_term": "7165 Aedes vexans",
+      "region": "Delaware woodland and marsh habitats, USA (2001)",
+      "pmid": "15264622",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15264622/",
+      "evidence_type": "paired_HLC_vs_CO2_and_diel",
+      "notes": "Paired HLC vs CO2 light traps: Ae. vexans peaked after dusk (<22:00) and dawn (06:00-07:00); Cx. salinarius and Cx. pipiens peaked after dusk and predawn with extended feeding until midnight. Confirms northern crepuscular + nocturnal diel curves.",
+      "title": "Selected mosquito vectors of West Nile virus: comparison of their ecological dynamics in four woodland and marsh habitats in Delaware."
+    },
+    {
+      "species": "Culex tarsalis",
+      "ncbi_term": "7177 Culex tarsalis",
+      "region": "Maricopa County (Phoenix), Arizona, USA",
+      "pmid": "39213461",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39213461/",
+      "evidence_type": "hourly_diel",
+      "notes": "Hourly overnight dry-ice rotator traps: 50.2% of Cx. tarsalis host-seeking occurred pre-midnight (18:00-24:00) and 49.8% post-midnight (00:00-06:00). Confirms sustained overnight nocturnal plateau for Culex.",
+      "title": "Temperature and time of host-seeking activity impact the efficacy of chemical control interventions targeting the West Nile virus vector, Culex tarsalis."
+    },
+    {
+      "species": "Aedes taeniorhynchus / Aedes sollicitans / Culex salinarius",
+      "ncbi_term": "7162 Aedes taeniorhynchus",
+      "region": "Parris Island, South Carolina, USA (2001-2004)",
+      "pmid": "20836813",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20836813/",
+      "evidence_type": "hourly_diel",
+      "notes": "3-year CO2 suction traps around tidal salt marshes: Ae. taeniorhynchus (42.7%), Ae. sollicitans (26.3%), Cx. salinarius (15.6%) all peaked in the first two hours after sunset.",
+      "title": "Seasonal and diel patterns of biting midges (Ceratopogonidae) and mosquitoes (Culicidae) on the Parris Island Marine Corps Recruit Depot."
     }
   ]
 }

@@ -1,0 +1,583 @@
+{
+  "no_habitat": {
+    "all_median": 1.564,
+    "all_mean": 2.227,
+    "all_p90": 5.268,
+    "arid_median": 1.938,
+    "arid_mean": 3.203,
+    "humid_median": 1.531,
+    "humid_mean": 1.902,
+    "per_town": {
+      "Ada County (Boise), Idaho": {
+        "floodwater": -1.28,
+        "marsh": -0.37,
+        "culex": -0.57
+      },
+      "Collier County, Florida": {
+        "floodwater": -0.47,
+        "marsh": -0.98,
+        "culex": -1.03
+      },
+      "Columbus, Ohio": {
+        "floodwater": -0.48,
+        "marsh": 2.94,
+        "culex": 1.34
+      },
+      "Hernando County, Florida": {
+        "floodwater": 1.97,
+        "marsh": 2.71,
+        "culex": 4.0
+      },
+      "Las Vegas, Nevada": {
+        "floodwater": -1.25,
+        "marsh": 0.69,
+        "culex": -4.49
+      },
+      "Lee County, Florida": {
+        "floodwater": -1.53,
+        "marsh": -0.24,
+        "culex": -0.16
+      },
+      "Manatee County, Florida": {
+        "floodwater": -2.32,
+        "marsh": 0.62,
+        "culex": -1.42
+      },
+      "Maryland statewide": {
+        "floodwater": 1.87,
+        "snowmelt": 0.26,
+        "marsh": -1.6,
+        "culex": -0.14
+      },
+      "Norfolk County, Massachusetts": {
+        "floodwater": -2.17,
+        "snowmelt": 0.04,
+        "marsh": -3.26,
+        "culex": -5.56
+      },
+      "Orange County, Florida": {
+        "floodwater": 4.81,
+        "marsh": 3.28,
+        "culex": 4.87
+      },
+      "Riverside County, California": {
+        "marsh": -1.94,
+        "culex": -7.05
+      },
+      "Salt Lake City, Utah": {
+        "floodwater": -6.89,
+        "marsh": -4.11,
+        "culex": -6.6
+      },
+      "South Bend, Indiana": {
+        "floodwater": -2.09,
+        "snowmelt": 1.19,
+        "marsh": -0.78
+      },
+      "Suffolk, Virginia": {
+        "floodwater": -0.04,
+        "snowmelt": -5.44,
+        "marsh": -1.97,
+        "culex": -1.2
+      }
+    }
+  },
+  "packaged_lookup": {
+    "all_median": 1.564,
+    "all_mean": 2.113,
+    "all_p90": 5.268,
+    "arid_median": 1.938,
+    "arid_mean": 2.744,
+    "humid_median": 1.531,
+    "humid_mean": 1.902,
+    "per_town": {
+      "Ada County (Boise), Idaho": {
+        "floodwater": -0.32,
+        "marsh": -0.37,
+        "culex": 0.29
+      },
+      "Collier County, Florida": {
+        "floodwater": -0.47,
+        "marsh": -0.98,
+        "culex": -1.03
+      },
+      "Columbus, Ohio": {
+        "floodwater": -0.48,
+        "marsh": 2.94,
+        "culex": 1.34
+      },
+      "Hernando County, Florida": {
+        "floodwater": 1.97,
+        "marsh": 2.71,
+        "culex": 4.0
+      },
+      "Las Vegas, Nevada": {
+        "floodwater": 0.39,
+        "marsh": 0.69,
+        "culex": -3.3
+      },
+      "Lee County, Florida": {
+        "floodwater": -1.53,
+        "marsh": -0.24,
+        "culex": -0.16
+      },
+      "Manatee County, Florida": {
+        "floodwater": -2.32,
+        "marsh": 0.62,
+        "culex": -1.42
+      },
+      "Maryland statewide": {
+        "floodwater": 1.87,
+        "snowmelt": 0.26,
+        "marsh": -1.6,
+        "culex": -0.14
+      },
+      "Norfolk County, Massachusetts": {
+        "floodwater": -2.17,
+        "snowmelt": 0.04,
+        "marsh": -3.26,
+        "culex": -5.56
+      },
+      "Orange County, Florida": {
+        "floodwater": 4.81,
+        "marsh": 3.28,
+        "culex": 4.87
+      },
+      "Riverside County, California": {
+        "marsh": -1.94,
+        "culex": -6.76
+      },
+      "Salt Lake City, Utah": {
+        "floodwater": -6.14,
+        "marsh": -4.11,
+        "culex": -5.89
+      },
+      "South Bend, Indiana": {
+        "floodwater": -2.09,
+        "snowmelt": 1.19,
+        "marsh": -0.78
+      },
+      "Suffolk, Virginia": {
+        "floodwater": -0.04,
+        "snowmelt": -5.44,
+        "marsh": -1.97,
+        "culex": -1.2
+      }
+    }
+  },
+  "center_only": {
+    "all_median": 1.437,
+    "all_mean": 2.131,
+    "all_p90": 5.25,
+    "arid_median": 1.938,
+    "arid_mean": 2.674,
+    "humid_median": 1.342,
+    "humid_mean": 1.949,
+    "per_town": {
+      "Ada County (Boise), Idaho": {
+        "floodwater": -1.15,
+        "marsh": -0.37,
+        "culex": -0.46
+      },
+      "Collier County, Florida": {
+        "floodwater": -0.47,
+        "marsh": -0.98,
+        "culex": -1.03
+      },
+      "Columbus, Ohio": {
+        "floodwater": -0.48,
+        "marsh": 2.94,
+        "culex": 1.34
+      },
+      "Hernando County, Florida": {
+        "floodwater": 3.43,
+        "marsh": 4.21,
+        "culex": 5.4
+      },
+      "Las Vegas, Nevada": {
+        "floodwater": 0.49,
+        "marsh": 0.69,
+        "culex": -3.22
+      },
+      "Lee County, Florida": {
+        "floodwater": -1.53,
+        "marsh": -0.24,
+        "culex": -0.16
+      },
+      "Manatee County, Florida": {
+        "floodwater": -0.82,
+        "marsh": 2.12,
+        "culex": 0.02
+      },
+      "Maryland statewide": {
+        "floodwater": 1.87,
+        "snowmelt": 0.26,
+        "marsh": -1.6,
+        "culex": -0.14
+      },
+      "Norfolk County, Massachusetts": {
+        "floodwater": -2.17,
+        "snowmelt": 0.04,
+        "marsh": -3.26,
+        "culex": -5.56
+      },
+      "Orange County, Florida": {
+        "floodwater": 4.81,
+        "marsh": 3.28,
+        "culex": 4.87
+      },
+      "Riverside County, California": {
+        "marsh": -1.94,
+        "culex": -4.91
+      },
+      "Salt Lake City, Utah": {
+        "floodwater": -6.51,
+        "marsh": -3.41,
+        "culex": -6.26
+      },
+      "South Bend, Indiana": {
+        "floodwater": -2.09,
+        "snowmelt": 1.19,
+        "marsh": -0.78
+      },
+      "Suffolk, Virginia": {
+        "floodwater": 1.27,
+        "snowmelt": -5.44,
+        "marsh": -0.48,
+        "culex": 0.05
+      }
+    }
+  },
+  "mean": {
+    "all_median": 1.564,
+    "all_mean": 2.11,
+    "all_p90": 5.027,
+    "arid_median": 1.938,
+    "arid_mean": 2.724,
+    "humid_median": 1.531,
+    "humid_mean": 1.905,
+    "per_town": {
+      "Ada County (Boise), Idaho": {
+        "floodwater": -1.15,
+        "marsh": -0.37,
+        "culex": -0.46
+      },
+      "Collier County, Florida": {
+        "floodwater": -0.47,
+        "marsh": -0.98,
+        "culex": -1.03
+      },
+      "Columbus, Ohio": {
+        "floodwater": -0.48,
+        "marsh": 2.94,
+        "culex": 1.34
+      },
+      "Hernando County, Florida": {
+        "floodwater": 1.97,
+        "marsh": 2.71,
+        "culex": 4.0
+      },
+      "Las Vegas, Nevada": {
+        "floodwater": 0.03,
+        "marsh": 0.69,
+        "culex": -3.59
+      },
+      "Lee County, Florida": {
+        "floodwater": -1.53,
+        "marsh": -0.24,
+        "culex": -0.16
+      },
+      "Manatee County, Florida": {
+        "floodwater": -2.06,
+        "marsh": 1.24,
+        "culex": -1.17
+      },
+      "Maryland statewide": {
+        "floodwater": 1.87,
+        "snowmelt": 0.26,
+        "marsh": -1.6,
+        "culex": -0.14
+      },
+      "Norfolk County, Massachusetts": {
+        "floodwater": -2.17,
+        "snowmelt": 0.04,
+        "marsh": -3.26,
+        "culex": -5.56
+      },
+      "Orange County, Florida": {
+        "floodwater": 4.81,
+        "marsh": 3.28,
+        "culex": 4.87
+      },
+      "Riverside County, California": {
+        "marsh": -1.94,
+        "culex": -5.09
+      },
+      "Salt Lake City, Utah": {
+        "floodwater": -6.4,
+        "marsh": -4.11,
+        "culex": -6.13
+      },
+      "South Bend, Indiana": {
+        "floodwater": -2.09,
+        "snowmelt": 1.19,
+        "marsh": -0.78
+      },
+      "Suffolk, Virginia": {
+        "floodwater": -0.04,
+        "snowmelt": -5.44,
+        "marsh": -1.97,
+        "culex": -1.2
+      }
+    }
+  },
+  "p75": {
+    "all_median": 1.437,
+    "all_mean": 2.074,
+    "all_p90": 5.074,
+    "arid_median": 1.938,
+    "arid_mean": 2.475,
+    "humid_median": 1.342,
+    "humid_mean": 1.94,
+    "per_town": {
+      "Ada County (Boise), Idaho": {
+        "floodwater": -1.15,
+        "marsh": -0.37,
+        "culex": -0.46
+      },
+      "Collier County, Florida": {
+        "floodwater": -0.47,
+        "marsh": -0.98,
+        "culex": -1.03
+      },
+      "Columbus, Ohio": {
+        "floodwater": -0.48,
+        "marsh": 2.94,
+        "culex": 1.34
+      },
+      "Hernando County, Florida": {
+        "floodwater": 3.43,
+        "marsh": 4.21,
+        "culex": 5.4
+      },
+      "Las Vegas, Nevada": {
+        "floodwater": 1.18,
+        "marsh": 0.69,
+        "culex": -2.62
+      },
+      "Lee County, Florida": {
+        "floodwater": -1.53,
+        "marsh": -0.24,
+        "culex": -0.16
+      },
+      "Manatee County, Florida": {
+        "floodwater": -0.82,
+        "marsh": 2.12,
+        "culex": 0.02
+      },
+      "Maryland statewide": {
+        "floodwater": 1.87,
+        "snowmelt": 0.26,
+        "marsh": -1.6,
+        "culex": -0.14
+      },
+      "Norfolk County, Massachusetts": {
+        "floodwater": -2.12,
+        "snowmelt": 0.04,
+        "marsh": -3.15,
+        "culex": -5.52
+      },
+      "Orange County, Florida": {
+        "floodwater": 4.81,
+        "marsh": 3.28,
+        "culex": 4.87
+      },
+      "Riverside County, California": {
+        "marsh": -1.94,
+        "culex": -4.91
+      },
+      "Salt Lake City, Utah": {
+        "floodwater": -5.35,
+        "marsh": -3.41,
+        "culex": -5.14
+      },
+      "South Bend, Indiana": {
+        "floodwater": -2.09,
+        "snowmelt": 1.19,
+        "marsh": -0.78
+      },
+      "Suffolk, Virginia": {
+        "floodwater": 0.84,
+        "snowmelt": -5.44,
+        "marsh": -0.48,
+        "culex": -0.37
+      }
+    }
+  },
+  "ring_oasis_only": {
+    "all_median": 1.437,
+    "all_mean": 2.081,
+    "all_p90": 5.074,
+    "arid_median": 1.938,
+    "arid_mean": 2.475,
+    "humid_median": 1.342,
+    "humid_mean": 1.949,
+    "per_town": {
+      "Ada County (Boise), Idaho": {
+        "floodwater": -1.15,
+        "marsh": -0.37,
+        "culex": -0.46
+      },
+      "Collier County, Florida": {
+        "floodwater": -0.47,
+        "marsh": -0.98,
+        "culex": -1.03
+      },
+      "Columbus, Ohio": {
+        "floodwater": -0.48,
+        "marsh": 2.94,
+        "culex": 1.34
+      },
+      "Hernando County, Florida": {
+        "floodwater": 3.43,
+        "marsh": 4.21,
+        "culex": 5.4
+      },
+      "Las Vegas, Nevada": {
+        "floodwater": 1.18,
+        "marsh": 0.69,
+        "culex": -2.62
+      },
+      "Lee County, Florida": {
+        "floodwater": -1.53,
+        "marsh": -0.24,
+        "culex": -0.16
+      },
+      "Manatee County, Florida": {
+        "floodwater": -0.82,
+        "marsh": 2.12,
+        "culex": 0.02
+      },
+      "Maryland statewide": {
+        "floodwater": 1.87,
+        "snowmelt": 0.26,
+        "marsh": -1.6,
+        "culex": -0.14
+      },
+      "Norfolk County, Massachusetts": {
+        "floodwater": -2.17,
+        "snowmelt": 0.04,
+        "marsh": -3.26,
+        "culex": -5.56
+      },
+      "Orange County, Florida": {
+        "floodwater": 4.81,
+        "marsh": 3.28,
+        "culex": 4.87
+      },
+      "Riverside County, California": {
+        "marsh": -1.94,
+        "culex": -4.91
+      },
+      "Salt Lake City, Utah": {
+        "floodwater": -5.35,
+        "marsh": -3.41,
+        "culex": -5.14
+      },
+      "South Bend, Indiana": {
+        "floodwater": -2.09,
+        "snowmelt": 1.19,
+        "marsh": -0.78
+      },
+      "Suffolk, Virginia": {
+        "floodwater": 1.27,
+        "snowmelt": -5.44,
+        "marsh": -0.48,
+        "culex": 0.05
+      }
+    }
+  },
+  "max": {
+    "all_median": 1.33,
+    "all_mean": 1.928,
+    "all_p90": 4.711,
+    "arid_median": 1.938,
+    "arid_mean": 2.222,
+    "humid_median": 1.275,
+    "humid_mean": 1.83,
+    "per_town": {
+      "Ada County (Boise), Idaho": {
+        "floodwater": -1.15,
+        "marsh": -0.37,
+        "culex": -0.46
+      },
+      "Collier County, Florida": {
+        "floodwater": 0.7,
+        "marsh": 0.52,
+        "culex": 0.09
+      },
+      "Columbus, Ohio": {
+        "floodwater": 0.05,
+        "marsh": 4.19,
+        "culex": 1.83
+      },
+      "Hernando County, Florida": {
+        "floodwater": 3.47,
+        "marsh": 4.21,
+        "culex": 5.5
+      },
+      "Las Vegas, Nevada": {
+        "floodwater": 1.18,
+        "marsh": 0.69,
+        "culex": -2.62
+      },
+      "Lee County, Florida": {
+        "floodwater": -1.39,
+        "marsh": 0.11,
+        "culex": -0.02
+      },
+      "Manatee County, Florida": {
+        "floodwater": -0.82,
+        "marsh": 2.12,
+        "culex": 0.08
+      },
+      "Maryland statewide": {
+        "floodwater": 1.87,
+        "snowmelt": 0.26,
+        "marsh": -1.6,
+        "culex": -0.14
+      },
+      "Norfolk County, Massachusetts": {
+        "floodwater": -0.87,
+        "snowmelt": 0.04,
+        "marsh": -1.77,
+        "culex": -4.48
+      },
+      "Orange County, Florida": {
+        "floodwater": 4.81,
+        "marsh": 3.28,
+        "culex": 4.87
+      },
+      "Riverside County, California": {
+        "marsh": -1.94,
+        "culex": -4.91
+      },
+      "Salt Lake City, Utah": {
+        "floodwater": -4.2,
+        "marsh": -2.92,
+        "culex": -4.0
+      },
+      "South Bend, Indiana": {
+        "floodwater": -2.09,
+        "snowmelt": 1.19,
+        "marsh": -0.78
+      },
+      "Suffolk, Virginia": {
+        "floodwater": 1.27,
+        "snowmelt": -5.44,
+        "marsh": -0.48,
+        "culex": 0.05
+      }
+    }
+  }
+}

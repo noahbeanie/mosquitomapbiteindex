@@ -314,6 +314,21 @@ class Integration(unittest.TestCase):
             self.assertAlmostEqual(a.index_lo, b.index_lo, places=9)
             self.assertAlmostEqual(a.index_hi, b.index_hi, places=9)
 
+    def test_container_hurdle_hybrid_loads_and_preserves_bounds(self):
+        self.assertIsNotNone(learned.load_container_model())
+        days = self.history
+        water = water_balance(days, LAT)
+        sim = simulate_all(days, LAT, water=water)
+        hyb = learned.predict_container_hybrid(days, LAT, water, sim, first=0)
+        self.assertEqual(len(hyb), len(days))
+        self.assertTrue(all(v >= 0.0 and v < 20.0 for v in hyb))
+        # Must stay zero whenever mechanistic container_tiger is zero
+        for s_val, h_val in zip(sim["container_tiger"], hyb):
+            if s_val <= 0.0:
+                self.assertEqual(h_val, 0.0)
+        # Warm summer days should produce positive hybrid abundance
+        self.assertGreater(hyb[-1], 0.0)
+
     def test_calibrated_conformal_intervals_present_when_learned_and_absent_in_fallback(self):
         learned_run = compute(self.hours, LAT, LON, history=self.history)
         fallback = compute(self.hours, LAT, LON)

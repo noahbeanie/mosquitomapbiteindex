@@ -67,20 +67,24 @@
  },
  "container": {
   "hand-built chain": {
-   "timing": 0.5895663433703598,
-   "beyond_the_calendar": 0.2137652434792648
+   "timing": 0.6585373123275505,
+   "beyond_the_calendar": 0.19843696922059623
   },
   "the same, tiger's temperature curve": {
-   "timing": 0.5835064186705048,
-   "beyond_the_calendar": 0.3120021144670866
+   "timing": 0.651418162385176,
+   "beyond_the_calendar": 0.47698871178329766
+  },
+  "packaged container hybrid": {
+   "timing": 0.7475484358584505,
+   "beyond_the_calendar": 0.48657832178748933
   },
   "temperature alone": {
-   "timing": 0.6707838200626488,
-   "beyond_the_calendar": -0.27145392098479576
+   "timing": 0.6408199227666156,
+   "beyond_the_calendar": -0.31479593785413457
   },
   "learned from European ovitraps": {
-   "timing": 0.5645262206113919,
-   "beyond_the_calendar": 0.31826933990289685
+   "timing": 0.5021302316328113,
+   "beyond_the_calendar": 0.06199501623499208
   },
   "nights": 89
  },
@@ -94,7 +98,7 @@
    false
   ],
   "St Augustine container Aedes / timing": [
-   0.5895663433703598,
+   0.7475484358584505,
    true
   ]
  }

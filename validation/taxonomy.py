@@ -113,7 +113,7 @@ BITE_WEIGHT_GENUS = {"Aedes": 1.0, "Psorophora": 1.0, "Coquillettidia": 0.93, "M
                      "Anopheles": 0.93, "Culex": 0.31, "Culiseta": 0.31, "Uranotaenia": 0.0}
 BITE_WEIGHT_SPECIES = {"Culex salinarius": 1.2, "Culex pipiens": 0.03, "Culex restuans": 0.03,
                        "Culex territans": 0.0, "Culex stigmatosoma": 0.02, "Culex peccator": 0.02,
-                       "Culiseta melanura": 0.02, "Culiseta inornata": 0.02}
+                       "Culiseta melanura": 0.02, "Culiseta morsitans": 0.02, "Culiseta inornata": 0.02}
 
 
 def bite_weight(name: object) -> float:

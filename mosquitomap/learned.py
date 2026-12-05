@@ -33,10 +33,11 @@ from pathlib import Path
 from typing import Dict, List, Optional, Sequence
 
 from . import activity
-from .abundance import DailyWeather, WaterState, hargreaves_et0
+from .abundance import DailyWeather, WaterState, hargreaves_et0, tiger_diapause_gate
 from .guilds import CULEX, FLOODWATER, MARSH, SNOWMELT
 
 MODEL_PATH = Path(__file__).resolve().parent / "data" / "abundance_trees.json"
+CONTAINER_MODEL_PATH = Path(__file__).resolve().parent / "data" / "container_trees.json"
 # Catch (females per trap-hour) that counts as relative abundance 1.0. One value for
 # every guild, because the learned catch is already in bites and de-biased via out-of-fold
 # Duan smearing (train_abundance.py): before training, each species in a trap is weighted
@@ -560,4 +561,110 @@ def predict_catch(days: Sequence[DailyWeather], lat: float, climate: Climate,
             else:
                 raw = exp(total / n) - floor
                 out[gk][d] = sm * raw if raw > 0.0 else 0.0
+    return out
+
+
+@lru_cache(maxsize=1)
+def load_container_model() -> Optional[Dict]:
+    """Load the packaged latitude-invariant Hurdle Container Aedes trees, or None if absent."""
+    if not CONTAINER_MODEL_PATH.exists():
+        return None
+    raw = json.loads(CONTAINER_MODEL_PATH.read_text(encoding="utf-8"))
+    return {
+        "egg_scale": float(raw["egg_scale"]),
+        "tree": Trees(raw["member"]),
+    }
+
+
+def predict_container_hybrid(
+    days: Sequence[DailyWeather],
+    lat: float,
+    water: Sequence[WaterState],
+    sim: Dict[str, List[float]],
+    first: int = 0,
+) -> List[float]:
+    """Hybrid mechanistic x latitude-invariant Hurdle GBDT abundance for container_tiger (Ae. albopictus).
+
+    Blends the European-trained latitude-invariant Hurdle GBDT (normalized to the mechanistic
+    warm-season amplitude via ``egg_scale``) geometrically 50/50 with ``sim['container_tiger']``.
+    Falls back seamlessly to ``sim['container_tiger']`` for days with <60 days of prior weather
+    or if ``container_trees.json`` is unavailable.
+    """
+    sim_tiger = sim.get("container_tiger", sim["container"])
+    sim_yellow = sim["container"]
+    out = list(sim_tiger)
+    model = load_container_model()
+    if model is None or len(days) < 60:
+        return out
+
+    tree: Trees = model["tree"]
+    egg_scale: float = model["egg_scale"]
+    feats = tuple(tree.features)
+    pred_fn = tree._compiled
+    clf_fn = tree._clf_compiled
+    if clf_fn is None:
+        return out
+
+    n = len(days)
+    tmean = [d.tmean_c for d in days]
+    tmin = [d.tmin_c for d in days]
+    doy_arr = [d.day.timetuple().tm_yday for d in days]
+    dl = {doy: day_length(lat, doy) for doy in range(-14, 368)}
+    temp_c = FeatureBuilder._cumulative(tmean)
+    rain_c = FeatureBuilder._cumulative([d.precip_mm for d in days])
+    et0_c = FeatureBuilder._cumulative([
+        d.et0_mm if d.et0_mm is not None else hargreaves_et0(d.day, lat, d.tmean_c, d.tmin_c, d.tmax_c)
+        for d in days
+    ])
+    wet_c = FeatureBuilder._cumulative([1.0 if d.precip_mm >= 1.0 else 0.0 for d in days])
+    since_soak = [0] * n
+    soak = 400
+    for k, d in enumerate(days):
+        soak = 0 if d.precip_mm >= 5.0 else soak + 1
+        since_soak[k] = min(soak, 120)
+
+    exp = math.exp
+    sqrt = math.sqrt
+    rnd = round
+    start_i = max(first, 59)
+    for d in range(start_i, n):
+        st = sim_tiger[d]
+        if st <= 0.0:
+            out[d] = 0.0
+            continue
+        nxt = d + 1 if d + 1 < n else n - 1
+        d1 = d + 1
+        doy_n = doy_arr[nxt]
+        doy_d = doy_arr[d]
+        t_night = 0.5 * (tmean[d] + tmin[nxt])
+        et0_28 = et0_c[d1] - et0_c[d1 - 28]
+        p_28 = rain_c[d1] - rain_c[d1 - 28]
+        t_d1 = temp_c[d1]
+        r_d1 = rain_c[d1]
+        row = {
+            "t_night": rnd(t_night, 6),
+            "t_3": rnd((t_d1 - temp_c[d1 - 3]) / 3, 6),
+            "t_7": rnd((t_d1 - temp_c[d1 - 7]) / 7, 6),
+            "t_14": rnd((t_d1 - temp_c[d1 - 14]) / 14, 6),
+            "t_30": rnd((t_d1 - temp_c[d1 - 30]) / 30, 6),
+            "t_60": rnd((t_d1 - temp_c[d1 - 60]) / 60, 6),
+            "p_3": rnd(r_d1 - rain_c[d1 - 3], 6),
+            "p_7": rnd(r_d1 - rain_c[d1 - 7], 6),
+            "p_14": rnd(r_d1 - rain_c[d1 - 14], 6),
+            "p_28": rnd(p_28, 6),
+            "p_56": rnd(r_d1 - rain_c[d1 - 56], 6),
+            "wet_days_28": rnd(wet_c[d1] - wet_c[d1 - 28], 6),
+            "since_5mm": since_soak[d],
+            "et0_28": rnd(et0_28, 6),
+            "balance_28": rnd(p_28 - et0_28, 6),
+            "day_length_change": rnd(dl[doy_n] - dl[doy_n - 14], 6),
+            "diapause_gate": rnd(tiger_diapause_gate(lat, doy_d), 6),
+            "tiger_thermal": rnd(activity.tiger_thermal(t_night), 6),
+            "sim_container": rnd(sim_yellow[d], 6),
+            "sim_container_tiger": rnd(st, 6),
+            "container_water": rnd(water[d].container_mm, 4),
+        }
+        vec = [row[name] for name in feats]
+        raw = _sigmoid(clf_fn(vec)) * exp(pred_fn(vec))
+        out[d] = sqrt(max(0.0, raw / egg_scale) * st)
     return out

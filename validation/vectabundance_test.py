@@ -72,10 +72,23 @@ def cell_table(cell: Dict, path: Path) -> List[Dict]:
             night = 0.5 * (days[i].tmean_c + days[min(i + 1, len(days) - 1)].tmin_c)
             chain.append(sim["container_tiger"][i] * activity.tiger_thermal(night))
             temperature.append(days[i].tmean_c)
-        features = builder.row(span[3]) if builder else None
+        mid = span[3]
+        features = builder.row(mid) if builder else None
+        hybrid_features = None
+        if features is not None:
+            from mosquitomap.abundance import tiger_diapause_gate
+            mid_night = 0.5 * (days[mid].tmean_c + days[min(mid + 1, len(days) - 1)].tmin_c)
+            hybrid_features = dict(features)
+            hybrid_features.update(
+                diapause_gate=round(tiger_diapause_gate(lat, days[mid].day.timetuple().tm_yday), 6),
+                tiger_thermal=round(activity.tiger_thermal(mid_night), 6),
+                sim_container=round(sim["container"][mid], 6),
+                sim_container_tiger=round(sim["container_tiger"][mid], 6),
+                container_water=round(water[mid].container_mm, 4),
+            )
         rows.append({"year": end.isocalendar()[0], "week": end.isocalendar()[1], "eggs": eggs,
                      "hand-built chain": float(np.mean(chain)), "temperature alone": float(np.mean(temperature)),
-                     "features": features})
+                     "features": features, "hybrid_features": hybrid_features})
     return rows
 
 
@@ -117,19 +130,37 @@ def cell_scores(rows: List[Dict], key: str) -> Dict[str, float]:
 
 
 def learned_held_out(cells: Dict[str, List[Dict]]) -> None:
-    """Adds a held-out tree prediction to every row that has features."""
-    from sklearn.ensemble import HistGradientBoostingRegressor
+    """Adds held-out tree predictions (legacy climate-included + packaged lat-invariant hurdle hybrid)."""
+    import math
+    from sklearn.ensemble import HistGradientBoostingClassifier, HistGradientBoostingRegressor
     from sklearn.model_selection import GroupKFold
 
-    from train_abundance import SETTINGS
+    from mosquitomap.abundance import tiger_diapause_gate
+    from phase3b_container_benchmark import LAT_INV_WITH_MECH
+    from train_abundance import HURDLE_SETTINGS, SETTINGS
+
     rows = [(key, r) for key, table in cells.items() for r in table if r["features"] is not None]
     x = np.array([[r["features"][n] for n in FEATURES] for _, r in rows])
-    y = np.log(np.array([r["eggs"] for _, r in rows]) + 1.0)
+    y_raw = np.array([r["eggs"] for _, r in rows])
+    y = np.log(y_raw + 1.0)
+    y_pos = (y_raw > 0.0).astype(int)
     groups = np.array([key for key, _ in rows])
     for train, test in GroupKFold(n_splits=5).split(x, groups=groups):
         model = HistGradientBoostingRegressor(**SETTINGS).fit(x[train], y[train])
         for i, value in zip(test, model.predict(x[test])):
             rows[i][1]["learned, cells held out"] = float(value)
+
+    # Strictly 5-fold cell-held-out CV of the packaged latitude-invariant Hurdle hybrid
+    x_h = np.array([[r["hybrid_features"][n] for n in LAT_INV_WITH_MECH] for _, r in rows])
+    for train, test in GroupKFold(n_splits=5).split(x_h, groups=groups):
+        clf = HistGradientBoostingClassifier(**HURDLE_SETTINGS).fit(x_h[train], y_pos[train])
+        tr_p = train[y_raw[train] > 0.0]
+        reg = HistGradientBoostingRegressor(**HURDLE_SETTINGS).fit(x_h[tr_p], np.log(y_raw[tr_p]))
+        preds = clf.predict_proba(x_h[test])[:, 1] * np.exp(reg.predict(x_h[test]))
+        for i, val in zip(test, preds):
+            hf = rows[i][1]["hybrid_features"]
+            hyb_ab = math.sqrt(max(0.0, float(val)) * max(0.0, hf["sim_container_tiger"]))
+            rows[i][1]["packaged hybrid (held out)"] = float(hyb_ab * hf["tiger_thermal"])
 
 
 def main() -> None:
@@ -147,7 +178,7 @@ def main() -> None:
     print(f"{len(tables)} cells ({', '.join(f'{n} {c}' for c, n in sorted(countries.items()))}), "
           f"{report['weeks']} weeks of ovitrap counts\n")
     print(f"{'':<26}{'within a cell':>14}{'warm season':>13}{'between years':>15}{'beyond calendar':>17}{'between cells':>15}")
-    for key in ("hand-built chain", "temperature alone", "the calendar alone", "learned, cells held out"):
+    for key in ("hand-built chain", "packaged hybrid (held out)", "temperature alone", "the calendar alone", "learned, cells held out"):
         per_cell = [cell_scores(rows, key) for rows in tables.values()]
 
         def median(name: str) -> float:
@@ -163,10 +194,10 @@ def main() -> None:
         report["scores"][key] = s
         print(f"{key:<26}{s['within_cell']:>+14.2f}{s['warm_season']:>+13.2f}{s['between_years']:>+15.2f}"
               f"{s['beyond_the_calendar']:>+17.2f}{s['between_cells']:>+15.2f}")
-    chain = report["scores"]["hand-built chain"]
-    report["scorecard"] = {"Europe, timing over the year": [chain["within_cell"], True],
-                           "Europe, timing in the warm season": [chain["warm_season"], True],
-                           "Europe, ranking places": [chain["between_cells"], True]}
+    pkg = report["scores"]["packaged hybrid (held out)"]
+    report["scorecard"] = {"Europe, timing over the year": [pkg["within_cell"], True],
+                           "Europe, timing in the warm season": [pkg["warm_season"], True],
+                           "Europe, ranking places": [pkg["between_cells"], True]}
     out = HERE / "results" / "vectabundance_test.json"
     out.write_text(json.dumps(report, indent=1) + "\n")
     print(f"\nwrote {out.relative_to(HERE.parent)}")

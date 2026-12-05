@@ -102,7 +102,9 @@ def model(city: str) -> Dict[str, Dict[date, float]]:
     climate = learned.climate_from_days(days, lat=lat)
     catch = learned.predict_catch(days, lat, climate, water, sim, first=0)
     out: Dict[str, Dict[date, float]] = {g: {} for g in GUILDS}
-    out.update({"container chain": {}, "container chain, tiger": {}, "temperature alone": {}, "features": {}})
+    out.update({"container chain": {}, "container chain, tiger": {}, "packaged container hybrid": {},
+                "temperature alone": {}, "features": {}})
+    hyb_tiger = learned.predict_container_hybrid(days, lat, water, sim, first=0)
     builder = learned.FeatureBuilder(days, lat, climate, water, sim)
     for i, d in enumerate(days):
         for g in GUILDS:
@@ -112,6 +114,7 @@ def model(city: str) -> Dict[str, Dict[date, float]]:
         out["container chain"][d.day] = sim["container"][i] * activity.thermal_factor(CONTAINER, night)
         # The same chain with the tiger mosquito's photoperiodic diapause and field thermal response.
         out["container chain, tiger"][d.day] = sim["container_tiger"][i] * activity.tiger_thermal(night)
+        out["packaged container hybrid"][d.day] = hyb_tiger[i] * activity.tiger_thermal(night)
         out["temperature alone"][d.day] = d.tmean_c
         out["features"][d.day] = builder.row(i)
     return out
@@ -147,41 +150,65 @@ def europe_model():
 
 
 def main() -> None:
-    report: Dict = {"districts": {}, "container": {}, "scorecard": {}}
+    container_only = "--container-only" in sys.argv
+    out = HERE / "results" / "florida_districts_test.json"
+    prior = json.loads(out.read_text()) if (container_only and out.exists()) else {}
+    report: Dict = {"districts": prior.get("districts", {}), "container": {}, "scorecard": dict(prior.get("scorecard", {}))}
     timing_scores, level_errors = [], []
-    for name, (pattern, city, need) in DISTRICTS.items():
-        observed, sites = nightly(pattern, need)
-        predicted = model(city)
-        nights = sorted(n for n in observed if all(n in predicted[g] for g in GUILDS))
-        block: Dict = {"nights": len(nights), "years": f"{nights[0].year}-{nights[-1].year}", "guilds": {}}
-        print(f"\n{name}: {len(nights)} nights with {MIN_TRAPS} or more CO2 traps, {block['years']}")
-        print(f"  {'':<12}{'per trap-night':>15}{'timing':>9}{'temperature alone':>19}{'beyond the calendar':>21}{'level, doublings':>18}")
-        for g in GUILDS:
-            obs = [observed[n][g] for n in nights]
-            pred = [predicted[g][n] for n in nights]
-            temp = [predicted["temperature alone"][n] for n in nights]
-            level = float(np.log2((np.mean(pred) * NIGHT_HOURS + 0.01) / (np.mean(obs) + 0.01)))
-            s = {"mean_per_trap_night": float(np.mean(obs)), "timing": spearman(obs, pred),
-                 "temperature_alone": spearman(obs, temp),
-                 "beyond_the_calendar": beyond_calendar(nights, obs, pred),
-                 "level_doublings": level}
-            block["guilds"][g] = s
-            if s["mean_per_trap_night"] >= 1.0:   # too few to score otherwise
-                timing_scores.append(s["timing"])
-                level_errors.append(abs(level))
-            print(f"  {g:<12}{s['mean_per_trap_night']:>15.1f}{s['timing']:>+9.2f}{s['temperature_alone']:>+19.2f}"
-                  f"{s['beyond_the_calendar']:>+21.2f}{level:>+18.1f}")
-        means = np.array([sum(v[g] for g in GUILDS) for v in sites.values()])
-        if len(means) >= 5:
-            low, high = np.percentile(means, [10, 90])
-            block["between_traps"] = {"sites": len(means), "p10": float(low), "p90": float(high)}
-            print(f"  {len(means)} trap sites: {low:.0f} a night at the 10th percentile site, {high:.0f} at the 90th "
-                  f"({high / max(low, 0.01):.0f} times)")
-        report["districts"][name] = block
+    if not container_only:
+        for name, (pattern, city, need) in DISTRICTS.items():
+            observed, sites = nightly(pattern, need)
+            predicted = model(city)
+            nights = sorted(n for n in observed if all(n in predicted[g] for g in GUILDS))
+            block: Dict = {"nights": len(nights), "years": f"{nights[0].year}-{nights[-1].year}", "guilds": {}}
+            print(f"\n{name}: {len(nights)} nights with {MIN_TRAPS} or more CO2 traps, {block['years']}")
+            print(f"  {'':<12}{'per trap-night':>15}{'timing':>9}{'temperature alone':>19}{'beyond the calendar':>21}{'level, doublings':>18}")
+            for g in GUILDS:
+                obs = [observed[n][g] for n in nights]
+                pred = [predicted[g][n] for n in nights]
+                temp = [predicted["temperature alone"][n] for n in nights]
+                level = float(np.log2((np.mean(pred) * NIGHT_HOURS + 0.01) / (np.mean(obs) + 0.01)))
+                s = {"mean_per_trap_night": float(np.mean(obs)), "timing": spearman(obs, pred),
+                     "temperature_alone": spearman(obs, temp),
+                     "beyond_the_calendar": beyond_calendar(nights, obs, pred),
+                     "level_doublings": level}
+                block["guilds"][g] = s
+                if s["mean_per_trap_night"] >= 1.0:   # too few to score otherwise
+                    timing_scores.append(s["timing"])
+                    level_errors.append(abs(level))
+                print(f"  {g:<12}{s['mean_per_trap_night']:>15.1f}{s['timing']:>+9.2f}{s['temperature_alone']:>+19.2f}"
+                      f"{s['beyond_the_calendar']:>+21.2f}{level:>+18.1f}")
+            means = np.array([sum(v[g] for g in GUILDS) for v in sites.values()])
+            if len(means) >= 5:
+                low, high = np.percentile(means, [10, 90])
+                block["between_traps"] = {"sites": len(means), "p10": float(low), "p90": float(high)}
+                print(f"  {len(means)} trap sites: {low:.0f} a night at the 10th percentile site, {high:.0f} at the 90th "
+                      f"({high / max(low, 0.01):.0f} times)")
+            report["districts"][name] = block
 
     name, pattern, city = CONTAINER_SERIES
     observed, _ = nightly(pattern, "BG")
-    predicted = model(city)
+    st_aug_p = HERE / "cache" / "florida_districts" / "daily_st_augustine.json"
+    if st_aug_p.exists() and container_only:
+        from mosquitomap import openmeteo as _om
+        days = _om.parse_daily(json.loads(st_aug_p.read_text()))
+        lat = 29.8947
+        water = water_balance(days, lat)
+        sim = simulate_all(days, lat, water=water)
+        climate = learned.climate_from_days(days, lat=lat)
+        hyb_tiger = learned.predict_container_hybrid(days, lat, water, sim, first=0)
+        builder = learned.FeatureBuilder(days, lat, climate, water, sim)
+        predicted = {"container chain": {}, "container chain, tiger": {}, "packaged container hybrid": {},
+                     "temperature alone": {}, "features": {}}
+        for i, d in enumerate(days):
+            night = 0.5 * (d.tmean_c + days[min(i + 1, len(days) - 1)].tmin_c)
+            predicted["container chain"][d.day] = sim["container"][i] * activity.thermal_factor(CONTAINER, night)
+            predicted["container chain, tiger"][d.day] = sim["container_tiger"][i] * activity.tiger_thermal(night)
+            predicted["packaged container hybrid"][d.day] = hyb_tiger[i] * activity.tiger_thermal(night)
+            predicted["temperature alone"][d.day] = d.tmean_c
+            predicted["features"][d.day] = builder.row(i)
+    else:
+        predicted = model(city)
     nights = sorted(n for n in observed if n in predicted["container chain"] and predicted["features"][n])
     obs = [observed[n]["container"] for n in nights]
     features, trees = europe_model()
@@ -191,6 +218,7 @@ def main() -> None:
     print(f"  {'':<34}{'timing':>9}{'beyond the calendar':>21}")
     for label, pred, log_pred in (("hand-built chain", [predicted["container chain"][n] for n in nights], True),
                                   ("the same, tiger's temperature curve", [predicted["container chain, tiger"][n] for n in nights], True),
+                                  ("packaged container hybrid", [predicted["packaged container hybrid"][n] for n in nights], True),
                                   ("temperature alone", [predicted["temperature alone"][n] for n in nights], False),
                                   ("learned from European ovitraps", europe, False)):
         s = {"timing": spearman(obs, pred), "beyond_the_calendar": beyond_calendar(nights, obs, pred, log_pred)}
@@ -198,12 +226,10 @@ def main() -> None:
         print(f"  {label:<34}{s['timing']:>+9.2f}{s['beyond_the_calendar']:>+21.2f}")
     report["container"]["nights"] = len(nights)
 
-    report["scorecard"] = {
-        "Florida districts / timing, median over guilds and districts": [float(np.median(timing_scores)), True],
-        "Florida districts / level error, doublings (median)": [float(np.median(level_errors)), False],
-        "St Augustine container Aedes / timing": [report["container"]["hand-built chain"]["timing"], True],
-    }
-    out = HERE / "results" / "florida_districts_test.json"
+    if not container_only:
+        report["scorecard"]["Florida districts / timing, median over guilds and districts"] = [float(np.median(timing_scores)), True]
+        report["scorecard"]["Florida districts / level error, doublings (median)"] = [float(np.median(level_errors)), False]
+    report["scorecard"]["St Augustine container Aedes / timing"] = [report["container"]["packaged container hybrid"]["timing"], True]
     out.write_text(json.dumps(report, indent=1) + "\n")
     print(f"\nwrote {out.relative_to(HERE.parent)}")
 

@@ -5,20 +5,10 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "mosquitomap"
 version = "0.1.0"
-description = "Weather- and hydrology-driven hourly mosquito biting-pressure index powering MosquitoMap.US"
+description = "Weather-driven hourly mosquito biting-pressure index"
 readme = "README.md"
-license = { text = "MIT" }
-authors = [
-  { name = "Sam Gordon" }
-]
 requires-python = ">=3.9"
 dependencies = []
-keywords = ["mosquito", "entomology", "weather", "forecasting", "ecology", "usgs", "neon"]
-
-[project.urls]
-Homepage = "https://mosquitomap.us"
-Repository = "https://github.com/noahbeanie/mosquitomapbiteindex"
-Validation = "https://mosquitomap.us/validation/"
 
 [project.optional-dependencies]
 validation = ["numpy"]

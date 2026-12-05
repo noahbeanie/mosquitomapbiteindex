@@ -1,9 +1,4 @@
-# MosquitoMap.US Forecasting Model
-
-[![Tests](https://github.com/noahbeanie/mosquitomapbiteindex/actions/workflows/tests.yml/badge.svg)](https://github.com/noahbeanie/mosquitomapbiteindex/actions/workflows/tests.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-
-**Live interactive US & Puerto Rico map:** [mosquitomap.us](https://mosquitomap.us) · **Public validation scorecard:** [mosquitomap.us/validation](https://mosquitomap.us/validation/) · **Live rankings:** [mosquitomap.us/rankings](https://mosquitomap.us/rankings/)
+# MosquitoMap.US
 
 An hourly 0–10 score for how badly mosquitoes will be biting at a given place,
 computed from ordinary weather data: temperature, wind, rain and snow. It is trained
@@ -88,11 +83,12 @@ model learned from 6,078 nights of trap catches at 46 US sites. Each species in 
 trap is first weighted by how readily it bites people, so the model learns biting
 mosquitoes, not just mosquitoes. It takes temperature and rain over the
 past three months, snow, day length and the local climate, and returns the catch a
-trap would take tonight. The fifth group, backyard day biters, is not caught by
-those traps and still comes from a hand-built chain: rain fills containers, larvae
-develop at a temperature-dependent rate, adults die at about 10 % a day. It is two
-species, the yellow fever mosquito and the Asian tiger mosquito, and a table of
-every county in the contiguous United States says which of them a place has, if
+trap would take tonight. The fifth group, backyard day biters (*Aedes aegypti* and
+the Asian tiger mosquito *Aedes albopictus*), uses a latitude-invariant two-stage
+Hurdle GBDT hybrid blended with a mechanistic container chain (`container_trees.json`),
+validated across 32 held-out European cells (warm-season 0.48, between-years 0.60) and
+zero-shot on St. Augustine, Florida BG-Sentinel traps (0.75 vs 0.64 temperature alone),
+with a table of every county in the contiguous United States saying which species a place has, if
 either.
 
 **Fraction biting now** is a product of:
@@ -230,39 +226,10 @@ mosquitomap/      the model (pure Python, no dependencies)
   openmeteo.py    weather adapter
   usgs.py         river flow from the nearest US stream gauge
 tests/            python -m unittest discover -s tests -t .
+web/              the site: a map, a search box and one place's day (web/README.md)
 validation/       training, fits and checks against trap data; scorecard.py sums it up
 docs/SCIENCE.md   the model, the evidence, the validation and the limitations
 docs/ROADMAP.md   scorecard and order of work
 docs/RESEARCH.md  open data found, what was tested, and the experiments planned
 docs/SPECIES.md   the species the traps catch, what times each, and where the groups do not fit
 ```
-
-## Installation & Testing
-
-The forecasting engine uses only the Python 3.9+ standard library:
-
-```bash
-git clone https://github.com/noahbeanie/mosquitomapbiteindex.git
-cd mosquitomapbiteindex
-pip install -e .
-python -m mosquitomap --city minneapolis
-```
-
-Run the unit test suite (133 tests):
-
-```bash
-python -m unittest discover -s tests -t .
-```
-
-To run the validation benchmarks against cached trap datasets:
-
-```bash
-pip install -e ".[validation]"
-python validation/scorecard.py
-```
-
-## Author & License
-
-Created and maintained by **Sam Gordon** ([LinkedIn](https://www.linkedin.com/in/samigordon/) · [MosquitoMap.US](https://mosquitomap.us)).
-
-Released under the [MIT License](LICENSE). Upstream public data credits: NOAA NWS (public domain), Open-Meteo (CC BY 4.0), USGS Water Services (public domain), NEON, municipal mosquito-control trap networks, and Monaghan et al. (2019, CC0).

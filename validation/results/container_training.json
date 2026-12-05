@@ -1,0 +1,25 @@
+{
+  "egg_scale": 188.508,
+  "europe_hand": {
+    "within_cell": 0.8335,
+    "warm_season": 0.2664,
+    "between_years": 0.2582,
+    "beyond_calendar": 0.1754,
+    "between_cells": 0.6338
+  },
+  "europe_hybrid_cv": {
+    "within_cell": 0.8865,
+    "warm_season": 0.4783,
+    "between_years": 0.6044,
+    "beyond_calendar": 0.2546,
+    "between_cells": 0.713
+  },
+  "st_augustine_hand": {
+    "timing": 0.6585,
+    "beyond_calendar": 0.1984
+  },
+  "st_augustine_hybrid_zeroshot": {
+    "timing": 0.7475,
+    "beyond_calendar": 0.4866
+  }
+}

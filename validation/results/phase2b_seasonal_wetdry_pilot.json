@@ -1,0 +1,323 @@
+{
+  "sites_scored": 40,
+  "correlations": {
+    "floodwater": {
+      "r_obs_perm": 0.601,
+      "r_obs_ephem": 0.412,
+      "r_obs_drought": 0.035,
+      "r_obs_static_wet": NaN,
+      "r_res_perm": 0.552,
+      "r_res_ephem": 0.5,
+      "r_res_static_wet": NaN
+    },
+    "snowmelt": {
+      "r_obs_perm": 0.384,
+      "r_obs_ephem": 0.273,
+      "r_obs_drought": 0.087,
+      "r_obs_static_wet": NaN,
+      "r_res_perm": 0.01,
+      "r_res_ephem": 0.017,
+      "r_res_static_wet": NaN
+    },
+    "marsh": {
+      "r_obs_perm": 0.597,
+      "r_obs_ephem": 0.344,
+      "r_obs_drought": 0.034,
+      "r_obs_static_wet": NaN,
+      "r_res_perm": 0.489,
+      "r_res_ephem": 0.406,
+      "r_res_static_wet": NaN
+    },
+    "culex": {
+      "r_obs_perm": 0.469,
+      "r_obs_ephem": 0.452,
+      "r_obs_drought": 0.122,
+      "r_obs_static_wet": NaN,
+      "r_res_perm": 0.626,
+      "r_res_ephem": 0.602,
+      "r_res_static_wet": NaN
+    }
+  },
+  "per_site": {
+    "ABBY": {
+      "permanent_wetland": 0.43,
+      "ephemeral_flood_drying": 0.3,
+      "summer_drought_stress": 0.33,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "BARR": {
+      "permanent_wetland": 0.84,
+      "ephemeral_flood_drying": 0.75,
+      "summer_drought_stress": 0.51,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "BART": {
+      "permanent_wetland": 0.31,
+      "ephemeral_flood_drying": 0.27,
+      "summer_drought_stress": 0.09,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "BLAN": {
+      "permanent_wetland": 0.52,
+      "ephemeral_flood_drying": 0.38,
+      "summer_drought_stress": 0.09,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "CLBJ": {
+      "permanent_wetland": 0.77,
+      "ephemeral_flood_drying": 0.52,
+      "summer_drought_stress": 0.73,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "CPER": {
+      "permanent_wetland": 0.29,
+      "ephemeral_flood_drying": 0.56,
+      "summer_drought_stress": 0.49,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "DCFS": {
+      "permanent_wetland": 0.94,
+      "ephemeral_flood_drying": 0.69,
+      "summer_drought_stress": 0.91,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "DELA": {
+      "permanent_wetland": 0.85,
+      "ephemeral_flood_drying": 0.69,
+      "summer_drought_stress": 0.17,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "DSNY": {
+      "permanent_wetland": 0.84,
+      "ephemeral_flood_drying": 0.69,
+      "summer_drought_stress": 0.35,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "GRSM": {
+      "permanent_wetland": 0.42,
+      "ephemeral_flood_drying": 0.51,
+      "summer_drought_stress": 0.09,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "GUAN": {
+      "permanent_wetland": 0.45,
+      "ephemeral_flood_drying": 0.44,
+      "summer_drought_stress": 0.1,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "HARV": {
+      "permanent_wetland": 0.53,
+      "ephemeral_flood_drying": 0.59,
+      "summer_drought_stress": 0.08,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "HEAL": {
+      "permanent_wetland": 0.61,
+      "ephemeral_flood_drying": 0.25,
+      "summer_drought_stress": 0.44,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "JERC": {
+      "permanent_wetland": 0.79,
+      "ephemeral_flood_drying": 0.6,
+      "summer_drought_stress": 0.27,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "JORN": {
+      "permanent_wetland": 0.19,
+      "ephemeral_flood_drying": 0.13,
+      "summer_drought_stress": 0.22,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "KONA": {
+      "permanent_wetland": 0.47,
+      "ephemeral_flood_drying": 0.61,
+      "summer_drought_stress": 0.83,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "KONZ": {
+      "permanent_wetland": 0.26,
+      "ephemeral_flood_drying": 0.42,
+      "summer_drought_stress": 0.94,
+      "regime": "stable_upland_forest_or_crop",
+      "static_3km_wet": -1.0
+    },
+    "LENO": {
+      "permanent_wetland": 0.79,
+      "ephemeral_flood_drying": 0.83,
+      "summer_drought_stress": 0.17,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "MLBS": {
+      "permanent_wetland": 0.53,
+      "ephemeral_flood_drying": 0.36,
+      "summer_drought_stress": 0.14,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "MOAB": {
+      "permanent_wetland": 0.46,
+      "ephemeral_flood_drying": 0.34,
+      "summer_drought_stress": 0.21,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "NIWO": {
+      "permanent_wetland": 0.5,
+      "ephemeral_flood_drying": 0.75,
+      "summer_drought_stress": 0.67,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "NOGP": {
+      "permanent_wetland": 0.77,
+      "ephemeral_flood_drying": 0.46,
+      "summer_drought_stress": 0.91,
+      "regime": "stable_upland_forest_or_crop",
+      "static_3km_wet": -1.0
+    },
+    "OAES": {
+      "permanent_wetland": 0.81,
+      "ephemeral_flood_drying": 0.88,
+      "summer_drought_stress": 0.87,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "ONAQ": {
+      "permanent_wetland": 0.66,
+      "ephemeral_flood_drying": 0.33,
+      "summer_drought_stress": 0.44,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "ORNL": {
+      "permanent_wetland": 0.28,
+      "ephemeral_flood_drying": 0.23,
+      "summer_drought_stress": 0.13,
+      "regime": "stable_upland_forest_or_crop",
+      "static_3km_wet": -1.0
+    },
+    "OSBS": {
+      "permanent_wetland": 0.92,
+      "ephemeral_flood_drying": 0.66,
+      "summer_drought_stress": 0.69,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "RMNP": {
+      "permanent_wetland": 0.48,
+      "ephemeral_flood_drying": 0.52,
+      "summer_drought_stress": 0.62,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "SERC": {
+      "permanent_wetland": 0.93,
+      "ephemeral_flood_drying": 0.84,
+      "summer_drought_stress": 0.44,
+      "regime": "permanent_marsh_swamp",
+      "static_3km_wet": -1.0
+    },
+    "SJER": {
+      "permanent_wetland": 0.28,
+      "ephemeral_flood_drying": 0.18,
+      "summer_drought_stress": 0.48,
+      "regime": "arid_dry_all_season",
+      "static_3km_wet": -1.0
+    },
+    "SOAP": {
+      "permanent_wetland": 0.2,
+      "ephemeral_flood_drying": 0.24,
+      "summer_drought_stress": 0.72,
+      "regime": "stable_upland_forest_or_crop",
+      "static_3km_wet": -1.0
+    },
+    "SRER": {
+      "permanent_wetland": 0.13,
+      "ephemeral_flood_drying": 0.11,
+      "summer_drought_stress": 0.18,
+      "regime": "arid_dry_all_season",
+      "static_3km_wet": -1.0
+    },
+    "STEI": {
+      "permanent_wetland": 0.88,
+      "ephemeral_flood_drying": 0.47,
+      "summer_drought_stress": 0.07,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "STER": {
+      "permanent_wetland": 0.59,
+      "ephemeral_flood_drying": 0.63,
+      "summer_drought_stress": 0.44,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "TALL": {
+      "permanent_wetland": 0.48,
+      "ephemeral_flood_drying": 0.54,
+      "summer_drought_stress": 0.54,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "TOOL": {
+      "permanent_wetland": 0.16,
+      "ephemeral_flood_drying": 0.59,
+      "summer_drought_stress": 0.86,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "TREE": {
+      "permanent_wetland": 0.86,
+      "ephemeral_flood_drying": 0.56,
+      "summer_drought_stress": 0.84,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "UKFS": {
+      "permanent_wetland": 0.56,
+      "ephemeral_flood_drying": 0.37,
+      "summer_drought_stress": 0.52,
+      "regime": "stable_upland_forest_or_crop",
+      "static_3km_wet": -1.0
+    },
+    "WOOD": {
+      "permanent_wetland": 0.94,
+      "ephemeral_flood_drying": 0.75,
+      "summer_drought_stress": 0.91,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    },
+    "WREF": {
+      "permanent_wetland": 0.74,
+      "ephemeral_flood_drying": 0.19,
+      "summer_drought_stress": 0.07,
+      "regime": "permanent_marsh_swamp",
+      "static_3km_wet": -1.0
+    },
+    "YELL": {
+      "permanent_wetland": 0.53,
+      "ephemeral_flood_drying": 0.61,
+      "summer_drought_stress": 0.97,
+      "regime": "seasonal_floodplain_pothole",
+      "static_3km_wet": -1.0
+    }
+  }
+}

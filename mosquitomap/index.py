@@ -220,6 +220,14 @@ def compute(hours: Iterable[HourlyWeather], lat: float, lon: float,
     present = {g.key: yellow + tiger if g.key == "container" else 1.0 for g in ALL_GUILDS}
 
     first_day = (start or hours[0].time).date()
+    tiger_series = (
+        learned.predict_container_hybrid(
+            days, lat, water, sim,
+            first=0 if local else max(0, day_pos.get(first_day, 0) - 1),
+        )
+        if tiger > 0.0
+        else sim.get("container_tiger", sim["container"])
+    )
     catch = None
     climate = learned.climate_from_days(days, lat=lat)
     if climate is not None:
@@ -235,7 +243,7 @@ def compute(hours: Iterable[HourlyWeather], lat: float, lon: float,
         total = 0.0
         for g in ALL_GUILDS:
             if g.key == "container":
-                a = sim["container"][k] * yellow + sim.get("container_tiger", sim["container"])[k] * tiger
+                a = sim["container"][k] * yellow + tiger_series[k] * tiger
             elif g.mechanistic and (catch is None or catch.get(g.key) is None):
                 a = sim[g.key][k] * present[g.key]
             elif catch is not None and catch.get(g.key) is not None and catch[g.key][k] is not None:
@@ -288,9 +296,9 @@ def compute(hours: Iterable[HourlyWeather], lat: float, lon: float,
             if g.key == "container":
                 # Two species with different seasonality and hours: tropical yellow fever keeps
                 # continuous recruitment and its dusk/dawn curve, while temperate Asian tiger uses
-                # photoperiodic egg diapause (container_tiger) and its all-day human-landing curve.
+                # the latitude-invariant Hurdle hybrid (diapause + weather) and its all-day curve.
                 a_yellow = sim["container"][i] * yellow
-                a_tiger = sim.get("container_tiger", sim["container"])[i] * tiger
+                a_tiger = tiger_series[i] * tiger
                 a = a_yellow + a_tiger
                 if a > 0.0 and a_tiger > 0.0:
                     as_tiger = activity.diel_factor(TIGER_DIEL, ts, lat, lon) * activity.tiger_thermal(h.temp_c) * shared
@@ -353,6 +361,14 @@ def compute_multi(hours: Iterable[HourlyWeather], lat: float, lon: float,
         and past_by_setting is not None
         and all(len(past_by_setting.get(s) or ()) >= 50 for s in settings)
     )
+    tiger_series = (
+        learned.predict_container_hybrid(
+            days, lat, water, sim,
+            first=0 if (local and not use_precomputed_past) else max(0, day_pos.get(first_day, 0) - 1),
+        )
+        if tiger > 0.0
+        else sim.get("container_tiger", sim["container"])
+    )
     catch = None
     climate = learned.climate_from_days(days, lat=lat)
     if climate is not None:
@@ -377,7 +393,7 @@ def compute_multi(hours: Iterable[HourlyWeather], lat: float, lon: float,
                 valid = True
                 for g in ALL_GUILDS:
                     if g.key == "container":
-                        a = sim["container"][k] * yellow + sim.get("container_tiger", sim["container"])[k] * tiger
+                        a = sim["container"][k] * yellow + tiger_series[k] * tiger
                     elif g.mechanistic and catch.get(g.key) is None:
                         a = sim[g.key][k] * present[g.key]
                     elif catch.get(g.key) is not None and catch[g.key][k] is not None:
@@ -424,7 +440,7 @@ def compute_multi(hours: Iterable[HourlyWeather], lat: float, lon: float,
             )
             if g.key == "container":
                 a_yellow = sim["container"][i] * yellow
-                a_tiger = sim.get("container_tiger", sim["container"])[i] * tiger
+                a_tiger = tiger_series[i] * tiger
                 a = a_yellow + a_tiger
                 if a > 0.0 and a_tiger > 0.0:
                     as_tiger = activity.diel_factor(TIGER_DIEL, ts, lat, lon) * activity.tiger_thermal(h.temp_c) * rain
@@ -452,7 +468,7 @@ def compute_multi(hours: Iterable[HourlyWeather], lat: float, lon: float,
                 tonight = 0.0
                 for g in ALL_GUILDS:
                     if g.key == "container":
-                        a_n = sim["container"][night] * yellow + sim.get("container_tiger", sim["container"])[night] * tiger
+                        a_n = sim["container"][night] * yellow + tiger_series[night] * tiger
                     else:
                         a_n = abundance[g.key]
                     tonight += cfg.weights.get(g.key, 0.0) * a_n

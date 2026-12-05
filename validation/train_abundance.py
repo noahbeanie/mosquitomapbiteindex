@@ -189,10 +189,20 @@ def conformal_index_uncertainty(table: pd.DataFrame, ood_catch: Dict[str, np.nda
             continue
         q = float(np.quantile(err[cal], min(1.0, (1.0 - alpha) * (1.0 + 1.0 / cal.sum()))))
         covs.append(float(np.mean(err[te] <= q)))
+    # Mondrian regime-adaptive 80% conformal bins on predicted 0-10 score
+    bin_edges = (2.0, 4.0, 6.0, 10.1)
+    adaptive_q80 = []
+    lo = -1.0
+    for hi in bin_edges:
+        m = active & (i_pred >= lo) & (i_pred < hi)
+        q = float(np.quantile(err[m], 0.80)) if int(m.sum()) >= 20 else float(np.quantile(err_act, 0.80))
+        adaptive_q80.append([float(hi), round(q, 2)])
+        lo = hi
     return {
         "conformal_q50_index": round(float(np.quantile(err_act, 0.50)), 2),
         "conformal_q80_index": round(float(np.quantile(err_act, 0.80)), 2),
         "conformal_q90_index": round(float(np.quantile(err_act, 0.90)), 2),
+        "adaptive_q80": adaptive_q80,
         "domain_mae_index": round(float(np.mean(err_act)), 2),
         "domain_lodo_coverage_80": round(float(np.mean(covs)), 3) if covs else float("nan"),
         "active_site_nights": int(active.sum()),
