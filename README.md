@@ -1,10 +1,25 @@
-# MosquitoMap.US
+# MosquitoMap.US Bite Index
 
-An hourly 0–10 score for how badly mosquitoes will be biting at a given place,
-computed from ordinary weather data: temperature, wind, rain and snow. It is trained
-on trap catches from 46 sites across the United States, from Puerto Rico to Alaska,
-tested against about twenty trap networks in towns, where people live, and runs
-anywhere the weather data reaches.
+[![Tests](https://github.com/noahbeanie/mosquitomapbiteindex/actions/workflows/tests.yml/badge.svg)](https://github.com/noahbeanie/mosquitomapbiteindex/actions/workflows/tests.yml)
+[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-stdlib%20only-2e8b57)](#30-second-quickstart)
+[![Live Forecast](https://img.shields.io/badge/live%20map-mosquitomap.us-12372b)](https://mosquitomap.us/)
+
+An open-source, pure-Python hourly **0–10 mosquito biting index** built from ordinary weather data (temperature, wind, rain, snow), USGS stream gauges, county species ranges, and offline aerial habitat priors. Powers the live US forecast map at **[mosquitomap.us](https://mosquitomap.us/)**.
+
+Trained on 6,078 trap nights across 46 US NEON wildland sites (Puerto Rico to Alaska) and 14,367 weekly European ovitrap records, and validated strictly out-of-sample against 22 US municipal mosquito-control trap networks and real human biting counts.
+
+## 30-Second Quickstart
+
+Zero third-party dependencies and zero API keys required (Python 3.9+ standard library only):
+
+```bash
+git clone https://github.com/noahbeanie/mosquitomapbiteindex.git
+cd mosquitomapbiteindex
+python3 -m mosquitomap --city minneapolis --days 5 --hourly 0
+```
+
+Or install in editable mode: `pip install -e .` and call `mosquitomap` from Python or CLI.
 
 ```
 $ python -m mosquitomap --city minneapolis --days 5 --hourly 0
@@ -22,6 +37,19 @@ Worse than: the share of past nights at this same place with fewer biting mosqui
 
 Backyard (container) mosquitoes: neither the yellow fever nor the Asian tiger mosquito is established here.
 ```
+
+## Out-of-Sample Validation Snapshot
+
+Full reproducible scorecard: `python validation/scorecard.py` · Live interactive scorecard: [mosquitomap.us/validation/](https://mosquitomap.us/validation/)
+
+| Benchmark (strictly held out) | Result | Notes |
+|---|---|---|
+| **Wildland site ranking (NEON CV / 20-Domain CV)** | `0.78, 0.81, 0.73, 0.84` / `0.71, 0.76, 0.63, 0.73` | Floodwater, snowmelt, marsh, *Culex*; Mondrian 80% conformal intervals (`±1.88` to `±5.50` pts, `81.7%` LODO coverage) |
+| **Unseen US town levels (14 municipal CO₂ networks)** | **`1.56` doublings** packaged (`1.44d` with 5-tile rosettes) | Cut in half from `3.25d` by 2-stage Hurdle GBDT + offline 6 km aerial metro rosettes |
+| **Backyard container *Aedes* (St. Augustine, FL — zero-shot)** | **`0.75`** timing (`+0.49` beyond calendar) | Latitude-invariant Hurdle hybrid beats temperature alone (`0.64`) across an ocean |
+| **Backyard container *Aedes* (Europe — 32 held-out cells)** | **`0.89`** year · **`0.48`** warm season · **`0.60`** years · **`0.71`** rank | Nearly doubles warm-season & interannual skill over the mechanistic ODE alone |
+| **Real human biting timing (Iowa & Chicago)** | **`0.90`** Iowa curve · **`15 min`** flood / **`5 min`** *Culex* peak | Polar-day twilight scaling also cuts Alaska daytime error to `0.041` / `0.011` |
+| **County species range & human-biting weights** | **`20/24`** networks right · **20** primary US PubMed HBI/HLC studies | Includes 32 FIPS post-2016 western updates & 4 independent US paired HLC-vs-CO₂ studies |
 
 (A week of July 2025, from archived weather.)
 
@@ -213,23 +241,24 @@ what it is.
 ## Layout
 
 ```
-mosquitomap/      the model (pure Python, no dependencies)
+mosquitomap/      the model (pure Python 3.9+, zero third-party dependencies)
   guilds.py       the five groups, site settings, and the source of every parameter
-  learned.py      abundance learned from trap catches; walks the packaged trees
-  data/           the trained trees, as JSON, and the county table of the two container mosquitoes
-  ranges.py       which container mosquito a place has, from that table
-  abundance.py    rain → standing water → larvae → adults (the hand-built chain)
-  activity.py     hourly biting activity factors
-  thermal.py      published temperature-response curves
+  learned.py      2-stage Hurdle GBDT abundance & container hybrid tree walker
+  habitat.py      offline 3 km / 5-tile aerial habitat priors (zero runtime APIs)
+  data/           trained trees (abundance_trees.json, container_trees.json), habitat_priors.json, county range table
+  ranges.py       which container mosquito a place has, from the FIPS county table
+  abundance.py    rain → standing water → larvae → adults (mechanistic chain + asymmetric diapause)
+  activity.py     hourly biting activity factors, polar-day twilight scaling & northern Culex curves
+  thermal.py      published temperature-response curves (Mordecai et al. 2017 verbatim)
   astro.py        sunrise, sunset, moon phase and position
-  index.py        combines everything into the 0–10 index
-  openmeteo.py    weather adapter
+  index.py        combines everything into the 0–10 index + Mondrian 80% conformal intervals
+  openmeteo.py    Open-Meteo weather adapter
+  nws.py          NOAA National Weather Service forecast adapter
   usgs.py         river flow from the nearest US stream gauge
-tests/            python -m unittest discover -s tests -t .
-web/              the site: a map, a search box and one place's day (web/README.md)
+tests/            python3 -m unittest discover -s tests -t .
 validation/       training, fits and checks against trap data; scorecard.py sums it up
 docs/SCIENCE.md   the model, the evidence, the validation and the limitations
 docs/ROADMAP.md   scorecard and order of work
-docs/RESEARCH.md  open data found, what was tested, and the experiments planned
+docs/RESEARCH.md  open data found, what was tested (including rejected ideas), and next experiments
 docs/SPECIES.md   the species the traps catch, what times each, and where the groups do not fit
 ```

@@ -1,0 +1,226 @@
+{
+  "0_wildland_only_hurdle": {
+    "pooled_town": {
+      "town_timing_median": 0.358,
+      "town_level_median": 2.093,
+      "town_level_mean": 2.516,
+      "town_level_p90": 5.5
+    },
+    "by_guild_town": {
+      "floodwater": {
+        "timing_med": 0.351,
+        "level_med": 2.144,
+        "n_series": 13
+      },
+      "snowmelt": {
+        "timing_med": 0.629,
+        "level_med": 1.268,
+        "n_series": 4
+      },
+      "marsh": {
+        "timing_med": 0.246,
+        "level_med": 2.022,
+        "n_series": 14
+      },
+      "culex": {
+        "timing_med": 0.579,
+        "level_med": 2.151,
+        "n_series": 13
+      }
+    },
+    "neon_domain_cv": {
+      "floodwater": {
+        "within": 0.684,
+        "warm": 0.481,
+        "rank": 0.707,
+        "level_med": 1.43
+      },
+      "snowmelt": {
+        "within": 0.711,
+        "warm": 0.623,
+        "rank": 0.762,
+        "level_med": 0.5
+      },
+      "marsh": {
+        "within": 0.48,
+        "warm": 0.281,
+        "rank": 0.61,
+        "level_med": 1.6
+      },
+      "culex": {
+        "within": 0.652,
+        "warm": 0.434,
+        "rank": 0.728,
+        "level_med": 1.03
+      }
+    }
+  },
+  "1_joint_hurdle_no_flag": {
+    "pooled_town": {
+      "town_timing_median": 0.458,
+      "town_level_median": 1.712,
+      "town_level_mean": 2.135,
+      "town_level_p90": 4.6
+    },
+    "by_guild_town": {
+      "floodwater": {
+        "timing_med": 0.467,
+        "level_med": 1.2,
+        "n_series": 13
+      },
+      "snowmelt": {
+        "timing_med": 0.616,
+        "level_med": 1.969,
+        "n_series": 4
+      },
+      "marsh": {
+        "timing_med": 0.387,
+        "level_med": 1.987,
+        "n_series": 14
+      },
+      "culex": {
+        "timing_med": 0.575,
+        "level_med": 1.918,
+        "n_series": 13
+      }
+    },
+    "neon_domain_cv": {
+      "floodwater": {
+        "within": 0.696,
+        "warm": 0.433,
+        "rank": 0.71,
+        "level_med": 1.65
+      },
+      "snowmelt": {
+        "within": 0.726,
+        "warm": 0.654,
+        "rank": 0.786,
+        "level_med": 0.85
+      },
+      "marsh": {
+        "within": 0.457,
+        "warm": 0.196,
+        "rank": 0.597,
+        "level_med": 1.67
+      },
+      "culex": {
+        "within": 0.64,
+        "warm": 0.344,
+        "rank": 0.712,
+        "level_med": 1.12
+      }
+    }
+  },
+  "2_joint_hurdle_with_flag": {
+    "pooled_town": {
+      "town_timing_median": 0.493,
+      "town_level_median": 2.149,
+      "town_level_mean": 2.315,
+      "town_level_p90": 4.69
+    },
+    "by_guild_town": {
+      "floodwater": {
+        "timing_med": 0.47,
+        "level_med": 1.345,
+        "n_series": 13
+      },
+      "snowmelt": {
+        "timing_med": 0.622,
+        "level_med": 2.271,
+        "n_series": 4
+      },
+      "marsh": {
+        "timing_med": 0.405,
+        "level_med": 2.115,
+        "n_series": 14
+      },
+      "culex": {
+        "timing_med": 0.554,
+        "level_med": 3.101,
+        "n_series": 13
+      }
+    },
+    "neon_domain_cv": {
+      "floodwater": {
+        "within": 0.694,
+        "warm": 0.437,
+        "rank": 0.695,
+        "level_med": 1.52
+      },
+      "snowmelt": {
+        "within": 0.727,
+        "warm": 0.655,
+        "rank": 0.778,
+        "level_med": 0.79
+      },
+      "marsh": {
+        "within": 0.464,
+        "warm": 0.214,
+        "rank": 0.6,
+        "level_med": 1.54
+      },
+      "culex": {
+        "within": 0.661,
+        "warm": 0.408,
+        "rank": 0.718,
+        "level_med": 1.24
+      }
+    }
+  },
+  "3_joint_hurdle_debiased": {
+    "pooled_town": {
+      "town_timing_median": 0.462,
+      "town_level_median": 1.94,
+      "town_level_mean": 2.188,
+      "town_level_p90": 4.39
+    },
+    "by_guild_town": {
+      "floodwater": {
+        "timing_med": 0.462,
+        "level_med": 1.363,
+        "n_series": 13
+      },
+      "snowmelt": {
+        "timing_med": 0.622,
+        "level_med": 2.271,
+        "n_series": 4
+      },
+      "marsh": {
+        "timing_med": 0.422,
+        "level_med": 1.705,
+        "n_series": 14
+      },
+      "culex": {
+        "timing_med": 0.572,
+        "level_med": 2.776,
+        "n_series": 13
+      }
+    },
+    "neon_domain_cv": {
+      "floodwater": {
+        "within": 0.688,
+        "warm": 0.458,
+        "rank": 0.703,
+        "level_med": 1.53
+      },
+      "snowmelt": {
+        "within": 0.727,
+        "warm": 0.655,
+        "rank": 0.778,
+        "level_med": 0.79
+      },
+      "marsh": {
+        "within": 0.464,
+        "warm": 0.211,
+        "rank": 0.605,
+        "level_med": 1.68
+      },
+      "culex": {
+        "within": 0.654,
+        "warm": 0.401,
+        "rank": 0.702,
+        "level_med": 1.19
+      }
+    }
+  }
+}
