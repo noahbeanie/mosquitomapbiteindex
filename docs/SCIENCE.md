@@ -1936,6 +1936,34 @@ To prevent spatial leakage across nearby NEON sites (25 site pairs lie within 15
      14 unseen towns' remaining Hurdle residuals, Jev's 2 arid-oasis features cut median
      residual error from **1.35 to 0.77 doublings** (mean **2.14 → 1.67**), outperforming
      both a constant town offset (0.93) and MODIS summer greenness (1.04).
+- **Shipped offline 3 km Jev aerial habitat layer (`mosquitomap/habitat.py`,
+  `mosquitomap/data/habitat_priors.json`):** A follow-up dual-scale benchmark across
+  168 coordinates (117 NEON plots + 51 town trap coordinates;
+  `validation/jev_dual_scale_experiment.py`) showed NaturalColor RGB outperforming CIR
+  false-color on Jev calibration and lifted pure-aerial 5-fold NEON Domain-Block CV
+  from **0.113 to 0.574** (single-feature `ctx_freshwater_wetland` Spearman **+0.720**
+  nationwide, vs. 0.360 for WorldCover + NWI). Using a two-part decomposition to avoid
+  tree memorization of site constants, we shipped two strictly regularized, positive-gate
+  priors scored offline across all 301 anchor points (`validation/score_points_habitat.py`,
+  zero runtime API calls):
+  1. **Positive freshwater-wetland gate (`wet > 0.50`, fitted strictly on NEON OOF
+     residuals):** improves marsh Site MAE by **−0.22 doublings** (site Spearman
+     0.588 → 0.649, night Spearman 0.625 → 0.675) and transfers zero-shot to the 14
+     unseen towns with zero urban penalty.
+  2. **Climate-gated arid-West oasis boost (`annual_precip_mm < 600 mm/yr`, applied to
+     `floodwater` and `culex` only):** corrects irrigated desert-basin under-prediction
+     (Boise −1.3 → −0.3 / −0.6 → +0.3; Las Vegas −1.3 → +0.4 / −4.5 → −3.3; Salt Lake
+     City +1.1–1.2 doublings) while applying exactly 0.0 adjustment to humid cities
+     (preventing winter-imagery false positives in the Plains) and non-irrigated desert
+     wildlands.
+- **US host-feeding (HBI) PubMed audit (`validation/data/us_hbi_literature.json`):**
+  Eleven primary US blood-meal records (Houston, Phoenix, Southern California, South
+  Texas, Florida, Illinois, New Hampshire) corroborate *Coquillettidia perturbans*
+  high anthropophily (51% human vs. 25% for *Anopheles punctipennis* in NH,
+  PMID 37071925), opportunistic mammalian/human spillover in *Culex quinquefasciatus*
+  (1–20.5% human across TX/AZ/CA, PMIDs 17620633/17939505/23109372/32316394), and
+  stronger mammal feeding in *Cx. erythrothorax* (41% mammal, PMID 21118934) and
+  *Cx. erraticus* (73.1% mammal, PMID 42554736).
 
 ### 5.21 Not validated
 

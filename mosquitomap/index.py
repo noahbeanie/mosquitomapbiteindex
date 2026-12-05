@@ -327,7 +327,8 @@ def compute_multi(hours: Iterable[HourlyWeather], lat: float, lon: float,
                   local: bool = False,
                   river: Optional[Dict[date, float]] = None,
                   container: Optional[Tuple[float, float]] = None,
-                  habitat: Optional[Dict[str, float]] = None) -> Dict[str, List[HourResult]]:
+                  habitat: Optional[Dict[str, float]] = None,
+                  past_by_setting: Optional[Dict[str, Sequence[float]]] = None) -> Dict[str, List[HourResult]]:
     """Compute hourly scores for multiple habitat settings while sharing hydrology and GBDTs once."""
     hours = sorted(hours, key=lambda h: h.time)
     if not hours:
@@ -346,16 +347,27 @@ def compute_multi(hours: Iterable[HourlyWeather], lat: float, lon: float,
     present = {g.key: yellow + tiger if g.key == "container" else 1.0 for g in ALL_GUILDS}
 
     first_day = (start or hours[0].time).date()
+    use_precomputed_past = (
+        local
+        and past_by_setting is not None
+        and all(len(past_by_setting.get(s) or ()) >= 50 for s in settings)
+    )
     catch = None
     climate = learned.climate_from_days(days, lat=lat)
     if climate is not None:
-        catch = learned.predict_catch(days, lat, climate, water, sim,
-                                      first=0 if local else max(0, day_pos.get(first_day, 0) - 1), river=river)
+        catch = learned.predict_catch(
+            days, lat, climate, water, sim,
+            first=0 if (local and not use_precomputed_past) else max(0, day_pos.get(first_day, 0) - 1),
+            river=river,
+        )
         _apply_habitat_priors(catch, lat, lon, climate.annual_precip_mm, habitat)
 
     cfgs = {s: SETTINGS[s] for s in settings}
     past_by_s: Dict[str, List[float]] = {s: [] for s in settings}
-    if local and catch is not None:
+    if use_precomputed_past and past_by_setting is not None:
+        for s in settings:
+            past_by_s[s] = list(past_by_setting[s])
+    elif local and catch is not None:
         cut = day_pos.get(first_day, 0)
         for s, cfg in cfgs.items():
             vals: List[float] = []
@@ -433,7 +445,8 @@ def compute_multi(hours: Iterable[HourlyWeather], lat: float, lon: float,
                     index_hi = min(10.0, score + q80)
             usual = None
             past = past_by_s[s]
-            if len(past) >= 365 and catch is not None:
+            min_past = 50 if use_precomputed_past else 365
+            if len(past) >= min_past and catch is not None:
                 tonight = 0.0
                 for g in ALL_GUILDS:
                     if g.key == "container":

@@ -46,13 +46,15 @@ and what changed since the last saved state.
   the 3 multi-brood prairie *Aedes* (`campestris`, `spencerii`, `flavescens`) moved out
   of `SNOWMELT_AEDES`; 163 taxa are crosswalked to official NCBI TaxIDs; and 8 hardcoded
   Southwest city circles were replaced by 32 FIPS-keyed county updates.
-- **Jev 1.14 aerial-map discovery pinpointed the remaining local/arid-West blind spots.**
-  Across 106 USGS NAIP 1 m aerial tiles, Jev beat ESA WorldCover and NWI at within-site
-  high- vs. low-catch plot contrast (68.4 % creeks/canals, 63.2 % standing water vs.
-  39.5 % WorldCover), lifted 5-fold NEON Domain CV from 0.421 to 0.609 alongside relative
-  elevation (84.2 % hi > lo), and spotted the irrigated-green-in-arid oasis signal in
-  Riverside (0.73) and Salt Lake City (0.68), cutting strict leave-one-town-out residual
-  error from 1.35 to 0.77 doublings.
+- **Shipped offline 3 km Jev aerial habitat layer (`mosquitomap/habitat.py`, 301 anchors).**
+  Expanding to 168 dual-scale coordinates lifted pure-aerial 5-fold NEON Domain-Block CV
+  from 0.113 to **0.574** (`ctx_freshwater_wetland` alone: **+0.720** nationwide vs.
+  0.360 for WorldCover + NWI). All 301 website anchor points are now scored offline into
+  `mosquitomap/data/habitat_priors.json` (zero runtime API calls) with a NEON-calibrated
+  positive wetland gate (`wet > 0.50`, −0.22d marsh Site MAE, zero urban penalty) and a
+  climate-gated arid-West oasis boost (`annual_precip_mm < 600`, `floodwater`/`culex`
+  only — cutting Boise to −0.3/+0.3d, Las Vegas +0.9/+1.2d, Salt Lake +1.1–1.2d with
+  0 regressions across all 99 scorecard metrics).
 
 ## What changed in the latest round: two backyard mosquitoes
 

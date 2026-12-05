@@ -106,7 +106,9 @@ def guild5(name: object) -> str:
 # birds, Cx. territans and Uranotaenia on frogs.
 #
 # Everything else is [assume]: other marsh genera as Coquillettidia; other Culex at a
-# third of an Aedes, the value the model began with.
+# third of an Aedes, the value the model began with. Curated primary US PubMed HBI records
+# auditing these species assumptions (Cx. quinquefasciatus, Cx. tarsalis, Cx. erythrothorax,
+# Cx. erraticus, An. punctipennis, Cq. perturbans) live in validation/data/us_hbi_literature.json.
 BITE_WEIGHT_GENUS = {"Aedes": 1.0, "Psorophora": 1.0, "Coquillettidia": 0.93, "Mansonia": 0.93,
                      "Anopheles": 0.93, "Culex": 0.31, "Culiseta": 0.31, "Uranotaenia": 0.0}
 BITE_WEIGHT_SPECIES = {"Culex salinarius": 1.2, "Culex pipiens": 0.03, "Culex restuans": 0.03,

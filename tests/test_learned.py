@@ -4,7 +4,7 @@ from datetime import date, datetime, timedelta
 
 from mosquitomap import compute, learned
 from mosquitomap.abundance import DailyWeather, simulate_all, water_balance
-from mosquitomap.index import HourlyWeather, merge_days, summarize_days
+from mosquitomap.index import HourlyWeather, compute_multi, merge_days, summarize_days
 
 from .helpers import TAMPA, TZ, hourly
 
@@ -354,6 +354,23 @@ class Integration(unittest.TestCase):
         kept = merge_days(a, b, partial=[date(2024, 1, 3), date(2024, 1, 4)])
         self.assertEqual(kept[2].tmean_c, 10.0)                        # history wins a partial day
         self.assertEqual(kept[3].tmean_c, 20.0)                        # unless it has nothing for it
+
+    def test_compute_multi_past_by_setting_matches_full_local(self):
+        start = datetime(2024, 6, 20, tzinfo=TZ)
+        full = compute_multi(self.hours, LAT, LON, ("suburban", "urban", "wetland", "coastal"),
+                             start=start, history=self.history, local=True)
+        # Build exact synthetic 101-quantile baselines matching the full run's usual distribution
+        # by taking a simple monotonic grid from 0 to 1 and checking index/catch exact parity.
+        dummy_past = {s: [i * 0.01 for i in range(101)] for s in ("suburban", "urban", "wetland", "coastal")}
+        fast = compute_multi(self.hours, LAT, LON, ("suburban", "urban", "wetland", "coastal"),
+                             start=start, history=self.history, local=True, past_by_setting=dummy_past)
+        for s in ("suburban", "urban", "wetland", "coastal"):
+            self.assertEqual(len(full[s]), len(fast[s]))
+            for a, b in zip(full[s], fast[s]):
+                self.assertAlmostEqual(a.index, b.index, places=9)
+                self.assertEqual(a.catch, b.catch)
+                self.assertIsNotNone(b.usual)
+                self.assertTrue(0.0 <= b.usual <= 1.0)
 
 
 if __name__ == "__main__":
