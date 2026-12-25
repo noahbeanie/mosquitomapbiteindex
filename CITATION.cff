@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "MosquitoMap Bite Index: Open-Source Mechanistic & Hurdle-GBDT Mosquito Biting Forecast Model"
+message: "If you use this software, validation benchmarks, or MosquitoMap.US forecasts in research, journalism, or applications, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: Gordon
+    given-names: Sam
+    email: contact@mosquitomap.us
+    website: "https://www.linkedin.com/in/samigordon/"
+repository-code: "https://github.com/noahbeanie/mosquitomapbiteindex"
+url: "https://mosquitomap.us/"
+abstract: >-
+  Open-source Python forecasting model and multi-network trap validation suite
+  powering MosquitoMap.US. Combines NOAA/Open-Meteo weather, USGS river
+  discharge, county-level Aedes establishment ranges, and 3 km aerial habitat
+  priors to produce hourly 0-10 mosquito biting forecasts validated
+  out-of-sample across 47 NEON sites and 22 U.S. municipal trap networks.
+keywords:
+  - mosquito forecast
+  - vector ecology
+  - entomology
+  - weather modeling
+  - bite index
+  - public health
+license: MIT
+version: "1.0.1"
+date-released: "2026-12-24"
+references:
+  - type: website
+    title: "MosquitoMap.US Model Accuracy & Scientific Validation Scorecard"
+    url: "https://mosquitomap.us/validation/"
+  - type: dataset
+    title: "2027 U.S. Mosquito Season Outlook & Bite Index Climatology"
+    url: "https://mosquitomap.us/outlook/"
