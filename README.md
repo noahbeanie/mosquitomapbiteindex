@@ -4,6 +4,7 @@
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-stdlib%20only-2e8b57)](#30-second-quickstart)
 [![Live Forecast](https://img.shields.io/badge/live%20map-mosquitomap.us-12372b)](https://mosquitomap.us/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25647452.svg)](https://doi.org/10.5281/zenodo.25647452)
 
 An open-source, pure-Python hourly **0–10 mosquito biting index** built from ordinary weather data (temperature, wind, rain, snow), USGS stream gauges, county species ranges, and offline aerial habitat priors. Powers the live US forecast map at **[mosquitomap.us](https://mosquitomap.us/)**.
 
@@ -262,3 +263,11 @@ docs/ROADMAP.md   scorecard and order of work
 docs/RESEARCH.md  open data found, what was tested (including rejected ideas), and next experiments
 docs/SPECIES.md   the species the traps catch, what times each, and where the groups do not fit
 ```
+
+## Citation
+
+If you use this software, validation benchmarks, or MosquitoMap.US forecasts in research, journalism, or applications, please cite:
+
+Gordon, S. (2026). MosquitoMap Bite Index: Open-Source Mechanistic & Hurdle-GBDT Mosquito Biting Forecast Model (Version 1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25647453
+
+The concept DOI for all versions is [10.5281/zenodo.25647452](https://doi.org/10.5281/zenodo.25647452). Machine-readable citation metadata is in [`CITATION.cff`](CITATION.cff). The archived release is at [https://zenodo.org/records/25647453](https://zenodo.org/records/25647453).

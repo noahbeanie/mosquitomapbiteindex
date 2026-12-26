@@ -25,10 +25,24 @@ keywords:
 license: MIT
 version: "1.0.1"
 date-released: "2026-12-24"
+doi: "10.5281/zenodo.25647453"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25647453"
+    description: "The version DOI for v1.0.1 of this software on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.25647452"
+    description: "The concept DOI representing all versions of this software on Zenodo"
 references:
   - type: website
     title: "MosquitoMap.US Model Accuracy & Scientific Validation Scorecard"
+    authors:
+      - family-names: Gordon
+        given-names: Sam
     url: "https://mosquitomap.us/validation/"
-  - type: dataset
+  - type: data
     title: "2027 U.S. Mosquito Season Outlook & Bite Index Climatology"
+    authors:
+      - family-names: Gordon
+        given-names: Sam
     url: "https://mosquitomap.us/outlook/"
