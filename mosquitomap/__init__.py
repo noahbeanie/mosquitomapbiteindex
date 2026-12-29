@@ -7,4 +7,4 @@ __all__ = [
     "ALL_GUILDS", "B10", "DaySummary", "GUILDS", "Guild", "HourResult", "HourlyWeather", "SETTINGS",
     "Setting", "category", "compute", "summarize_days", "to_index",
 ]
-__version__ = "0.1.0"
+__version__ = "1.0.1"

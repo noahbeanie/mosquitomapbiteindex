@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mosquitomap"
-version = "0.1.0"
+dynamic = ["version"]
 description = "Weather-driven hourly mosquito biting-pressure index"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -20,6 +20,9 @@ mosquitomap = "mosquitomap.cli:main"
 
 [tool.setuptools]
 packages = ["mosquitomap"]
+
+[tool.setuptools.dynamic]
+version = {attr = "mosquitomap.__version__"}
 
 [tool.setuptools.package-data]
 mosquitomap = ["data/*.json", "data/*.csv"]
