@@ -1,0 +1,979 @@
+{
+ "model": "v1.0.1 frozen, zero-shot",
+ "primary": "packaged",
+ "scorecard_changed": false,
+ "series": {
+  "norfolk_bg": {
+   "label": "Norfolk VA BG-Sentinel Ae. albopictus",
+   "species": "albopictus",
+   "license": "Norfolk open data: reusable without restriction or cost",
+   "commercial": true,
+   "lat": 36.85,
+   "lon": -76.29,
+   "n_periods_loaded": 312,
+   "n_periods_scored": 312,
+   "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "table_yellow": 0.0,
+   "table_tiger": 1.0,
+   "used_yellow": 0.0,
+   "used_tiger": 1.0,
+   "mix_yellow": 0.0,
+   "mix_tiger": 1.0,
+   "observed_species": {
+    "aegypti_sum": 4.8214,
+    "albopictus_sum": 8491.3545,
+    "tiger_share": 0.9994
+   },
+   "scores": {
+    "packaged": {
+     "n": 312.0,
+     "timing": 0.384,
+     "warm_season": 0.0168,
+     "within_season_median": 0.4318,
+     "between_years": 0.3706,
+     "between_years_n": 12.0,
+     "beyond_calendar": 0.3219,
+     "mean_obs": 27.2159
+    },
+    "species_matched": {
+     "n": 312.0,
+     "timing": 0.384,
+     "warm_season": 0.0168,
+     "within_season_median": 0.4318,
+     "between_years": 0.3706,
+     "between_years_n": 12.0,
+     "beyond_calendar": 0.3219,
+     "mean_obs": 27.2159
+    },
+    "tiger_hybrid": {
+     "n": 312.0,
+     "timing": 0.384,
+     "warm_season": 0.0168,
+     "within_season_median": 0.4318,
+     "between_years": 0.3706,
+     "between_years_n": 12.0,
+     "beyond_calendar": 0.3219,
+     "mean_obs": 27.2159
+    },
+    "tiger_hybrid_thermal": {
+     "n": 312.0,
+     "timing": 0.3871,
+     "warm_season": 0.029,
+     "within_season_median": 0.4197,
+     "between_years": 0.2727,
+     "between_years_n": 12.0,
+     "beyond_calendar": 0.3223,
+     "mean_obs": 27.2159
+    },
+    "aegypti_chain": {
+     "n": 312.0,
+     "timing": 0.3929,
+     "warm_season": -0.0761,
+     "within_season_median": 0.3194,
+     "between_years": 0.035,
+     "between_years_n": 12.0,
+     "beyond_calendar": 0.2557,
+     "mean_obs": 27.2159
+    },
+    "tiger_chain": {
+     "n": 312.0,
+     "timing": 0.2287,
+     "warm_season": -0.161,
+     "within_season_median": 0.1745,
+     "between_years": -0.0629,
+     "between_years_n": 12.0,
+     "beyond_calendar": 0.1751,
+     "mean_obs": 27.2159
+    },
+    "temperature": {
+     "n": 312.0,
+     "timing": 0.3587,
+     "warm_season": -0.0102,
+     "within_season_median": 0.3787,
+     "between_years": 0.007,
+     "between_years_n": 12.0,
+     "beyond_calendar": 0.2946,
+     "mean_obs": 27.2159
+    },
+    "calendar": {
+     "n": 301.0,
+     "timing": 0.3292,
+     "warm_season": 0.0801,
+     "within_season_median": 0.4955,
+     "between_years": -0.4196,
+     "between_years_n": 12.0,
+     "beyond_calendar": -0.9602,
+     "mean_obs": 28.1945
+    }
+   }
+  },
+  "chicago_weekly": {
+   "label": "Chicago weekly Ae. albopictus females",
+   "species": "albopictus",
+   "license": "City of Chicago terms: commercial use allowed with the required disclaimer",
+   "commercial": true,
+   "lat": 41.85,
+   "lon": -87.68,
+   "n_periods_loaded": 179,
+   "n_periods_scored": 179,
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "table_yellow": 0.038,
+   "table_tiger": 0.615,
+   "used_yellow": 0.038,
+   "used_tiger": 0.1672,
+   "mix_yellow": 0.0368,
+   "mix_tiger": 0.162,
+   "observed_species": {
+    "albopictus_only": true,
+    "tiger_share": 1.0
+   },
+   "scores": {
+    "packaged": {
+     "n": 179.0,
+     "timing": 0.19,
+     "warm_season": 0.2008,
+     "within_season_median": 0.1476,
+     "between_years": 0.3091,
+     "between_years_n": 11.0,
+     "beyond_calendar": 0.1723,
+     "mean_obs": 190.9721
+    },
+    "species_matched": {
+     "n": 179.0,
+     "timing": 0.2285,
+     "warm_season": 0.2404,
+     "within_season_median": 0.2239,
+     "between_years": 0.4727,
+     "between_years_n": 11.0,
+     "beyond_calendar": 0.1809,
+     "mean_obs": 190.9721
+    },
+    "tiger_hybrid": {
+     "n": 179.0,
+     "timing": 0.2285,
+     "warm_season": 0.2404,
+     "within_season_median": 0.2239,
+     "between_years": 0.4727,
+     "between_years_n": 11.0,
+     "beyond_calendar": 0.1809,
+     "mean_obs": 190.9721
+    },
+    "tiger_hybrid_thermal": {
+     "n": 179.0,
+     "timing": 0.0856,
+     "warm_season": 0.0931,
+     "within_season_median": 0.0376,
+     "between_years": 0.5182,
+     "between_years_n": 11.0,
+     "beyond_calendar": 0.1852,
+     "mean_obs": 190.9721
+    },
+    "aegypti_chain": {
+     "n": 179.0,
+     "timing": 0.0169,
+     "warm_season": 0.0188,
+     "within_season_median": 0.0361,
+     "between_years": -0.2455,
+     "between_years_n": 11.0,
+     "beyond_calendar": 0.1177,
+     "mean_obs": 190.9721
+    },
+    "tiger_chain": {
+     "n": 179.0,
+     "timing": -0.1357,
+     "warm_season": -0.1244,
+     "within_season_median": -0.053,
+     "between_years": -0.3545,
+     "between_years_n": 11.0,
+     "beyond_calendar": -0.0456,
+     "mean_obs": 190.9721
+    },
+    "temperature": {
+     "n": 179.0,
+     "timing": -0.0228,
+     "warm_season": -0.0208,
+     "within_season_median": -0.0212,
+     "between_years": 0.3727,
+     "between_years_n": 11.0,
+     "beyond_calendar": 0.1769,
+     "mean_obs": 190.9721
+    },
+    "calendar": {
+     "n": 177.0,
+     "timing": 0.4863,
+     "warm_season": 0.4859,
+     "within_season_median": 0.7574,
+     "between_years": -0.8364,
+     "between_years_n": 11.0,
+     "beyond_calendar": -0.9467,
+     "mean_obs": 192.548
+    }
+   }
+  },
+  "key_west_bg": {
+   "label": "Key West BG-Sentinel Ae. aegypti",
+   "species": "aegypti",
+   "license": "CC BY 4.0, Pruszynski 2022",
+   "commercial": true,
+   "lat": 24.555,
+   "lon": -81.79,
+   "n_periods_loaded": 546,
+   "n_periods_scored": 546,
+   "years": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020
+   ],
+   "table_yellow": 0.841,
+   "table_tiger": 0.997,
+   "used_yellow": 0.841,
+   "used_tiger": 0.997,
+   "mix_yellow": 0.4573,
+   "mix_tiger": 0.5422,
+   "observed_species": {
+    "aegypti_sum": 1861.5281,
+    "albopictus_sum": 0.0,
+    "tiger_share": 0.0
+   },
+   "scores": {
+    "packaged": {
+     "n": 546.0,
+     "timing": 0.2193,
+     "warm_season": 0.0757,
+     "within_season_median": 0.1231,
+     "between_years": -0.3455,
+     "between_years_n": 11.0,
+     "beyond_calendar": 0.1661,
+     "mean_obs": 3.4094
+    },
+    "species_matched": {
+     "n": 546.0,
+     "timing": 0.1701,
+     "warm_season": 0.097,
+     "within_season_median": 0.1447,
+     "between_years": -0.3818,
+     "between_years_n": 11.0,
+     "beyond_calendar": 0.126,
+     "mean_obs": 3.4094
+    },
+    "tiger_hybrid": {
+     "n": 546.0,
+     "timing": 0.2323,
+     "warm_season": 0.0069,
+     "within_season_median": 0.1604,
+     "between_years": -0.5909,
+     "between_years_n": 11.0,
+     "beyond_calendar": 0.1516,
+     "mean_obs": 3.4094
+    },
+    "tiger_hybrid_thermal": {
+     "n": 546.0,
+     "timing": 0.4362,
+     "warm_season": -0.002,
+     "within_season_median": 0.4812,
+     "between_years": -0.6545,
+     "between_years_n": 11.0,
+     "beyond_calendar": 0.1495,
+     "mean_obs": 3.4094
+    },
+    "aegypti_chain": {
+     "n": 546.0,
+     "timing": 0.1701,
+     "warm_season": 0.097,
+     "within_season_median": 0.1447,
+     "between_years": -0.3818,
+     "between_years_n": 11.0,
+     "beyond_calendar": 0.126,
+     "mean_obs": 3.4094
+    },
+    "tiger_chain": {
+     "n": 546.0,
+     "timing": -0.263,
+     "warm_season": 0.1075,
+     "within_season_median": -0.2566,
+     "between_years": -0.3545,
+     "between_years_n": 11.0,
+     "beyond_calendar": 0.0929,
+     "mean_obs": 3.4094
+    },
+    "temperature": {
+     "n": 546.0,
+     "timing": 0.6786,
+     "warm_season": 0.0147,
+     "within_season_median": 0.6897,
+     "between_years": 0.4636,
+     "between_years_n": 11.0,
+     "beyond_calendar": 0.1406,
+     "mean_obs": 3.4094
+    },
+    "calendar": {
+     "n": 546.0,
+     "timing": 0.6719,
+     "warm_season": 0.1852,
+     "within_season_median": 0.7332,
+     "between_years": -0.6455,
+     "between_years_n": 11.0,
+     "beyond_calendar": -0.9703,
+     "mean_obs": 3.4094
+    }
+   }
+  },
+  "marathon_bg": {
+   "label": "Marathon area BG traps Ae. aegypti",
+   "species": "aegypti",
+   "license": "CC0, Murray 2022",
+   "commercial": true,
+   "lat": 24.726,
+   "lon": -80.935,
+   "n_periods_loaded": 199,
+   "n_periods_scored": 199,
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   "table_yellow": 0.841,
+   "table_tiger": 0.997,
+   "used_yellow": 0.841,
+   "used_tiger": 0.997,
+   "mix_yellow": 0.4573,
+   "mix_tiger": 0.5422,
+   "observed_species": {
+    "aegypti_sum": 3585.0,
+    "albopictus_sum": 0.0,
+    "tiger_share": 0.0
+   },
+   "scores": {
+    "packaged": {
+     "n": 199.0,
+     "timing": 0.4126,
+     "warm_season": 0.3338,
+     "within_season_median": 0.3681,
+     "between_years": 0.4,
+     "between_years_n": 4.0,
+     "beyond_calendar": 0.3529,
+     "mean_obs": 18.0151
+    },
+    "species_matched": {
+     "n": 199.0,
+     "timing": 0.5245,
+     "warm_season": 0.4042,
+     "within_season_median": 0.5031,
+     "between_years": 0.0,
+     "between_years_n": 4.0,
+     "beyond_calendar": 0.3887,
+     "mean_obs": 18.0151
+    },
+    "tiger_hybrid": {
+     "n": 199.0,
+     "timing": 0.1591,
+     "warm_season": 0.0827,
+     "within_season_median": 0.1319,
+     "between_years": 0.2,
+     "between_years_n": 4.0,
+     "beyond_calendar": 0.1813,
+     "mean_obs": 18.0151
+    },
+    "tiger_hybrid_thermal": {
+     "n": 199.0,
+     "timing": 0.4193,
+     "warm_season": 0.0733,
+     "within_season_median": 0.3828,
+     "between_years": 0.2,
+     "between_years_n": 4.0,
+     "beyond_calendar": 0.2206,
+     "mean_obs": 18.0151
+    },
+    "aegypti_chain": {
+     "n": 199.0,
+     "timing": 0.5245,
+     "warm_season": 0.4042,
+     "within_season_median": 0.5031,
+     "between_years": 0.0,
+     "between_years_n": 4.0,
+     "beyond_calendar": 0.3887,
+     "mean_obs": 18.0151
+    },
+    "tiger_chain": {
+     "n": 199.0,
+     "timing": -0.1205,
+     "warm_season": 0.3436,
+     "within_season_median": -0.2055,
+     "between_years": 0.0,
+     "between_years_n": 4.0,
+     "beyond_calendar": 0.437,
+     "mean_obs": 18.0151
+    },
+    "temperature": {
+     "n": 199.0,
+     "timing": 0.7535,
+     "warm_season": -0.0611,
+     "within_season_median": 0.7789,
+     "between_years": -0.4,
+     "between_years_n": 4.0,
+     "beyond_calendar": 0.1258,
+     "mean_obs": 18.0151
+    },
+    "calendar": {
+     "n": 168.0,
+     "timing": 0.7048,
+     "warm_season": -0.0364,
+     "within_season_median": 0.7317,
+     "between_years": -1.0,
+     "between_years_n": 4.0,
+     "beyond_calendar": -0.9444,
+     "mean_obs": 19.3889
+    }
+   }
+  },
+  "brownsville_bg": {
+   "label": "Brownsville 2017 BG-Sentinel container Aedes",
+   "species": "mixed",
+   "license": "US EPA public domain",
+   "commercial": true,
+   "lat": 25.9,
+   "lon": -97.5,
+   "n_periods_loaded": 47,
+   "n_periods_scored": 47,
+   "years": [
+    2017
+   ],
+   "table_yellow": 0.841,
+   "table_tiger": 0.967,
+   "used_yellow": 0.841,
+   "used_tiger": 0.967,
+   "mix_yellow": 0.4627,
+   "mix_tiger": 0.532,
+   "observed_species": {
+    "aegypti_sum": 316.5865,
+    "albopictus_sum": 18.9169,
+    "tiger_share": 0.0564
+   },
+   "scores": {
+    "packaged": {
+     "n": 47.0,
+     "timing": 0.1348,
+     "warm_season": 0.2301,
+     "within_season_median": 0.1348,
+     "between_years": null,
+     "between_years_n": 1.0,
+     "beyond_calendar": null,
+     "mean_obs": 7.1384
+    },
+    "species_matched": {
+     "n": 47.0,
+     "timing": 0.1348,
+     "warm_season": 0.2301,
+     "within_season_median": 0.1348,
+     "between_years": null,
+     "between_years_n": 1.0,
+     "beyond_calendar": null,
+     "mean_obs": 7.1384
+    },
+    "tiger_hybrid": {
+     "n": 47.0,
+     "timing": 0.1504,
+     "warm_season": 0.1001,
+     "within_season_median": 0.1504,
+     "between_years": null,
+     "between_years_n": 1.0,
+     "beyond_calendar": null,
+     "mean_obs": 7.1384
+    },
+    "tiger_hybrid_thermal": {
+     "n": 47.0,
+     "timing": 0.2125,
+     "warm_season": 0.0671,
+     "within_season_median": 0.2125,
+     "between_years": null,
+     "between_years_n": 1.0,
+     "beyond_calendar": null,
+     "mean_obs": 7.1384
+    },
+    "aegypti_chain": {
+     "n": 47.0,
+     "timing": 0.1286,
+     "warm_season": 0.2921,
+     "within_season_median": 0.1286,
+     "between_years": null,
+     "between_years_n": 1.0,
+     "beyond_calendar": null,
+     "mean_obs": 7.1384
+    },
+    "tiger_chain": {
+     "n": 47.0,
+     "timing": -0.138,
+     "warm_season": 0.193,
+     "within_season_median": -0.138,
+     "between_years": null,
+     "between_years_n": 1.0,
+     "beyond_calendar": null,
+     "mean_obs": 7.1384
+    },
+    "temperature": {
+     "n": 47.0,
+     "timing": 0.4969,
+     "warm_season": 0.2301,
+     "within_season_median": 0.4969,
+     "between_years": null,
+     "between_years_n": 1.0,
+     "beyond_calendar": null,
+     "mean_obs": 7.1384
+    },
+    "calendar": {
+     "n": 0.0,
+     "timing": null,
+     "warm_season": null,
+     "within_season_median": null,
+     "between_years": null,
+     "between_years_n": 0.0,
+     "beyond_calendar": null,
+     "mean_obs": null
+    }
+   }
+  },
+  "baltimore_bg": {
+   "label": "Baltimore BG-Sentinel Ae. albopictus",
+   "species": "albopictus",
+   "license": "CC BY 4.0, Cary Institute",
+   "commercial": true,
+   "lat": 39.3,
+   "lon": -76.62,
+   "n_periods_loaded": 38,
+   "n_periods_scored": 38,
+   "years": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017
+   ],
+   "table_yellow": 0.0,
+   "table_tiger": 1.0,
+   "used_yellow": 0.0,
+   "used_tiger": 0.9645,
+   "mix_yellow": 0.0,
+   "mix_tiger": 0.9645,
+   "observed_species": {
+    "albopictus_only": true,
+    "tiger_share": 1.0
+   },
+   "scores": {
+    "packaged": {
+     "n": 38.0,
+     "timing": 0.5396,
+     "warm_season": 0.2605,
+     "within_season_median": 0.6071,
+     "between_years": 0.3,
+     "between_years_n": 5.0,
+     "beyond_calendar": null,
+     "mean_obs": 38.3924
+    },
+    "species_matched": {
+     "n": 38.0,
+     "timing": 0.5396,
+     "warm_season": 0.2605,
+     "within_season_median": 0.6071,
+     "between_years": 0.3,
+     "between_years_n": 5.0,
+     "beyond_calendar": null,
+     "mean_obs": 38.3924
+    },
+    "tiger_hybrid": {
+     "n": 38.0,
+     "timing": 0.5396,
+     "warm_season": 0.2605,
+     "within_season_median": 0.6071,
+     "between_years": 0.3,
+     "between_years_n": 5.0,
+     "beyond_calendar": null,
+     "mean_obs": 38.3924
+    },
+    "tiger_hybrid_thermal": {
+     "n": 38.0,
+     "timing": 0.5516,
+     "warm_season": 0.3,
+     "within_season_median": 0.5,
+     "between_years": 0.5,
+     "between_years_n": 5.0,
+     "beyond_calendar": null,
+     "mean_obs": 38.3924
+    },
+    "aegypti_chain": {
+     "n": 38.0,
+     "timing": 0.2594,
+     "warm_season": -0.1359,
+     "within_season_median": 0.3929,
+     "between_years": 0.1,
+     "between_years_n": 5.0,
+     "beyond_calendar": null,
+     "mean_obs": 38.3924
+    },
+    "tiger_chain": {
+     "n": 38.0,
+     "timing": 0.2459,
+     "warm_season": -0.148,
+     "within_season_median": 0.25,
+     "between_years": -0.2,
+     "between_years_n": 5.0,
+     "beyond_calendar": null,
+     "mean_obs": 38.3924
+    },
+    "temperature": {
+     "n": 38.0,
+     "timing": 0.5043,
+     "warm_season": 0.2839,
+     "within_season_median": 0.3929,
+     "between_years": 0.5,
+     "between_years_n": 5.0,
+     "beyond_calendar": null,
+     "mean_obs": 38.3924
+    },
+    "calendar": {
+     "n": 0.0,
+     "timing": null,
+     "warm_season": null,
+     "within_season_median": null,
+     "between_years": null,
+     "between_years_n": 0.0,
+     "beyond_calendar": null,
+     "mean_obs": null
+    }
+   }
+  }
+ },
+ "northern_edge": {
+  "license": "CDC challenge asks for acknowledgment; no named commercial license. Not used for fitting.",
+  "counties": [
+   {
+    "state": "Arizona",
+    "county": "Maricopa",
+    "trap_nights": 80090.0,
+    "aegypti": 97380.0,
+    "albopictus": 0.0,
+    "albopictus_per_trap_night": 0.0,
+    "trap_types": [
+     "BGS",
+     "CO2"
+    ],
+    "table_tiger": 0.0,
+    "table_yellow": 0.8,
+    "fips": null
+   },
+   {
+    "state": "Connecticut",
+    "county": "Fairfield",
+    "trap_nights": 10064.0,
+    "aegypti": 0.0,
+    "albopictus": 6434.0,
+    "albopictus_per_trap_night": 0.6393,
+    "trap_types": [
+     "BGS",
+     "CO2",
+     "GRAV"
+    ],
+    "table_tiger": 0.997,
+    "table_yellow": 0.0,
+    "fips": null
+   },
+   {
+    "state": "Connecticut",
+    "county": "New Haven",
+    "trap_nights": 5122.0,
+    "aegypti": 0.0,
+    "albopictus": 734.0,
+    "albopictus_per_trap_night": 0.1433,
+    "trap_types": [
+     "BGS",
+     "CO2",
+     "GRAV"
+    ],
+    "table_tiger": 0.997,
+    "table_yellow": 0.0,
+    "fips": null
+   },
+   {
+    "state": "Iowa",
+    "county": "Clinton",
+    "trap_nights": 1502.0,
+    "aegypti": 0.0,
+    "albopictus": 0.0,
+    "albopictus_per_trap_night": 0.0,
+    "trap_types": [
+     "BGS",
+     "GAT"
+    ],
+    "table_tiger": 0.0,
+    "table_yellow": 0.0,
+    "fips": null
+   },
+   {
+    "state": "Iowa",
+    "county": "Des Moines",
+    "trap_nights": 3865.0,
+    "aegypti": 0.0,
+    "albopictus": 729.0,
+    "albopictus_per_trap_night": 0.1886,
+    "trap_types": [
+     "BGS",
+     "GAT"
+    ],
+    "table_tiger": 0.0,
+    "table_yellow": 0.0,
+    "fips": null
+   },
+   {
+    "state": "Iowa",
+    "county": "Fremont",
+    "trap_nights": 1314.0,
+    "aegypti": 0.0,
+    "albopictus": 0.0,
+    "albopictus_per_trap_night": 0.0,
+    "trap_types": [
+     "BGS",
+     "GAT"
+    ],
+    "table_tiger": 0.0,
+    "table_yellow": 0.0,
+    "fips": null
+   },
+   {
+    "state": "Iowa",
+    "county": "Jefferson",
+    "trap_nights": 1567.0,
+    "aegypti": 0.0,
+    "albopictus": 0.0,
+    "albopictus_per_trap_night": 0.0,
+    "trap_types": [
+     "BGS",
+     "GAT"
+    ],
+    "table_tiger": 0.0,
+    "table_yellow": 0.0,
+    "fips": null
+   },
+   {
+    "state": "Iowa",
+    "county": "Johnson",
+    "trap_nights": 1634.0,
+    "aegypti": 0.0,
+    "albopictus": 0.0,
+    "albopictus_per_trap_night": 0.0,
+    "trap_types": [
+     "BGS",
+     "GAT"
+    ],
+    "table_tiger": 0.0,
+    "table_yellow": 0.0,
+    "fips": null
+   },
+   {
+    "state": "Iowa",
+    "county": "Lee",
+    "trap_nights": 3864.0,
+    "aegypti": 0.0,
+    "albopictus": 1078.0,
+    "albopictus_per_trap_night": 0.279,
+    "trap_types": [
+     "BGS",
+     "GAT"
+    ],
+    "table_tiger": 0.0,
+    "table_yellow": 0.0,
+    "fips": null
+   },
+   {
+    "state": "Iowa",
+    "county": "Louisa",
+    "trap_nights": 1435.0,
+    "aegypti": 0.0,
+    "albopictus": 0.0,
+    "albopictus_per_trap_night": 0.0,
+    "trap_types": [
+     "BGS",
+     "GAT"
+    ],
+    "table_tiger": 0.0,
+    "table_yellow": 0.0,
+    "fips": null
+   },
+   {
+    "state": "Iowa",
+    "county": "Page",
+    "trap_nights": 1707.0,
+    "aegypti": 0.0,
+    "albopictus": 0.0,
+    "albopictus_per_trap_night": 0.0,
+    "trap_types": [
+     "BGS",
+     "GAT"
+    ],
+    "table_tiger": 0.0,
+    "table_yellow": 0.0,
+    "fips": null
+   },
+   {
+    "state": "Iowa",
+    "county": "Polk",
+    "trap_nights": 1662.0,
+    "aegypti": 0.0,
+    "albopictus": 580.0,
+    "albopictus_per_trap_night": 0.349,
+    "trap_types": [
+     "BGS",
+     "GAT"
+    ],
+    "table_tiger": 0.615,
+    "table_yellow": 0.0,
+    "fips": null
+   },
+   {
+    "state": "Iowa",
+    "county": "Van Buren",
+    "trap_nights": 1696.0,
+    "aegypti": 0.0,
+    "albopictus": 0.0,
+    "albopictus_per_trap_night": 0.0,
+    "trap_types": [
+     "BGS",
+     "GAT"
+    ],
+    "table_tiger": 0.0,
+    "table_yellow": 0.0,
+    "fips": null
+   },
+   {
+    "state": "New York",
+    "county": "Nassau",
+    "trap_nights": 10354.0,
+    "aegypti": 0.0,
+    "albopictus": 25894.0,
+    "albopictus_per_trap_night": 2.5009,
+    "trap_types": [
+     "BGS",
+     "CO2",
+     "GRAV"
+    ],
+    "table_tiger": 1.0,
+    "table_yellow": 0.0,
+    "fips": null
+   },
+   {
+    "state": "New York",
+    "county": "Rockland",
+    "trap_nights": 10265.0,
+    "aegypti": 0.0,
+    "albopictus": 9207.0,
+    "albopictus_per_trap_night": 0.8969,
+    "trap_types": [
+     "BGS",
+     "CO2",
+     "GRAV"
+    ],
+    "table_tiger": 0.985,
+    "table_yellow": 0.0,
+    "fips": null
+   },
+   {
+    "state": "New York",
+    "county": "Westchester",
+    "trap_nights": 5152.0,
+    "aegypti": 0.0,
+    "albopictus": 5515.0,
+    "albopictus_per_trap_night": 1.0705,
+    "trap_types": [
+     "BGS",
+     "CO2",
+     "GRAV"
+    ],
+    "table_tiger": 0.985,
+    "table_yellow": 0.038,
+    "fips": null
+   },
+   {
+    "state": "Wisconsin",
+    "county": "Dane",
+    "trap_nights": 535.0,
+    "aegypti": 0.0,
+    "albopictus": 31.0,
+    "albopictus_per_trap_night": 0.0579,
+    "trap_types": [
+     "BGS",
+     "CO2",
+     "GRAV"
+    ],
+    "table_tiger": 0.0,
+    "table_yellow": 0.0,
+    "fips": null
+   },
+   {
+    "state": "Wisconsin",
+    "county": "Milwaukee",
+    "trap_nights": 891.0,
+    "aegypti": 0.0,
+    "albopictus": 0.0,
+    "albopictus_per_trap_night": 0.0,
+    "trap_types": [
+     "GRAV"
+    ],
+    "table_tiger": 0.0,
+    "table_yellow": 0.0,
+    "fips": null
+   },
+   {
+    "state": "Wisconsin",
+    "county": "Waukesha",
+    "trap_nights": 362.0,
+    "aegypti": 0.0,
+    "albopictus": 239.0,
+    "albopictus_per_trap_night": 0.6602,
+    "trap_types": [
+     "BGS"
+    ],
+    "table_tiger": 0.0,
+    "table_yellow": 0.0,
+    "fips": null
+   }
+  ]
+ },
+ "excluded": {
+  "St Augustine BG-Sentinel": "Used to choose the packaged hybrid.",
+  "European VectAbundance ovitraps": "Training data for container_trees.json.",
+  "VecDyn town networks": "Already used for the county-table test; VectorByte presumes CC-BY-NC.",
+  "CDC Aedes challenge California": "CalSurv permission is required for commercial use."
+ }
+}

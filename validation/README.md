@@ -86,6 +86,15 @@ python validation/fetch_wetlands.py --towns     # mapped wetlands around the sam
 python validation/trap_level_test.py        # one trap site at a time: does what is around it explain its level?
 ```
 
+## Held-out US container Aedes
+
+```
+python validation/fetch_container_heldout.py
+python validation/container_heldout_test.py
+```
+
+Zero-shot scores of the packaged container model on Norfolk, Chicago, Key West, Marathon, Brownsville, and Baltimore. St Augustine and the European ovitraps are excluded because they were used to train or choose the hybrid.
+
 ## Container Aedes in Europe
 
 ```
@@ -182,6 +191,7 @@ unit test uses synthetic rows only.
 | `results/northern_diel_test.json` | Hourly shares caught and predicted at Toledo, by species |
 | `results/arbonet_culex_test.json` | Spearman correlations of packaged *Culex* and of temperature with CDC ArboNET neuroinvasive incidence |
 | `results/independent_cohorts_test.json` | Zero-shot v1.0.1 scores on the Florida Keys Marathon series, plus availability notes |
+| `results/container_heldout_test.json`, `results/container_heldout_2026-12.md` | Zero-shot container-*Aedes* scores on held-out US BG-Sentinel and weekly series |
 | `results/error_breakdown.json`, `results/error_breakdown.md` | Town and NEON errors by region, guild, season, and year type |
 | `results/scorecard_history.json` | Every saved scorecard |
 | `results/neon_between_sites.json` | Mean catch and mean model value per site, and their rank correlation |
