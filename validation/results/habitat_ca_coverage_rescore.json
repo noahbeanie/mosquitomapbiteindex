@@ -1,0 +1,653 @@
+{
+ "source": "VectorSurv California abundance snapshot 2026-12-15, CO2 traps, bite-weighted Culex",
+ "model_points": "county population centres from PR #6 ca_county_population_points.csv",
+ "metrics": "heldout_traps.py level_doublings, Spearman timing, between-places ranking",
+ "coverage": {
+  "covered": [
+   "Fresno",
+   "Kern",
+   "Los Angeles",
+   "Sacramento",
+   "San Joaquin",
+   "Tulare",
+   "Yolo"
+  ],
+  "uncovered": [
+   "Butte",
+   "Colusa",
+   "Glenn",
+   "Kings",
+   "Madera",
+   "Merced",
+   "Orange",
+   "Placer",
+   "Riverside",
+   "San Bernardino",
+   "Stanislaus",
+   "Sutter",
+   "Yuba"
+  ],
+  "n_covered": 7,
+  "n_uncovered": 13
+ },
+ "habitat_on": {
+  "all": {
+   "counties": [
+    "Fresno",
+    "Kern",
+    "Kings",
+    "Los Angeles",
+    "Madera",
+    "Merced",
+    "Orange",
+    "Placer",
+    "Riverside",
+    "Sacramento",
+    "San Bernardino",
+    "San Joaquin",
+    "Stanislaus",
+    "Sutter",
+    "Tulare",
+    "Yolo",
+    "Yuba"
+   ],
+   "n_counties": 17,
+   "timing_median": -0.040573366476380573,
+   "level_signed_median": -4.485141788609273,
+   "level_abs_median": 4.485141788609273,
+   "between_places": 0.01715686274509804,
+   "beyond_calendar_median": 0.14198653102047987
+  },
+  "covered": {
+   "counties": [
+    "Fresno",
+    "Kern",
+    "Los Angeles",
+    "Sacramento",
+    "San Joaquin",
+    "Tulare",
+    "Yolo"
+   ],
+   "n_counties": 7,
+   "timing_median": -0.10936358776658896,
+   "level_signed_median": -4.485141788609273,
+   "level_abs_median": 4.485141788609273,
+   "between_places": -0.5714285714285714,
+   "beyond_calendar_median": 0.16854955057779192
+  },
+  "uncovered": {
+   "counties": [
+    "Kings",
+    "Madera",
+    "Merced",
+    "Orange",
+    "Placer",
+    "Riverside",
+    "San Bernardino",
+    "Stanislaus",
+    "Sutter",
+    "Yuba"
+   ],
+   "n_counties": 10,
+   "timing_median": 0.038847932146425096,
+   "level_signed_median": -4.532135089938889,
+   "level_abs_median": 4.532135089938889,
+   "between_places": 0.10303030303030303,
+   "beyond_calendar_median": 0.127342179753891
+  }
+ },
+ "habitat_off": {
+  "all": {
+   "counties": [
+    "Fresno",
+    "Kern",
+    "Kings",
+    "Los Angeles",
+    "Madera",
+    "Merced",
+    "Orange",
+    "Placer",
+    "Riverside",
+    "Sacramento",
+    "San Bernardino",
+    "San Joaquin",
+    "Stanislaus",
+    "Sutter",
+    "Tulare",
+    "Yolo",
+    "Yuba"
+   ],
+   "n_counties": 17,
+   "timing_median": -0.040573366476380573,
+   "level_signed_median": -5.214565228459327,
+   "level_abs_median": 5.214565228459327,
+   "between_places": 0.05882352941176471,
+   "beyond_calendar_median": 0.14198653102047987
+  },
+  "covered": {
+   "counties": [
+    "Fresno",
+    "Kern",
+    "Los Angeles",
+    "Sacramento",
+    "San Joaquin",
+    "Tulare",
+    "Yolo"
+   ],
+   "n_counties": 7,
+   "timing_median": -0.10936358776658896,
+   "level_signed_median": -5.381659848390072,
+   "level_abs_median": 5.381659848390072,
+   "between_places": -0.10714285714285712,
+   "beyond_calendar_median": 0.1636750836629145
+  },
+  "uncovered": {
+   "counties": [
+    "Kings",
+    "Madera",
+    "Merced",
+    "Orange",
+    "Placer",
+    "Riverside",
+    "San Bernardino",
+    "Stanislaus",
+    "Sutter",
+    "Yuba"
+   ],
+   "n_counties": 10,
+   "timing_median": 0.038847932146425096,
+   "level_signed_median": -4.532135089938889,
+   "level_abs_median": 4.532135089938889,
+   "between_places": 0.10303030303030303,
+   "beyond_calendar_median": 0.127342179753891
+  }
+ },
+ "counties": {
+  "Butte": {
+   "covered": false,
+   "lat": 39.658926,
+   "lon": -121.72651,
+   "annual_precip_mm": 907.210878164557,
+   "culex_multiplier": 1.0,
+   "on": {
+    "n": 1.0,
+    "timing": NaN,
+    "beyond_calendar": NaN,
+    "level_doublings": 1.0044246195807431,
+    "season_obs": 0.37,
+    "season_pred": 0.04885288516138402,
+    "covered": false,
+    "culex_multiplier": 1.0,
+    "annual_precip_mm": 907.210878164557
+   },
+   "off": {
+    "n": 1.0,
+    "timing": NaN,
+    "beyond_calendar": NaN,
+    "level_doublings": 1.0044246195807431,
+    "season_obs": 0.37,
+    "season_pred": 0.04885288516138402,
+    "covered": false
+   }
+  },
+  "Fresno": {
+   "covered": true,
+   "lat": 36.743848,
+   "lon": -119.765291,
+   "annual_precip_mm": 386.05537974683546,
+   "culex_multiplier": 1.8976852929272015,
+   "on": {
+    "n": 188.0,
+    "timing": -0.2825924414330806,
+    "beyond_calendar": 0.2842395081194624,
+    "level_doublings": -4.485141788609273,
+    "season_obs": 15.062730744806865,
+    "season_pred": 0.01602507879189059,
+    "covered": true,
+    "culex_multiplier": 1.8976852929272015,
+    "annual_precip_mm": 386.05537974683546
+   },
+   "off": {
+    "n": 188.0,
+    "timing": -0.2825924414330806,
+    "beyond_calendar": 0.27761952072758544,
+    "level_doublings": -5.381659848390072,
+    "season_obs": 15.062730744806865,
+    "season_pred": 0.008444539698767291,
+    "covered": true
+   }
+  },
+  "Kern": {
+   "covered": true,
+   "lat": 35.369809,
+   "lon": -118.941786,
+   "annual_precip_mm": 257.02734968354434,
+   "culex_multiplier": 4.112455306624266,
+   "on": {
+    "n": 176.0,
+    "timing": -0.4570011319619512,
+    "beyond_calendar": 0.17062281998853837,
+    "level_doublings": -4.550461844726063,
+    "season_obs": 33.43953823401429,
+    "season_pred": 0.03249505983484209,
+    "covered": true,
+    "culex_multiplier": 4.112455306624266,
+    "annual_precip_mm": 257.02734968354434
+   },
+   "off": {
+    "n": 176.0,
+    "timing": -0.4570011319619512,
+    "beyond_calendar": 0.1636750836629145,
+    "level_doublings": -6.548090658256276,
+    "season_obs": 33.43953823401429,
+    "season_pred": 0.007901620178704351,
+    "covered": true
+   }
+  },
+  "Kings": {
+   "covered": false,
+   "lat": 36.252657,
+   "lon": -119.726922,
+   "annual_precip_mm": 256.25678006329116,
+   "culex_multiplier": 1.0,
+   "on": {
+    "n": 151.0,
+    "timing": -0.27922021338689434,
+    "beyond_calendar": 0.14198653102047987,
+    "level_doublings": -6.677140887011063,
+    "season_obs": 36.20243421906822,
+    "season_pred": 0.009729734007945103,
+    "covered": false,
+    "culex_multiplier": 1.0,
+    "annual_precip_mm": 256.25678006329116
+   },
+   "off": {
+    "n": 151.0,
+    "timing": -0.27922021338689434,
+    "beyond_calendar": 0.14198653102047987,
+    "level_doublings": -6.677140887011063,
+    "season_obs": 36.20243421906822,
+    "season_pred": 0.009729734007945103,
+    "covered": false
+   }
+  },
+  "Los Angeles": {
+   "covered": true,
+   "lat": 34.067886,
+   "lon": -118.24599,
+   "annual_precip_mm": 361.0696598101266,
+   "culex_multiplier": 2.2922339372585148,
+   "on": {
+    "n": 286.0,
+    "timing": 0.05655474179222575,
+    "beyond_calendar": 0.16854955057779192,
+    "level_doublings": -2.509329072556856,
+    "season_obs": 3.8150266173145044,
+    "season_pred": 0.0197370685428707,
+    "covered": true,
+    "culex_multiplier": 2.2922339372585148,
+    "annual_precip_mm": 361.0696598101266
+   },
+   "off": {
+    "n": 286.0,
+    "timing": 0.05655474179222575,
+    "beyond_calendar": 0.18219085151049208,
+    "level_doublings": -3.6630669258744284,
+    "season_obs": 3.8150266173145044,
+    "season_pred": 0.008610407612442911,
+    "covered": true
+   }
+  },
+  "Madera": {
+   "covered": false,
+   "lat": 37.037074,
+   "lon": -120.009796,
+   "annual_precip_mm": 411.29538765822787,
+   "culex_multiplier": 1.0,
+   "on": {
+    "n": 125.0,
+    "timing": -0.11203738266193922,
+    "beyond_calendar": -0.03947498164846121,
+    "level_doublings": -6.521935236264893,
+    "season_obs": 30.97729797911313,
+    "season_pred": 0.00926904941133399,
+    "covered": false,
+    "culex_multiplier": 1.0,
+    "annual_precip_mm": 411.29538765822787
+   },
+   "off": {
+    "n": 125.0,
+    "timing": -0.11203738266193922,
+    "beyond_calendar": -0.03947498164846121,
+    "level_doublings": -6.521935236264893,
+    "season_obs": 30.97729797911313,
+    "season_pred": 0.00926904941133399,
+    "covered": false
+   }
+  },
+  "Merced": {
+   "covered": false,
+   "lat": 37.274812,
+   "lon": -120.628944,
+   "annual_precip_mm": 354.5930221518987,
+   "culex_multiplier": 1.0,
+   "on": {
+    "n": 157.0,
+    "timing": -0.24255608134508397,
+    "beyond_calendar": 0.19186931075713434,
+    "level_doublings": -6.060063277539491,
+    "season_obs": 9.998902565930177,
+    "season_pred": 0.007630973021339706,
+    "covered": false,
+    "culex_multiplier": 1.0,
+    "annual_precip_mm": 354.5930221518987
+   },
+   "off": {
+    "n": 157.0,
+    "timing": -0.24255608134508397,
+    "beyond_calendar": 0.19186931075713434,
+    "level_doublings": -6.060063277539491,
+    "season_obs": 9.998902565930177,
+    "season_pred": 0.007630973021339706,
+    "covered": false
+   }
+  },
+  "Orange": {
+   "covered": false,
+   "lat": 33.732683,
+   "lon": -117.858773,
+   "annual_precip_mm": 336.00688291139244,
+   "culex_multiplier": 1.0,
+   "on": {
+    "n": 235.0,
+    "timing": 0.23057469489433277,
+    "beyond_calendar": 0.3077344511947827,
+    "level_doublings": -3.055786102279227,
+    "season_obs": 2.214928198705838,
+    "season_pred": 0.0098205594477311,
+    "covered": false,
+    "culex_multiplier": 1.0,
+    "annual_precip_mm": 336.00688291139244
+   },
+   "off": {
+    "n": 235.0,
+    "timing": 0.23057469489433277,
+    "beyond_calendar": 0.3077344511947827,
+    "level_doublings": -3.055786102279227,
+    "season_obs": 2.214928198705838,
+    "season_pred": 0.0098205594477311,
+    "covered": false
+   }
+  },
+  "Placer": {
+   "covered": false,
+   "lat": 38.839708,
+   "lon": -121.198379,
+   "annual_precip_mm": 746.4238212025316,
+   "culex_multiplier": 1.0,
+   "on": {
+    "n": 237.0,
+    "timing": 0.44231835421454957,
+    "beyond_calendar": -0.03557324812775526,
+    "level_doublings": -3.1502711273435415,
+    "season_obs": 14.247361171245256,
+    "season_pred": 0.0609122455693219,
+    "covered": false,
+    "culex_multiplier": 1.0,
+    "annual_precip_mm": 746.4238212025316
+   },
+   "off": {
+    "n": 237.0,
+    "timing": 0.44231835421454957,
+    "beyond_calendar": -0.03557324812775526,
+    "level_doublings": -3.1502711273435415,
+    "season_obs": 14.247361171245256,
+    "season_pred": 0.0609122455693219,
+    "covered": false
+   }
+  },
+  "Riverside": {
+   "covered": false,
+   "lat": 33.799274,
+   "lon": -117.076969,
+   "annual_precip_mm": 355.06692246835445,
+   "culex_multiplier": 1.0,
+   "on": {
+    "n": 286.0,
+    "timing": 0.32733915635070965,
+    "beyond_calendar": 0.11269782848730217,
+    "level_doublings": -7.387225780193358,
+    "season_obs": 18.2743595991347,
+    "season_pred": 0.012046251967325694,
+    "covered": false,
+    "culex_multiplier": 1.0,
+    "annual_precip_mm": 355.06692246835445
+   },
+   "off": {
+    "n": 286.0,
+    "timing": 0.32733915635070965,
+    "beyond_calendar": 0.11269782848730217,
+    "level_doublings": -7.387225780193358,
+    "season_obs": 18.2743595991347,
+    "season_pred": 0.012046251967325694,
+    "covered": false
+   }
+  },
+  "Sacramento": {
+   "covered": true,
+   "lat": 38.568337,
+   "lon": -121.381235,
+   "annual_precip_mm": 594.9413924050633,
+   "culex_multiplier": 1.0098817399504987,
+   "on": {
+    "n": 207.0,
+    "timing": 0.38177616531562053,
+    "beyond_calendar": 0.015310718010351427,
+    "level_doublings": -2.718908810981049,
+    "season_obs": 8.441195312859266,
+    "season_pred": 0.050293317020523386,
+    "covered": true,
+    "culex_multiplier": 1.0098817399504987,
+    "annual_precip_mm": 594.9413924050633
+   },
+   "off": {
+    "n": 207.0,
+    "timing": 0.38177616531562053,
+    "beyond_calendar": 0.015501484699651081,
+    "level_doublings": -2.732894192203542,
+    "season_obs": 8.441195312859266,
+    "season_pred": 0.04980119456659213,
+    "covered": true
+   }
+  },
+  "San Bernardino": {
+   "covered": false,
+   "lat": 34.190969,
+   "lon": -117.359766,
+   "annual_precip_mm": 385.22316455696205,
+   "culex_multiplier": 1.0,
+   "on": {
+    "n": 231.0,
+    "timing": 0.43900776884285125,
+    "beyond_calendar": 0.37222590003699446,
+    "level_doublings": -3.536173158684293,
+    "season_obs": 3.8789791426338898,
+    "season_pred": 0.01296817620499938,
+    "covered": false,
+    "culex_multiplier": 1.0,
+    "annual_precip_mm": 385.22316455696205
+   },
+   "off": {
+    "n": 231.0,
+    "timing": 0.43900776884285125,
+    "beyond_calendar": 0.37222590003699446,
+    "level_doublings": -3.536173158684293,
+    "season_obs": 3.8789791426338898,
+    "season_pred": 0.01296817620499938,
+    "covered": false
+   }
+  },
+  "San Joaquin": {
+   "covered": true,
+   "lat": 37.924541,
+   "lon": -121.302289,
+   "annual_precip_mm": 503.56724683544303,
+   "culex_multiplier": 1.9511538386211076,
+   "on": {
+    "n": 226.0,
+    "timing": 0.1565689774995739,
+    "beyond_calendar": 0.19156943224207995,
+    "level_doublings": -3.8191011271803923,
+    "season_obs": 12.229378043800123,
+    "season_pred": 0.027330210317232657,
+    "covered": true,
+    "culex_multiplier": 1.9511538386211076,
+    "annual_precip_mm": 503.56724683544303
+   },
+   "off": {
+    "n": 226.0,
+    "timing": 0.1565689774995739,
+    "beyond_calendar": 0.19674471482374442,
+    "level_doublings": -4.757564290978678,
+    "season_obs": 12.229378043800123,
+    "season_pred": 0.014007204237953416,
+    "covered": true
+   }
+  },
+  "Stanislaus": {
+   "covered": false,
+   "lat": 37.618447,
+   "lon": -120.955882,
+   "annual_precip_mm": 395.09801424050636,
+   "culex_multiplier": 1.0,
+   "on": {
+    "n": 172.0,
+    "timing": -0.040573366476380573,
+    "beyond_calendar": 0.2108344911948215,
+    "level_doublings": -5.214565228459327,
+    "season_obs": 8.945683427943855,
+    "season_pred": 0.008257803589324085,
+    "covered": false,
+    "culex_multiplier": 1.0,
+    "annual_precip_mm": 395.09801424050636
+   },
+   "off": {
+    "n": 172.0,
+    "timing": -0.040573366476380573,
+    "beyond_calendar": 0.2108344911948215,
+    "level_doublings": -5.214565228459327,
+    "season_obs": 8.945683427943855,
+    "season_pred": 0.008257803589324085,
+    "covered": false
+   }
+  },
+  "Sutter": {
+   "covered": false,
+   "lat": 39.137197,
+   "lon": -121.643973,
+   "annual_precip_mm": 634.3175,
+   "culex_multiplier": 1.0,
+   "on": {
+    "n": 66.0,
+    "timing": -0.25417236377925306,
+    "beyond_calendar": 0.018577188940092165,
+    "level_doublings": -3.7689520549985365,
+    "season_obs": 14.54649839785921,
+    "season_pred": 0.05112755156318298,
+    "covered": false,
+    "culex_multiplier": 1.0,
+    "annual_precip_mm": 634.3175
+   },
+   "off": {
+    "n": 66.0,
+    "timing": -0.25417236377925306,
+    "beyond_calendar": 0.018577188940092165,
+    "level_doublings": -3.7689520549985365,
+    "season_obs": 14.54649839785921,
+    "season_pred": 0.05112755156318298,
+    "covered": false
+   }
+  },
+  "Tulare": {
+   "covered": true,
+   "lat": 36.254134,
+   "lon": -119.23454,
+   "annual_precip_mm": 432.85977848101265,
+   "culex_multiplier": 1.0,
+   "on": {
+    "n": 149.0,
+    "timing": -0.5165636070453029,
+    "beyond_calendar": 0.014824268295374454,
+    "level_doublings": -6.744896716989371,
+    "season_obs": 43.02259685256012,
+    "season_pred": 0.011343145049210641,
+    "covered": true,
+    "culex_multiplier": 1.0,
+    "annual_precip_mm": 432.85977848101265
+   },
+   "off": {
+    "n": 149.0,
+    "timing": -0.5165636070453029,
+    "beyond_calendar": 0.014824268295374454,
+    "level_doublings": -6.744896716989371,
+    "season_obs": 43.02259685256012,
+    "season_pred": 0.011343145049210641,
+    "covered": true
+   }
+  },
+  "Yolo": {
+   "covered": true,
+   "lat": 38.598163,
+   "lon": -121.718874,
+   "annual_precip_mm": 537.1871993670886,
+   "culex_multiplier": 1.1298664199713608,
+   "on": {
+    "n": 183.0,
+    "timing": -0.10936358776658896,
+    "beyond_calendar": -0.007898336813305493,
+    "level_doublings": -5.997068084197016,
+    "season_obs": 38.382092137694634,
+    "season_pred": 0.017027149751478343,
+    "covered": true,
+    "culex_multiplier": 1.1298664199713608,
+    "annual_precip_mm": 537.1871993670886
+   },
+   "off": {
+    "n": 183.0,
+    "timing": -0.10936358776658896,
+    "beyond_calendar": -0.008455132358941127,
+    "level_doublings": -6.167725969160919,
+    "season_obs": 38.382092137694634,
+    "season_pred": 0.01507005558401314,
+    "covered": true
+   }
+  },
+  "Yuba": {
+   "covered": false,
+   "lat": 39.131905,
+   "lon": -121.510607,
+   "annual_precip_mm": 770.1650712025316,
+   "culex_multiplier": 1.0,
+   "on": {
+    "n": 65.0,
+    "timing": 0.11826923076923077,
+    "beyond_calendar": 0.03839238498149127,
+    "level_doublings": -3.8497049514184503,
+    "season_obs": 20.073290022778558,
+    "season_pred": 0.06688615408492096,
+    "covered": false,
+    "culex_multiplier": 1.0,
+    "annual_precip_mm": 770.1650712025316
+   },
+   "off": {
+    "n": 65.0,
+    "timing": 0.11826923076923077,
+    "beyond_calendar": 0.03839238498149127,
+    "level_doublings": -3.8497049514184503,
+    "season_obs": 20.073290022778558,
+    "season_pred": 0.06688615408492096,
+    "covered": false
+   }
+  }
+ }
+}
