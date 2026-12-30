@@ -1,0 +1,1703 @@
+{
+ "model": "v1.0.1 frozen",
+ "town_scorecard": {
+  "timing_by_lat": [
+   {
+    "group": "32-40 N",
+    "n": 16,
+    "median": 0.2531,
+    "mean": 0.2791,
+    "worst": -0.1356
+   },
+   {
+    "group": "40-50 N",
+    "n": 13,
+    "median": 0.3822,
+    "mean": 0.4156,
+    "worst": -0.0241
+   },
+   {
+    "group": "south of 32 N",
+    "n": 15,
+    "median": 0.5298,
+    "mean": 0.4826,
+    "worst": 0.164
+   }
+  ],
+  "timing_by_climate": [
+   {
+    "group": "arid_west",
+    "n": 11,
+    "median": 0.1896,
+    "mean": 0.2273,
+    "worst": -0.1356
+   },
+   {
+    "group": "continental",
+    "n": 10,
+    "median": 0.3712,
+    "mean": 0.4408,
+    "worst": 0.0996
+   },
+   {
+    "group": "humid_subtropical",
+    "n": 23,
+    "median": 0.4609,
+    "mean": 0.4435,
+    "worst": 0.0986
+   }
+  ],
+  "timing_by_guild": [
+   {
+    "group": "marsh",
+    "n": 14,
+    "median": 0.2459,
+    "mean": 0.2507,
+    "worst": -0.1356
+   },
+   {
+    "group": "floodwater",
+    "n": 13,
+    "median": 0.4581,
+    "mean": 0.3803,
+    "worst": 0.065
+   },
+   {
+    "group": "culex",
+    "n": 13,
+    "median": 0.5787,
+    "mean": 0.4858,
+    "worst": 0.0986
+   },
+   {
+    "group": "snowmelt",
+    "n": 4,
+    "median": 0.6292,
+    "mean": 0.5844,
+    "worst": 0.1273
+   }
+  ],
+  "level_by_lat": [
+   {
+    "group": "40-50 N",
+    "n": 13,
+    "median": 2.0905,
+    "mean": 2.5075,
+    "worst": 6.3445
+   },
+   {
+    "group": "south of 32 N",
+    "n": 15,
+    "median": 1.5314,
+    "mean": 2.0277,
+    "worst": 4.8722
+   },
+   {
+    "group": "32-40 N",
+    "n": 16,
+    "median": 1.4688,
+    "mean": 1.813,
+    "worst": 5.4372
+   }
+  ],
+  "level_by_climate": [
+   {
+    "group": "arid_west",
+    "n": 11,
+    "median": 1.9381,
+    "mean": 2.6589,
+    "worst": 6.3445
+   },
+   {
+    "group": "continental",
+    "n": 10,
+    "median": 1.7162,
+    "mean": 1.9848,
+    "worst": 5.558
+   },
+   {
+    "group": "humid_subtropical",
+    "n": 23,
+    "median": 1.5314,
+    "mean": 1.8663,
+    "worst": 5.4372
+   }
+  ],
+  "level_by_guild": [
+   {
+    "group": "floodwater",
+    "n": 13,
+    "median": 1.8724,
+    "mean": 1.901,
+    "worst": 6.3445
+   },
+   {
+    "group": "marsh",
+    "n": 14,
+    "median": 1.7669,
+    "mean": 1.8193,
+    "worst": 4.1122
+   },
+   {
+    "group": "culex",
+    "n": 13,
+    "median": 1.4211,
+    "mean": 2.685,
+    "worst": 6.0853
+   },
+   {
+    "group": "snowmelt",
+    "n": 4,
+    "median": 0.7279,
+    "mean": 1.7333,
+    "worst": 5.4372
+   }
+  ],
+  "rows": [
+   {
+    "network": "Ada County (Boise), Idaho",
+    "guild": "floodwater",
+    "lat": 43.631,
+    "lat_band": "40-50 N",
+    "climate": "arid_west",
+    "timing": 0.06498273896029721,
+    "beyond_the_calendar": 0.12599609421030872,
+    "level_doublings": -0.2801818657973692,
+    "temperature_alone": 0.34066346831721095,
+    "nights": 1284
+   },
+   {
+    "network": "Ada County (Boise), Idaho",
+    "guild": "marsh",
+    "lat": 43.631,
+    "lat_band": "40-50 N",
+    "climate": "arid_west",
+    "timing": 0.1097025124358752,
+    "beyond_the_calendar": 0.10811350880918486,
+    "level_doublings": -0.3665077033001591,
+    "temperature_alone": 0.4647766988473715,
+    "nights": 1284
+   },
+   {
+    "network": "Ada County (Boise), Idaho",
+    "guild": "culex",
+    "lat": 43.631,
+    "lat_band": "40-50 N",
+    "climate": "arid_west",
+    "timing": 0.6328093449807063,
+    "beyond_the_calendar": 0.23748365117883594,
+    "level_doublings": 0.32274833993739455,
+    "temperature_alone": 0.7169430271944295,
+    "nights": 1284
+   },
+   {
+    "network": "Collier County, Florida",
+    "guild": "floodwater",
+    "lat": 26.23,
+    "lat_band": "south of 32 N",
+    "climate": "humid_subtropical",
+    "timing": 0.45805773651896703,
+    "beyond_the_calendar": 0.1263259684567852,
+    "level_doublings": -0.46902865263945903,
+    "temperature_alone": 0.4528791364090076,
+    "nights": 362
+   },
+   {
+    "network": "Collier County, Florida",
+    "guild": "marsh",
+    "lat": 26.23,
+    "lat_band": "south of 32 N",
+    "climate": "humid_subtropical",
+    "timing": 0.1640177384989505,
+    "beyond_the_calendar": 0.17987453847654952,
+    "level_doublings": -0.982604563241263,
+    "temperature_alone": -0.1022701115157943,
+    "nights": 362
+   },
+   {
+    "network": "Collier County, Florida",
+    "guild": "culex",
+    "lat": 26.23,
+    "lat_band": "south of 32 N",
+    "climate": "humid_subtropical",
+    "timing": 0.6282865186215458,
+    "beyond_the_calendar": 0.27134474435591677,
+    "level_doublings": -1.0276130710283737,
+    "temperature_alone": 0.22057423551192137,
+    "nights": 362
+   },
+   {
+    "network": "Columbus, Ohio",
+    "guild": "floodwater",
+    "lat": 39.997,
+    "lat_band": "32-40 N",
+    "climate": "continental",
+    "timing": 0.3133649782882322,
+    "beyond_the_calendar": 0.1272727272727273,
+    "level_doublings": -0.48265389796770725,
+    "temperature_alone": 0.15923728574085727,
+    "nights": 80
+   },
+   {
+    "network": "Columbus, Ohio",
+    "guild": "marsh",
+    "lat": 39.997,
+    "lat_band": "32-40 N",
+    "climate": "continental",
+    "timing": 0.09957946764619421,
+    "beyond_the_calendar": 0.08787878787878786,
+    "level_doublings": 2.93777558883216,
+    "temperature_alone": 0.18327848361159096,
+    "nights": 80
+   },
+   {
+    "network": "Columbus, Ohio",
+    "guild": "culex",
+    "lat": 39.997,
+    "lat_band": "32-40 N",
+    "climate": "continental",
+    "timing": 0.3602010788279868,
+    "beyond_the_calendar": 0.18919631093544137,
+    "level_doublings": 1.3419698291024351,
+    "temperature_alone": 0.3260014474145919,
+    "nights": 80
+   },
+   {
+    "network": "Hernando County, Florida",
+    "guild": "floodwater",
+    "lat": 28.531,
+    "lat_band": "south of 32 N",
+    "climate": "humid_subtropical",
+    "timing": 0.6019030253227952,
+    "beyond_the_calendar": 0.5418343316843419,
+    "level_doublings": 1.9713350800098475,
+    "temperature_alone": 0.03308329012030875,
+    "nights": 162
+   },
+   {
+    "network": "Hernando County, Florida",
+    "guild": "marsh",
+    "lat": 28.531,
+    "lat_band": "south of 32 N",
+    "climate": "humid_subtropical",
+    "timing": 0.40531330775575486,
+    "beyond_the_calendar": 0.2709298098654992,
+    "level_doublings": 2.7135495212567053,
+    "temperature_alone": -0.07672002462144399,
+    "nights": 162
+   },
+   {
+    "network": "Hernando County, Florida",
+    "guild": "culex",
+    "lat": 28.531,
+    "lat_band": "south of 32 N",
+    "climate": "humid_subtropical",
+    "timing": 0.578737823821489,
+    "beyond_the_calendar": 0.4433753220274691,
+    "level_doublings": 4.001050237455609,
+    "temperature_alone": 0.02181302598895585,
+    "nights": 162
+   },
+   {
+    "network": "Las Vegas, Nevada",
+    "guild": "floodwater",
+    "lat": 36.259,
+    "lat_band": "32-40 N",
+    "climate": "arid_west",
+    "timing": 0.19883608443744083,
+    "beyond_the_calendar": 0.2627569348924313,
+    "level_doublings": -0.3328230596646537,
+    "temperature_alone": 0.008304263348001547,
+    "nights": 106
+   },
+   {
+    "network": "Las Vegas, Nevada",
+    "guild": "marsh",
+    "lat": 36.259,
+    "lat_band": "32-40 N",
+    "climate": "arid_west",
+    "timing": -0.1355678438733631,
+    "beyond_the_calendar": -0.1426858266163321,
+    "level_doublings": 0.6850795302428344,
+    "temperature_alone": -0.12122318596184814,
+    "nights": 106
+   },
+   {
+    "network": "Las Vegas, Nevada",
+    "guild": "culex",
+    "lat": 36.259,
+    "lat_band": "32-40 N",
+    "climate": "arid_west",
+    "timing": 0.16227525454543693,
+    "beyond_the_calendar": 0.3766757496497636,
+    "level_doublings": -3.870519976904988,
+    "temperature_alone": -0.07796301019429835,
+    "nights": 106
+   },
+   {
+    "network": "Lee County, Florida",
+    "guild": "floodwater",
+    "lat": 26.57,
+    "lat_band": "south of 32 N",
+    "climate": "humid_subtropical",
+    "timing": 0.5892919332478881,
+    "beyond_the_calendar": 0.10163072710876798,
+    "level_doublings": -1.5314229126076544,
+    "temperature_alone": 0.6693932619878045,
+    "nights": 990
+   },
+   {
+    "network": "Lee County, Florida",
+    "guild": "marsh",
+    "lat": 26.57,
+    "lat_band": "south of 32 N",
+    "climate": "humid_subtropical",
+    "timing": 0.28380693171623694,
+    "beyond_the_calendar": 0.20258236126857562,
+    "level_doublings": -0.2367713191863751,
+    "temperature_alone": 0.2803396247857347,
+    "nights": 990
+   },
+   {
+    "network": "Lee County, Florida",
+    "guild": "culex",
+    "lat": 26.57,
+    "lat_band": "south of 32 N",
+    "climate": "humid_subtropical",
+    "timing": 0.695758148013028,
+    "beyond_the_calendar": 0.24915081707732248,
+    "level_doublings": -0.157011657403903,
+    "temperature_alone": 0.4689394744194976,
+    "nights": 990
+   },
+   {
+    "network": "Manatee County, Florida",
+    "guild": "floodwater",
+    "lat": 27.52,
+    "lat_band": "south of 32 N",
+    "climate": "humid_subtropical",
+    "timing": 0.4608929421790705,
+    "beyond_the_calendar": 0.2297763808227371,
+    "level_doublings": -2.321859838304665,
+    "temperature_alone": 0.5389554930729867,
+    "nights": 1227
+   },
+   {
+    "network": "Manatee County, Florida",
+    "guild": "marsh",
+    "lat": 27.52,
+    "lat_band": "south of 32 N",
+    "climate": "humid_subtropical",
+    "timing": 0.3567301190704171,
+    "beyond_the_calendar": 0.21757707938873988,
+    "level_doublings": 0.6175270139310133,
+    "temperature_alone": -0.04480685810291112,
+    "nights": 1227
+   },
+   {
+    "network": "Manatee County, Florida",
+    "guild": "culex",
+    "lat": 27.52,
+    "lat_band": "south of 32 N",
+    "climate": "humid_subtropical",
+    "timing": 0.6546375621919727,
+    "beyond_the_calendar": 0.34832889101260767,
+    "level_doublings": -1.421076116638272,
+    "temperature_alone": 0.20884114216003205,
+    "nights": 1227
+   },
+   {
+    "network": "Maryland statewide",
+    "guild": "floodwater",
+    "lat": 38.954,
+    "lat_band": "32-40 N",
+    "climate": "humid_subtropical",
+    "timing": 0.33734014727590705,
+    "beyond_the_calendar": 0.31112970402826035,
+    "level_doublings": 1.872448263400871,
+    "temperature_alone": 0.18324269686659306,
+    "nights": 1267
+   },
+   {
+    "network": "Maryland statewide",
+    "guild": "snowmelt",
+    "lat": 38.954,
+    "lat_band": "32-40 N",
+    "climate": "humid_subtropical",
+    "timing": 0.576574633641756,
+    "beyond_the_calendar": 0.08364199618843633,
+    "level_doublings": 0.26377750096781605,
+    "temperature_alone": -0.08637694007852643,
+    "nights": 1267
+   },
+   {
+    "network": "Maryland statewide",
+    "guild": "marsh",
+    "lat": 38.954,
+    "lat_band": "32-40 N",
+    "climate": "humid_subtropical",
+    "timing": 0.18874367868351988,
+    "beyond_the_calendar": 0.05503131702047506,
+    "level_doublings": -1.5956440204054259,
+    "temperature_alone": 0.290838891877109,
+    "nights": 1267
+   },
+   {
+    "network": "Maryland statewide",
+    "guild": "culex",
+    "lat": 38.954,
+    "lat_band": "32-40 N",
+    "climate": "humid_subtropical",
+    "timing": 0.11978258975345929,
+    "beyond_the_calendar": 0.031581618857683666,
+    "level_doublings": -0.14029944542173056,
+    "temperature_alone": 0.1907785990065305,
+    "nights": 1267
+   },
+   {
+    "network": "Norfolk County, Massachusetts",
+    "guild": "floodwater",
+    "lat": 42.156,
+    "lat_band": "40-50 N",
+    "climate": "continental",
+    "timing": 0.46794425087108027,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -2.1675082297811827,
+    "temperature_alone": 0.2212154267245246,
+    "nights": 41
+   },
+   {
+    "network": "Norfolk County, Massachusetts",
+    "guild": "snowmelt",
+    "lat": 42.156,
+    "lat_band": "40-50 N",
+    "climate": "continental",
+    "timing": 0.951957838787913,
+    "beyond_the_calendar": NaN,
+    "level_doublings": 0.04019533846135737,
+    "temperature_alone": 0.034329529143706336,
+    "nights": 41
+   },
+   {
+    "network": "Norfolk County, Massachusetts",
+    "guild": "marsh",
+    "lat": 42.156,
+    "lat_band": "40-50 N",
+    "climate": "continental",
+    "timing": 0.7954703832752614,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -3.260920608359838,
+    "temperature_alone": 0.7510346507937778,
+    "nights": 41
+   },
+   {
+    "network": "Norfolk County, Massachusetts",
+    "guild": "culex",
+    "lat": 42.156,
+    "lat_band": "40-50 N",
+    "climate": "continental",
+    "timing": 0.7614982578397214,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -5.557957257787124,
+    "temperature_alone": 0.6993683459305865,
+    "nights": 41
+   },
+   {
+    "network": "Orange County, Florida",
+    "guild": "floodwater",
+    "lat": 28.533,
+    "lat_band": "south of 32 N",
+    "climate": "humid_subtropical",
+    "timing": 0.5323564529929529,
+    "beyond_the_calendar": 0.6373656194551718,
+    "level_doublings": 4.810523909640073,
+    "temperature_alone": 0.31906900229580065,
+    "nights": 127
+   },
+   {
+    "network": "Orange County, Florida",
+    "guild": "marsh",
+    "lat": 28.533,
+    "lat_band": "south of 32 N",
+    "climate": "humid_subtropical",
+    "timing": 0.29988340972423744,
+    "beyond_the_calendar": 0.2811606304143618,
+    "level_doublings": 3.2817537276485624,
+    "temperature_alone": 0.18619388512887278,
+    "nights": 127
+   },
+   {
+    "network": "Orange County, Florida",
+    "guild": "culex",
+    "lat": 28.533,
+    "lat_band": "south of 32 N",
+    "climate": "humid_subtropical",
+    "timing": 0.529754376400263,
+    "beyond_the_calendar": 0.659534495355391,
+    "level_doublings": 4.872195729490066,
+    "temperature_alone": 0.2653718696808015,
+    "nights": 127
+   },
+   {
+    "network": "Riverside County, California",
+    "guild": "marsh",
+    "lat": 33.896,
+    "lat_band": "32-40 N",
+    "climate": "arid_west",
+    "timing": 0.20808910178751286,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -1.938145766602117,
+    "temperature_alone": 0.40029163131202344,
+    "nights": 177
+   },
+   {
+    "network": "Riverside County, California",
+    "guild": "culex",
+    "lat": 33.896,
+    "lat_band": "32-40 N",
+    "climate": "arid_west",
+    "timing": 0.29810479616955665,
+    "beyond_the_calendar": NaN,
+    "level_doublings": -4.9099672508802445,
+    "temperature_alone": 0.11962697942749,
+    "nights": 177
+   },
+   {
+    "network": "Salt Lake City, Utah",
+    "guild": "floodwater",
+    "lat": 40.798,
+    "lat_band": "40-50 N",
+    "climate": "arid_west",
+    "timing": 0.18956846232015734,
+    "beyond_the_calendar": 0.2809150228755719,
+    "level_doublings": -6.344526127983611,
+    "temperature_alone": 0.5621946066234478,
+    "nights": 205
+   },
+   {
+    "network": "Salt Lake City, Utah",
+    "guild": "marsh",
+    "lat": 40.798,
+    "lat_band": "40-50 N",
+    "climate": "arid_west",
+    "timing": -0.02414382100759879,
+    "beyond_the_calendar": 0.013666841671041777,
+    "level_doublings": -4.112209516089677,
+    "temperature_alone": 0.7046605209471324,
+    "nights": 205
+   },
+   {
+    "network": "Salt Lake City, Utah",
+    "guild": "culex",
+    "lat": 40.798,
+    "lat_band": "40-50 N",
+    "climate": "arid_west",
+    "timing": 0.7955676895432573,
+    "beyond_the_calendar": 0.12464411610290259,
+    "level_doublings": -6.085317168441249,
+    "temperature_alone": 0.8373910900766001,
+    "nights": 205
+   },
+   {
+    "network": "South Bend, Indiana",
+    "guild": "floodwater",
+    "lat": 41.674,
+    "lat_band": "40-50 N",
+    "climate": "continental",
+    "timing": 0.1481412246525249,
+    "beyond_the_calendar": -0.06929755681179135,
+    "level_doublings": -2.090455980058146,
+    "temperature_alone": 0.16223026504242516,
+    "nights": 289
+   },
+   {
+    "network": "South Bend, Indiana",
+    "guild": "snowmelt",
+    "lat": 41.674,
+    "lat_band": "40-50 N",
+    "climate": "continental",
+    "timing": 0.12730370994290618,
+    "beyond_the_calendar": -0.07022607253459112,
+    "level_doublings": 1.1920722561997845,
+    "temperature_alone": -0.03993156409518715,
+    "nights": 289
+   },
+   {
+    "network": "South Bend, Indiana",
+    "guild": "marsh",
+    "lat": 41.674,
+    "lat_band": "40-50 N",
+    "climate": "continental",
+    "timing": 0.3822288497268426,
+    "beyond_the_calendar": -0.08409822566001925,
+    "level_doublings": -0.7768480635217692,
+    "temperature_alone": 0.2670646274853347,
+    "nights": 289
+   },
+   {
+    "network": "Suffolk, Virginia",
+    "guild": "floodwater",
+    "lat": 36.776,
+    "lat_band": "32-40 N",
+    "climate": "humid_subtropical",
+    "timing": 0.5807745106810165,
+    "beyond_the_calendar": 0.511121434090253,
+    "level_doublings": -0.03784623072693733,
+    "temperature_alone": 0.29679393134979687,
+    "nights": 1036
+   },
+   {
+    "network": "Suffolk, Virginia",
+    "guild": "snowmelt",
+    "lat": 36.776,
+    "lat_band": "32-40 N",
+    "climate": "humid_subtropical",
+    "timing": 0.6819160169990928,
+    "beyond_the_calendar": 0.36241807877368454,
+    "level_doublings": -5.4372030826525215,
+    "temperature_alone": -0.15792945990783322,
+    "nights": 1036
+   },
+   {
+    "network": "Suffolk, Virginia",
+    "guild": "marsh",
+    "lat": 36.776,
+    "lat_band": "32-40 N",
+    "climate": "humid_subtropical",
+    "timing": 0.3763832279804122,
+    "beyond_the_calendar": 0.28286262704116083,
+    "level_doublings": -1.9651413682314482,
+    "temperature_alone": 0.4331058708462197,
+    "nights": 1036
+   },
+   {
+    "network": "Suffolk, Virginia",
+    "guild": "culex",
+    "lat": 36.776,
+    "lat_band": "32-40 N",
+    "climate": "humid_subtropical",
+    "timing": 0.09862620195258996,
+    "beyond_the_calendar": 0.10694640207029622,
+    "level_doublings": -1.1967259334744036,
+    "temperature_alone": 0.2987942984132285,
+    "nights": 1036
+   }
+  ]
+ },
+ "neon_latitude_bands": {
+  "floodwater": {
+   "all sites": {
+    "sites": 39,
+    "within_site": 0.6801545681443311,
+    "warm_season": 0.5017893151691671,
+    "between_sites": 0.7796108425181248,
+    "level_error_doublings_median": 0.9117466631419242,
+    "level_error_doublings_p90": 1.961733626954666
+   },
+   "south of 32 N": {
+    "sites": 7,
+    "within_site": 0.6242163315817324,
+    "warm_season": 0.5465194395956654,
+    "between_sites": 0.4761904761904762,
+    "level_error_doublings_median": 1.3600501675264918,
+    "level_error_doublings_p90": 1.946111768616739
+   },
+   "32-40 N": {
+    "sites": 15,
+    "within_site": 0.7103223702882069,
+    "warm_season": 0.50490874795014,
+    "between_sites": 0.6397058823529412,
+    "level_error_doublings_median": 1.3770323395412345,
+    "level_error_doublings_p90": 2.176696456191705
+   },
+   "40-50 N": {
+    "sites": 14,
+    "within_site": 0.7466628412513008,
+    "warm_season": 0.4126984126984127,
+    "between_sites": 0.8147058823529412,
+    "level_error_doublings_median": 0.5532298847303789,
+    "level_error_doublings_p90": 1.6176478329749155
+   },
+   "north of 50 N": {
+    "sites": 3,
+    "within_site": 0.6485324324417306,
+    "warm_season": NaN,
+    "between_sites": 0.6668859288553501,
+    "level_error_doublings_median": 0.4211752157037543,
+    "level_error_doublings_p90": 1.6321373536884851
+   }
+  },
+  "snowmelt": {
+   "all sites": {
+    "sites": 30,
+    "within_site": 0.7087024023817818,
+    "warm_season": 0.6235647291919361,
+    "between_sites": 0.8114781454289435,
+    "level_error_doublings_median": 0.5942973408739547,
+    "level_error_doublings_p90": 1.8416493974344288
+   },
+   "south of 32 N": {
+    "sites": 4,
+    "within_site": 0.3147973482524894,
+    "warm_season": 0.30668212283344587,
+    "between_sites": 0.8624886920341297,
+    "level_error_doublings_median": 0.05136038003703983,
+    "level_error_doublings_p90": 0.2982815745948999
+   },
+   "32-40 N": {
+    "sites": 7,
+    "within_site": 0.5177530411241619,
+    "warm_season": 0.5383646372792922,
+    "between_sites": 0.5335398254067854,
+    "level_error_doublings_median": 0.22130967234715923,
+    "level_error_doublings_p90": 0.9243285095981579
+   },
+   "40-50 N": {
+    "sites": 14,
+    "within_site": 0.8625137952496889,
+    "warm_season": 0.7707785180344221,
+    "between_sites": 0.6382352941176471,
+    "level_error_doublings_median": 1.2864218822098064,
+    "level_error_doublings_p90": 2.4894160913345695
+   },
+   "north of 50 N": {
+    "sites": 5,
+    "within_site": 0.8582486619106098,
+    "warm_season": 0.7107201441189949,
+    "between_sites": -0.49999999999999994,
+    "level_error_doublings_median": 1.1359452804879038,
+    "level_error_doublings_p90": 1.7273132675577987
+   }
+  },
+  "marsh": {
+   "all sites": {
+    "sites": 44,
+    "within_site": 0.4687873083524279,
+    "warm_season": 0.25750012150147045,
+    "between_sites": 0.7257084711581976,
+    "level_error_doublings_median": 0.7049815167733755,
+    "level_error_doublings_p90": 2.883160167831581
+   },
+   "south of 32 N": {
+    "sites": 7,
+    "within_site": 0.32226563604390135,
+    "warm_season": 0.14007594290586936,
+    "between_sites": 0.7142857142857144,
+    "level_error_doublings_median": 3.4548473682458622,
+    "level_error_doublings_p90": 4.526956135325366
+   },
+   "32-40 N": {
+    "sites": 17,
+    "within_site": 0.4690978636667077,
+    "warm_season": 0.2140284037615497,
+    "between_sites": 0.5000000000000001,
+    "level_error_doublings_median": 0.5899654622702168,
+    "level_error_doublings_p90": 1.3235909934089731
+   },
+   "40-50 N": {
+    "sites": 16,
+    "within_site": 0.6513139750245782,
+    "warm_season": 0.5219902650363573,
+    "between_sites": 0.7588235294117647,
+    "level_error_doublings_median": 0.5881965418503559,
+    "level_error_doublings_p90": 1.8880241304906613
+   },
+   "north of 50 N": {
+    "sites": 4,
+    "within_site": 0.8075463135343648,
+    "warm_season": -0.28186874304783094,
+    "between_sites": 0.8999999999999998,
+    "level_error_doublings_median": 0.4026388971728007,
+    "level_error_doublings_p90": 0.9126989645102386
+   }
+  },
+  "culex": {
+   "all sites": {
+    "sites": 38,
+    "within_site": 0.6724497118055213,
+    "warm_season": 0.49562254287541874,
+    "between_sites": 0.8434425980759335,
+    "level_error_doublings_median": 0.475105743729032,
+    "level_error_doublings_p90": 1.9750438737451423
+   },
+   "south of 32 N": {
+    "sites": 8,
+    "within_site": 0.5869119110153371,
+    "warm_season": 0.46748853776572297,
+    "between_sites": 0.7380952380952381,
+    "level_error_doublings_median": 1.4799256472123443,
+    "level_error_doublings_p90": 2.8193922428372677
+   },
+   "32-40 N": {
+    "sites": 17,
+    "within_site": 0.7184111236233,
+    "warm_season": 0.4732117157073928,
+    "between_sites": 0.6764705882352942,
+    "level_error_doublings_median": 1.1050559993407043,
+    "level_error_doublings_p90": 2.2095591027519754
+   },
+   "40-50 N": {
+    "sites": 13,
+    "within_site": 0.6712937068249188,
+    "warm_season": 0.5061405130337299,
+    "between_sites": 0.8205882352941177,
+    "level_error_doublings_median": 0.2813929809993253,
+    "level_error_doublings_p90": 1.1898235714109275
+   },
+   "north of 50 N": {
+    "sites": 0,
+    "within_site": NaN,
+    "warm_season": NaN,
+    "between_sites": 0.8720815992723809,
+    "level_error_doublings_median": 0.012360285598100108,
+    "level_error_doublings_p90": 0.057858376581510565
+   }
+  },
+  "standing-water total": {
+   "all sites": {
+    "sites": 45,
+    "within_site": 0.691353703559401,
+    "warm_season": 0.42249391443623996,
+    "between_sites": 0.7378970089423375,
+    "level_error_doublings_median": 0.9514387785865404,
+    "level_error_doublings_p90": 2.6576083100985364
+   },
+   "south of 32 N": {
+    "sites": 8,
+    "within_site": 0.4247263623807793,
+    "warm_season": 0.25551839621835326,
+    "between_sites": 0.7857142857142858,
+    "level_error_doublings_median": 2.5817398262822597,
+    "level_error_doublings_p90": 3.8324714241889497
+   },
+   "32-40 N": {
+    "sites": 17,
+    "within_site": 0.6841327522685671,
+    "warm_season": 0.3795691514584226,
+    "between_sites": 0.6176470588235294,
+    "level_error_doublings_median": 1.0086637451416347,
+    "level_error_doublings_p90": 1.7779960612801073
+   },
+   "40-50 N": {
+    "sites": 16,
+    "within_site": 0.7545631269517519,
+    "warm_season": 0.562570271054468,
+    "between_sites": 0.788235294117647,
+    "level_error_doublings_median": 0.6987288325983305,
+    "level_error_doublings_p90": 1.7018503652356558
+   },
+   "north of 50 N": {
+    "sites": 4,
+    "within_site": 0.809007569665153,
+    "warm_season": -0.27786429365962184,
+    "between_sites": 0.8999999999999998,
+    "level_error_doublings_median": 0.4021925509952507,
+    "level_error_doublings_p90": 0.9154091939030709
+   }
+  }
+ },
+ "rescored": {
+  "n_nights": 29412,
+  "season_abs_level": [
+   {
+    "group": "spring",
+    "n": 5280,
+    "median": 1.7411,
+    "mean": 2.2104,
+    "worst": 11.9616
+   },
+   {
+    "group": "summer",
+    "n": 15448,
+    "median": 1.585,
+    "mean": 2.0318,
+    "worst": 13.1476
+   },
+   {
+    "group": "winter",
+    "n": 1260,
+    "median": 1.3843,
+    "mean": 1.8811,
+    "worst": 11.4698
+   },
+   {
+    "group": "fall",
+    "n": 7424,
+    "median": 1.301,
+    "mean": 1.7938,
+    "worst": 12.1655
+   }
+  ],
+  "season_timing": [],
+  "year_type_abs_level": [
+   {
+    "group": "dry/cool",
+    "n": 52,
+    "median": 1.9346,
+    "mean": 2.2372,
+    "worst": 6.4485
+   },
+   {
+    "group": "wet/hot",
+    "n": 88,
+    "median": 1.6125,
+    "mean": 2.1469,
+    "worst": 7.134
+   },
+   {
+    "group": "wet/cool",
+    "n": 144,
+    "median": 1.1963,
+    "mean": 1.6493,
+    "worst": 6.4995
+   },
+   {
+    "group": "dry/hot",
+    "n": 144,
+    "median": 1.1553,
+    "mean": 1.6684,
+    "worst": 7.1645
+   }
+  ],
+  "guild_season_timing": {
+   "floodwater/spring": {
+    "n": 1320,
+    "timing": 0.3017
+   },
+   "floodwater/summer": {
+    "n": 3862,
+    "timing": 0.4056
+   },
+   "floodwater/fall": {
+    "n": 1856,
+    "timing": 0.5143
+   },
+   "snowmelt/spring": {
+    "n": 1320,
+    "timing": 0.59
+   },
+   "snowmelt/summer": {
+    "n": 3862,
+    "timing": 0.3745
+   },
+   "snowmelt/fall": {
+    "n": 1856,
+    "timing": 0.1461
+   },
+   "marsh/spring": {
+    "n": 1320,
+    "timing": 0.7103
+   },
+   "marsh/summer": {
+    "n": 3862,
+    "timing": 0.6135
+   },
+   "marsh/fall": {
+    "n": 1856,
+    "timing": 0.7505
+   },
+   "culex/spring": {
+    "n": 1320,
+    "timing": 0.5548
+   },
+   "culex/summer": {
+    "n": 3862,
+    "timing": 0.6244
+   },
+   "culex/fall": {
+    "n": 1856,
+    "timing": 0.7547
+   }
+  },
+  "rain_sign": [
+   {
+    "network": "Ada County (Boise), Idaho",
+    "guild": "floodwater",
+    "obs_vs_rain28": -0.09105955926301103,
+    "pred_vs_rain28": 0.788182433609941,
+    "sign_agree": false
+   },
+   {
+    "network": "Ada County (Boise), Idaho",
+    "guild": "snowmelt",
+    "obs_vs_rain28": 0.021746444825742065,
+    "pred_vs_rain28": 0.6882763694682921,
+    "sign_agree": true
+   },
+   {
+    "network": "Ada County (Boise), Idaho",
+    "guild": "marsh",
+    "obs_vs_rain28": -0.18742383993089987,
+    "pred_vs_rain28": 0.15847958373401128,
+    "sign_agree": false
+   },
+   {
+    "network": "Ada County (Boise), Idaho",
+    "guild": "culex",
+    "obs_vs_rain28": -0.36864728439440964,
+    "pred_vs_rain28": -0.013572879085033568,
+    "sign_agree": true
+   },
+   {
+    "network": "Collier County, Florida",
+    "guild": "floodwater",
+    "obs_vs_rain28": 0.5213191728071643,
+    "pred_vs_rain28": 0.9225920383685924,
+    "sign_agree": true
+   },
+   {
+    "network": "Collier County, Florida",
+    "guild": "snowmelt",
+    "obs_vs_rain28": NaN,
+    "pred_vs_rain28": 0.5556600159309659,
+    "sign_agree": null
+   },
+   {
+    "network": "Collier County, Florida",
+    "guild": "marsh",
+    "obs_vs_rain28": 0.05268503577826861,
+    "pred_vs_rain28": 0.3492648402709752,
+    "sign_agree": true
+   },
+   {
+    "network": "Collier County, Florida",
+    "guild": "culex",
+    "obs_vs_rain28": 0.5784943849726194,
+    "pred_vs_rain28": 0.8880513508280945,
+    "sign_agree": true
+   },
+   {
+    "network": "Columbus, Ohio",
+    "guild": "floodwater",
+    "obs_vs_rain28": 0.24033452744268308,
+    "pred_vs_rain28": 0.7994936507873255,
+    "sign_agree": true
+   },
+   {
+    "network": "Columbus, Ohio",
+    "guild": "snowmelt",
+    "obs_vs_rain28": -0.03623422937170717,
+    "pred_vs_rain28": 0.16606400886020858,
+    "sign_agree": false
+   },
+   {
+    "network": "Columbus, Ohio",
+    "guild": "marsh",
+    "obs_vs_rain28": 0.32827432311187527,
+    "pred_vs_rain28": 0.22239543366132114,
+    "sign_agree": true
+   },
+   {
+    "network": "Columbus, Ohio",
+    "guild": "culex",
+    "obs_vs_rain28": 0.2108697088531657,
+    "pred_vs_rain28": 0.4767776459914388,
+    "sign_agree": true
+   },
+   {
+    "network": "Hernando County, Florida",
+    "guild": "floodwater",
+    "obs_vs_rain28": 0.6543523852863095,
+    "pred_vs_rain28": 0.9007478558631568,
+    "sign_agree": true
+   },
+   {
+    "network": "Hernando County, Florida",
+    "guild": "snowmelt",
+    "obs_vs_rain28": -0.08340276622005137,
+    "pred_vs_rain28": 0.5568795259132575,
+    "sign_agree": false
+   },
+   {
+    "network": "Hernando County, Florida",
+    "guild": "marsh",
+    "obs_vs_rain28": 0.2549514260296148,
+    "pred_vs_rain28": 0.32061268010272254,
+    "sign_agree": true
+   },
+   {
+    "network": "Hernando County, Florida",
+    "guild": "culex",
+    "obs_vs_rain28": 0.41726930416872904,
+    "pred_vs_rain28": 0.8386782187543553,
+    "sign_agree": true
+   },
+   {
+    "network": "Las Vegas, Nevada",
+    "guild": "floodwater",
+    "obs_vs_rain28": 0.27573812617091925,
+    "pred_vs_rain28": 0.6392271214158549,
+    "sign_agree": true
+   },
+   {
+    "network": "Las Vegas, Nevada",
+    "guild": "snowmelt",
+    "obs_vs_rain28": 0.19008510306615667,
+    "pred_vs_rain28": -0.10092530077177994,
+    "sign_agree": false
+   },
+   {
+    "network": "Las Vegas, Nevada",
+    "guild": "marsh",
+    "obs_vs_rain28": 0.05587154826056885,
+    "pred_vs_rain28": -0.7707595655954221,
+    "sign_agree": false
+   },
+   {
+    "network": "Las Vegas, Nevada",
+    "guild": "culex",
+    "obs_vs_rain28": 0.07915976644149042,
+    "pred_vs_rain28": 0.6578295188812535,
+    "sign_agree": true
+   },
+   {
+    "network": "Lee County, Florida",
+    "guild": "floodwater",
+    "obs_vs_rain28": 0.5860048141530247,
+    "pred_vs_rain28": 0.8827299521408866,
+    "sign_agree": true
+   },
+   {
+    "network": "Lee County, Florida",
+    "guild": "snowmelt",
+    "obs_vs_rain28": NaN,
+    "pred_vs_rain28": 0.3147827847426352,
+    "sign_agree": null
+   },
+   {
+    "network": "Lee County, Florida",
+    "guild": "marsh",
+    "obs_vs_rain28": 0.4301117556198018,
+    "pred_vs_rain28": 0.41785381386413006,
+    "sign_agree": true
+   },
+   {
+    "network": "Lee County, Florida",
+    "guild": "culex",
+    "obs_vs_rain28": 0.6008222863805587,
+    "pred_vs_rain28": 0.8444020444841852,
+    "sign_agree": true
+   },
+   {
+    "network": "Manatee County, Florida",
+    "guild": "floodwater",
+    "obs_vs_rain28": 0.5214611882011372,
+    "pred_vs_rain28": 0.8857154241914482,
+    "sign_agree": true
+   },
+   {
+    "network": "Manatee County, Florida",
+    "guild": "snowmelt",
+    "obs_vs_rain28": 0.04502362447893141,
+    "pred_vs_rain28": 0.3432827613109153,
+    "sign_agree": true
+   },
+   {
+    "network": "Manatee County, Florida",
+    "guild": "marsh",
+    "obs_vs_rain28": 0.1993534238195637,
+    "pred_vs_rain28": 0.3906201157939167,
+    "sign_agree": true
+   },
+   {
+    "network": "Manatee County, Florida",
+    "guild": "culex",
+    "obs_vs_rain28": 0.5781104593361428,
+    "pred_vs_rain28": 0.8371813747383927,
+    "sign_agree": true
+   },
+   {
+    "network": "Maryland statewide",
+    "guild": "floodwater",
+    "obs_vs_rain28": 0.2604407328255173,
+    "pred_vs_rain28": 0.6761610081075611,
+    "sign_agree": true
+   },
+   {
+    "network": "Maryland statewide",
+    "guild": "snowmelt",
+    "obs_vs_rain28": -0.024503926709255473,
+    "pred_vs_rain28": 0.28229131863279205,
+    "sign_agree": false
+   },
+   {
+    "network": "Maryland statewide",
+    "guild": "marsh",
+    "obs_vs_rain28": -0.1077731241065909,
+    "pred_vs_rain28": 0.184027050320899,
+    "sign_agree": false
+   },
+   {
+    "network": "Maryland statewide",
+    "guild": "culex",
+    "obs_vs_rain28": 0.06310771204192953,
+    "pred_vs_rain28": 0.34667034016597437,
+    "sign_agree": true
+   },
+   {
+    "network": "Norfolk County, Massachusetts",
+    "guild": "floodwater",
+    "obs_vs_rain28": 0.34361387522856557,
+    "pred_vs_rain28": 0.6446245088276259,
+    "sign_agree": true
+   },
+   {
+    "network": "Norfolk County, Massachusetts",
+    "guild": "snowmelt",
+    "obs_vs_rain28": 0.6796776359503853,
+    "pred_vs_rain28": 0.6586513429837616,
+    "sign_agree": true
+   },
+   {
+    "network": "Norfolk County, Massachusetts",
+    "guild": "marsh",
+    "obs_vs_rain28": 0.7583202763664895,
+    "pred_vs_rain28": 0.7566649356896785,
+    "sign_agree": true
+   },
+   {
+    "network": "Norfolk County, Massachusetts",
+    "guild": "culex",
+    "obs_vs_rain28": 0.534849284996999,
+    "pred_vs_rain28": 0.31895801146343267,
+    "sign_agree": true
+   },
+   {
+    "network": "Orange County, Florida",
+    "guild": "floodwater",
+    "obs_vs_rain28": 0.4449692449351169,
+    "pred_vs_rain28": 0.8246802988736657,
+    "sign_agree": true
+   },
+   {
+    "network": "Orange County, Florida",
+    "guild": "snowmelt",
+    "obs_vs_rain28": NaN,
+    "pred_vs_rain28": 0.2945629933275327,
+    "sign_agree": null
+   },
+   {
+    "network": "Orange County, Florida",
+    "guild": "marsh",
+    "obs_vs_rain28": 0.09564291439442131,
+    "pred_vs_rain28": 0.3858149504971295,
+    "sign_agree": true
+   },
+   {
+    "network": "Orange County, Florida",
+    "guild": "culex",
+    "obs_vs_rain28": 0.37339870924496477,
+    "pred_vs_rain28": 0.7690227859134929,
+    "sign_agree": true
+   },
+   {
+    "network": "Riverside County, California",
+    "guild": "floodwater",
+    "obs_vs_rain28": 0.25797522465043904,
+    "pred_vs_rain28": 0.5452973320480488,
+    "sign_agree": true
+   },
+   {
+    "network": "Riverside County, California",
+    "guild": "snowmelt",
+    "obs_vs_rain28": NaN,
+    "pred_vs_rain28": 0.24208139079243413,
+    "sign_agree": null
+   },
+   {
+    "network": "Riverside County, California",
+    "guild": "marsh",
+    "obs_vs_rain28": -0.26044843173160614,
+    "pred_vs_rain28": 0.1752907634124852,
+    "sign_agree": false
+   },
+   {
+    "network": "Riverside County, California",
+    "guild": "culex",
+    "obs_vs_rain28": -0.015146194266327496,
+    "pred_vs_rain28": 0.5685832299561173,
+    "sign_agree": false
+   },
+   {
+    "network": "Salt Lake City, Utah",
+    "guild": "floodwater",
+    "obs_vs_rain28": -0.36531638008254536,
+    "pred_vs_rain28": 0.30407600047285066,
+    "sign_agree": false
+   },
+   {
+    "network": "Salt Lake City, Utah",
+    "guild": "snowmelt",
+    "obs_vs_rain28": 0.13140820174988552,
+    "pred_vs_rain28": 0.49645054194707033,
+    "sign_agree": true
+   },
+   {
+    "network": "Salt Lake City, Utah",
+    "guild": "marsh",
+    "obs_vs_rain28": -0.6747986280660236,
+    "pred_vs_rain28": 0.02296657050162339,
+    "sign_agree": false
+   },
+   {
+    "network": "Salt Lake City, Utah",
+    "guild": "culex",
+    "obs_vs_rain28": -0.6911346254314001,
+    "pred_vs_rain28": -0.5896478054919597,
+    "sign_agree": true
+   },
+   {
+    "network": "South Bend, Indiana",
+    "guild": "floodwater",
+    "obs_vs_rain28": 0.12566595236120717,
+    "pred_vs_rain28": 0.2942306492679714,
+    "sign_agree": true
+   },
+   {
+    "network": "South Bend, Indiana",
+    "guild": "snowmelt",
+    "obs_vs_rain28": -0.15349589596189786,
+    "pred_vs_rain28": 0.14668987755407187,
+    "sign_agree": false
+   },
+   {
+    "network": "South Bend, Indiana",
+    "guild": "marsh",
+    "obs_vs_rain28": -0.00417784772134173,
+    "pred_vs_rain28": 0.10413075184102012,
+    "sign_agree": false
+   },
+   {
+    "network": "South Bend, Indiana",
+    "guild": "culex",
+    "obs_vs_rain28": 0.10926983322948433,
+    "pred_vs_rain28": 0.31666213836949914,
+    "sign_agree": true
+   },
+   {
+    "network": "Suffolk, Virginia",
+    "guild": "floodwater",
+    "obs_vs_rain28": 0.3051221321475902,
+    "pred_vs_rain28": 0.5607673555302327,
+    "sign_agree": true
+   },
+   {
+    "network": "Suffolk, Virginia",
+    "guild": "snowmelt",
+    "obs_vs_rain28": 0.039367429801975,
+    "pred_vs_rain28": 0.19005122545710088,
+    "sign_agree": true
+   },
+   {
+    "network": "Suffolk, Virginia",
+    "guild": "marsh",
+    "obs_vs_rain28": 0.06559837889013741,
+    "pred_vs_rain28": 0.19202671813499797,
+    "sign_agree": true
+   },
+   {
+    "network": "Suffolk, Virginia",
+    "guild": "culex",
+    "obs_vs_rain28": 0.09608437893057165,
+    "pred_vs_rain28": 0.2820520907623514,
+    "sign_agree": true
+   }
+  ]
+ },
+ "chicago_rain": {
+  "available": true,
+  "between_years_scorecard": -0.09473684210526315,
+  "weekly_obs_vs_rain28": 0.08385402539883278,
+  "weekly_pred_vs_rain28": 0.17429488269856394,
+  "season_obs_vs_rain": -0.28421052631578947,
+  "season_pred_vs_rain": 0.3443609022556391,
+  "n_weeks": 368,
+  "years": [
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "note": "Chicago gravid-trap Culex are storm-drain pipiens/restuans. A positive rain association in the model and a negative one in the traps is the known wrong-sign failure."
+ },
+ "top_failures": [
+  {
+   "pattern": "Town level error is largest in the arid West and a few eastern towns",
+   "evidence": "Salt Lake City, Utah floodwater level -6.34 doublings",
+   "detail": [
+    {
+     "network": "Salt Lake City, Utah",
+     "guild": "floodwater",
+     "level_doublings": -6.344526127983611,
+     "timing": 0.18956846232015734,
+     "climate": "arid_west"
+    },
+    {
+     "network": "Salt Lake City, Utah",
+     "guild": "culex",
+     "level_doublings": -6.085317168441249,
+     "timing": 0.7955676895432573,
+     "climate": "arid_west"
+    },
+    {
+     "network": "Norfolk County, Massachusetts",
+     "guild": "culex",
+     "level_doublings": -5.557957257787124,
+     "timing": 0.7614982578397214,
+     "climate": "continental"
+    },
+    {
+     "network": "Suffolk, Virginia",
+     "guild": "snowmelt",
+     "level_doublings": -5.4372030826525215,
+     "timing": 0.6819160169990928,
+     "climate": "humid_subtropical"
+    },
+    {
+     "network": "Riverside County, California",
+     "guild": "culex",
+     "level_doublings": -4.9099672508802445,
+     "timing": 0.29810479616955665,
+     "climate": "arid_west"
+    },
+    {
+     "network": "Orange County, Florida",
+     "guild": "culex",
+     "level_doublings": 4.872195729490066,
+     "timing": 0.529754376400263,
+     "climate": "humid_subtropical"
+    },
+    {
+     "network": "Orange County, Florida",
+     "guild": "floodwater",
+     "level_doublings": 4.810523909640073,
+     "timing": 0.5323564529929529,
+     "climate": "humid_subtropical"
+    },
+    {
+     "network": "Salt Lake City, Utah",
+     "guild": "marsh",
+     "level_doublings": -4.112209516089677,
+     "timing": -0.02414382100759879,
+     "climate": "arid_west"
+    }
+   ]
+  },
+  {
+   "pattern": "Floodwater and marsh timing fail in dry western towns",
+   "evidence": "lowest timing Las Vegas, Nevada marsh -0.14",
+   "detail": [
+    {
+     "network": "Las Vegas, Nevada",
+     "guild": "marsh",
+     "timing": -0.1355678438733631,
+     "climate": "arid_west"
+    },
+    {
+     "network": "Salt Lake City, Utah",
+     "guild": "marsh",
+     "timing": -0.02414382100759879,
+     "climate": "arid_west"
+    },
+    {
+     "network": "Ada County (Boise), Idaho",
+     "guild": "floodwater",
+     "timing": 0.06498273896029721,
+     "climate": "arid_west"
+    },
+    {
+     "network": "Suffolk, Virginia",
+     "guild": "culex",
+     "timing": 0.09862620195258996,
+     "climate": "humid_subtropical"
+    },
+    {
+     "network": "Columbus, Ohio",
+     "guild": "marsh",
+     "timing": 0.09957946764619421,
+     "climate": "continental"
+    },
+    {
+     "network": "Ada County (Boise), Idaho",
+     "guild": "marsh",
+     "timing": 0.1097025124358752,
+     "climate": "arid_west"
+    },
+    {
+     "network": "Maryland statewide",
+     "guild": "culex",
+     "timing": 0.11978258975345929,
+     "climate": "humid_subtropical"
+    },
+    {
+     "network": "South Bend, Indiana",
+     "guild": "snowmelt",
+     "timing": 0.12730370994290618,
+     "climate": "continental"
+    }
+   ]
+  },
+  {
+   "pattern": "Chicago between-years Culex: rain sign disagrees with storm-drain traps",
+   "evidence": "scorecard between-years -0.09473684210526315; season rain vs observed -0.28421052631578947; season rain vs model 0.3443609022556391",
+   "detail": {
+    "available": true,
+    "between_years_scorecard": -0.09473684210526315,
+    "weekly_obs_vs_rain28": 0.08385402539883278,
+    "weekly_pred_vs_rain28": 0.17429488269856394,
+    "season_obs_vs_rain": -0.28421052631578947,
+    "season_pred_vs_rain": 0.3443609022556391,
+    "n_weeks": 368,
+    "years": [
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "note": "Chicago gravid-trap Culex are storm-drain pipiens/restuans. A positive rain association in the model and a negative one in the traps is the known wrong-sign failure."
+   }
+  },
+  {
+   "pattern": "Rain-catch sign errors outside Chicago",
+   "evidence": "14 network-guild pairs where 28-day rain correlates with opposite signs",
+   "detail": [
+    {
+     "network": "Ada County (Boise), Idaho",
+     "guild": "floodwater",
+     "obs_vs_rain28": -0.09105955926301103,
+     "pred_vs_rain28": 0.788182433609941,
+     "sign_agree": false
+    },
+    {
+     "network": "Las Vegas, Nevada",
+     "guild": "marsh",
+     "obs_vs_rain28": 0.05587154826056885,
+     "pred_vs_rain28": -0.7707595655954221,
+     "sign_agree": false
+    },
+    {
+     "network": "Salt Lake City, Utah",
+     "guild": "marsh",
+     "obs_vs_rain28": -0.6747986280660236,
+     "pred_vs_rain28": 0.02296657050162339,
+     "sign_agree": false
+    },
+    {
+     "network": "Salt Lake City, Utah",
+     "guild": "floodwater",
+     "obs_vs_rain28": -0.36531638008254536,
+     "pred_vs_rain28": 0.30407600047285066,
+     "sign_agree": false
+    },
+    {
+     "network": "Hernando County, Florida",
+     "guild": "snowmelt",
+     "obs_vs_rain28": -0.08340276622005137,
+     "pred_vs_rain28": 0.5568795259132575,
+     "sign_agree": false
+    },
+    {
+     "network": "Riverside County, California",
+     "guild": "culex",
+     "obs_vs_rain28": -0.015146194266327496,
+     "pred_vs_rain28": 0.5685832299561173,
+     "sign_agree": false
+    },
+    {
+     "network": "Riverside County, California",
+     "guild": "marsh",
+     "obs_vs_rain28": -0.26044843173160614,
+     "pred_vs_rain28": 0.1752907634124852,
+     "sign_agree": false
+    },
+    {
+     "network": "Ada County (Boise), Idaho",
+     "guild": "marsh",
+     "obs_vs_rain28": -0.18742383993089987,
+     "pred_vs_rain28": 0.15847958373401128,
+     "sign_agree": false
+    },
+    {
+     "network": "Maryland statewide",
+     "guild": "snowmelt",
+     "obs_vs_rain28": -0.024503926709255473,
+     "pred_vs_rain28": 0.28229131863279205,
+     "sign_agree": false
+    },
+    {
+     "network": "South Bend, Indiana",
+     "guild": "snowmelt",
+     "obs_vs_rain28": -0.15349589596189786,
+     "pred_vs_rain28": 0.14668987755407187,
+     "sign_agree": false
+    }
+   ]
+  },
+  {
+   "pattern": "Absolute level error by season",
+   "evidence": "worst season median |level| spring 1.7411",
+   "detail": [
+    {
+     "group": "spring",
+     "n": 5280,
+     "median": 1.7411,
+     "mean": 2.2104,
+     "worst": 11.9616
+    },
+    {
+     "group": "summer",
+     "n": 15448,
+     "median": 1.585,
+     "mean": 2.0318,
+     "worst": 13.1476
+    },
+    {
+     "group": "winter",
+     "n": 1260,
+     "median": 1.3843,
+     "mean": 1.8811,
+     "worst": 11.4698
+    },
+    {
+     "group": "fall",
+     "n": 7424,
+     "median": 1.301,
+     "mean": 1.7938,
+     "worst": 12.1655
+    }
+   ]
+  }
+ ]
+}

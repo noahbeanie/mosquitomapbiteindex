@@ -26,7 +26,7 @@ def cache_path(key: str) -> Path:
 
 
 def fetch_daily(lat: float, lon: float, start: date, end: date, key: str,
-                pause_s: float = 0.25) -> List[DailyWeather]:
+                pause_s: float = 1.1) -> List[DailyWeather]:
     path = cache_path(key)
     if path.exists():
         payload = json.loads(path.read_text())
@@ -35,11 +35,22 @@ def fetch_daily(lat: float, lon: float, start: date, end: date, key: str,
         "latitude": lat, "longitude": lon, "daily": openmeteo.DAILY_VARS,
         "timezone": "auto", "start_date": start.isoformat(), "end_date": end.isoformat(),
     }
-    payload = openmeteo._get(openmeteo.ARCHIVE_URL, params, retries=8, timeout=90.0)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(payload) + "\n")
-    time.sleep(pause_s)
-    return openmeteo.parse_daily(payload)
+    last_err: Optional[Exception] = None
+    delay = 8.0
+    for attempt in range(10):
+        try:
+            payload = openmeteo._get(openmeteo.ARCHIVE_URL, params, retries=4, timeout=90.0)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps(payload) + "\n")
+            time.sleep(pause_s)
+            return openmeteo.parse_daily(payload)
+        except RuntimeError as err:
+            last_err = err
+            if "429" not in str(err) and "Too Many" not in str(err):
+                raise
+            time.sleep(delay)
+            delay = min(delay * 1.6, 90.0)
+    raise RuntimeError(f"Open-Meteo rate-limited after retries for {key}: {last_err}")
 
 
 def season_slice(days: List[DailyWeather], year: int, start_md: Tuple[int, int] = (6, 1),

@@ -89,11 +89,13 @@ def bootstrap_spearman(x: Sequence[float], y: Sequence[float], n_boot: int = 100
         value = spearman_pairs(sample)
         if value == value:
             stats.append(value)
-    if len(stats) < n_boot // 2:
+    if not stats:
         return out
     stats.sort()
     lo_i = int(math.floor((alpha / 2.0) * (len(stats) - 1)))
     hi_i = int(math.ceil((1.0 - alpha / 2.0) * (len(stats) - 1)))
+    lo_i = max(0, min(lo_i, len(stats) - 1))
+    hi_i = max(0, min(hi_i, len(stats) - 1))
     out["ci_low"] = stats[lo_i]
     out["ci_high"] = stats[hi_i]
     return out

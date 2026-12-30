@@ -39,7 +39,8 @@ sys.path.insert(0, str(HERE))
 
 from fetch_arbonet import FOLDER, fetch_all, load_csv  # noqa: E402
 from model_signal import packaged_catch, season_mean, season_temp  # noqa: E402
-from stdlib_stats import bootstrap_spearman, median  # noqa: E402
+from stdlib_stats import bootstrap_spearman, median, spearman_pairs  # noqa: E402
+from signal_cache import load as load_signal, save as save_signal  # noqa: E402
 from weather_cache import fetch_daily  # noqa: E402
 
 RESULTS = HERE / "results" / "arbonet_culex_test.json"
@@ -186,6 +187,9 @@ def county_sample(centroids: Dict[str, Tuple[float, float, str]],
 
 
 def score_place(lat: float, lon: float, key: str) -> Optional[Dict[int, Dict[str, float]]]:
+    cached = load_signal(key)
+    if cached:
+        return cached
     days = fetch_daily(lat, lon, START, END, key)
     catch = packaged_catch(days, lat, lon)
     if not catch or catch.get("culex") is None:
@@ -197,6 +201,7 @@ def score_place(lat: float, lon: float, key: str) -> Optional[Dict[int, Dict[str
         if culex is None or temp is None:
             continue
         out[year] = {"culex": culex, "temperature": temp}
+    save_signal(key, out)
     return out
 
 
@@ -216,8 +221,7 @@ def within_place_median(rows: List[Dict[str, float]], place_key: str,
     for group in by.values():
         if len(group) < 8:
             continue
-        rho = bootstrap_spearman([r[x_key] for r in group], [r[y_key] for r in group],
-                                 n_boot=1, seed=1)["rho"]
+        rho = spearman_pairs([(r[x_key], r[y_key]) for r in group])
         if rho == rho:
             rhos.append(rho)
     return {"places": float(len(rhos)), "median_rho": round(median(rhos), 4) if rhos else float("nan")}
@@ -322,10 +326,10 @@ def main() -> None:
     county_c = report["county"]["pooled_culex"]["rho"]  # type: ignore[index]
     county_t = report["county"]["pooled_temperature"]["rho"]  # type: ignore[index]
     report["scorecard"] = {
-        "ArboNET / state neuroinvasive incidence vs Culex, Spearman": [state_c, True],
-        "ArboNET / state neuroinvasive incidence vs temperature, Spearman": [state_t, True],
-        "ArboNET / county sample incidence vs Culex, Spearman": [county_c, True],
-        "ArboNET / county sample incidence vs temperature, Spearman": [county_t, True],
+        "state incidence vs Culex, Spearman": [state_c, True],
+        "state incidence vs temperature, Spearman": [state_t, True],
+        "county sample incidence vs Culex, Spearman": [county_c, True],
+        "county sample incidence vs temperature, Spearman": [county_t, True],
     }
     RESULTS.write_text(json.dumps(report, indent=1) + "\n")
     print(json.dumps({k: report[k] for k in ("state", "county", "scorecard")}, indent=1))

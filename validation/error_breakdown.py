@@ -201,8 +201,8 @@ def rescore_towns() -> Dict[str, object]:
         summer_rain = {}
         summer_temp = {}
         for year in sorted({d.year for d in nights}):
-            summer_rain[year] = sum(d.precip_mm for d in days if d.day.year == year and d.month in (6, 7, 8))
-            temps = [d.tmean_c for d in days if d.day.year == year and d.month in (6, 7, 8)]
+            summer_rain[year] = sum(d.precip_mm for d in days if d.day.year == year and d.day.month in (6, 7, 8))
+            temps = [d.tmean_c for d in days if d.day.year == year and d.day.month in (6, 7, 8)]
             summer_temp[year] = mean(temps) if temps else float("nan")
         rain_med = median([v for v in summer_rain.values() if v == v])
         temp_med = median([v for v in summer_temp.values() if v == v])

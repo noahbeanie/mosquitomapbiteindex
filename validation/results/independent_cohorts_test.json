@@ -1,0 +1,176 @@
+{
+ "model": "v1.0.1 packaged, zero-shot, never trained on this cohort",
+ "cohort": "Florida Keys MCD Marathon area CDC light traps, Murray 2022",
+ "doi": "https://doi.org/10.3897/rio.8.e96714",
+ "license": "CC0",
+ "meta": {
+  "collections_used_nights": 400,
+  "trap_locations": 12,
+  "years": [
+   2018,
+   2019,
+   2020,
+   2021
+  ],
+  "skipped_bad_dates": 0,
+  "female_columns": 40
+ },
+ "guilds": {
+  "floodwater": {
+   "nights": 400.0,
+   "timing": 0.582,
+   "beyond_the_calendar": 0.3071,
+   "level_doublings": 1.3155,
+   "mean_per_trap_night": 31.9154,
+   "temperature_alone": 0.5024
+  },
+  "marsh": {
+   "nights": 400.0,
+   "timing": 0.0053,
+   "beyond_the_calendar": 0.0252,
+   "level_doublings": 3.08,
+   "mean_per_trap_night": 6.7457,
+   "temperature_alone": 0.0604
+  },
+  "culex": {
+   "nights": 400.0,
+   "timing": 0.2384,
+   "beyond_the_calendar": -0.0504,
+   "level_doublings": 5.2605,
+   "mean_per_trap_night": 2.2435,
+   "temperature_alone": 0.1986
+  }
+ },
+ "availability": {
+  "mmcd": {
+   "source": "Metropolitan Mosquito Control District, Twin Cities",
+   "availability": "partial",
+   "automatic_trap_night_fetch": false,
+   "reason": "Trap maps prohibit bulk extraction. Dashboards are interactive. Annual PDFs give yearly district means and some species tables, not a reusable nightly trap series.",
+   "license": "Public agency reports; map pages prohibit scraping. Do not redistribute extracted dashboard data.",
+   "years_in_reports": "CO2 network described as running for decades; machine-readable nightly files are not posted.",
+   "species_detail": "Annual reports: species groups in CO2 traps; species totals for NJ traps and 15 long-term CO2 traps.",
+   "reports_cached": [
+    {
+     "year": 2019,
+     "url": "https://www.mmcd.org/docs/publications/TAB-Final-2019.pdf",
+     "bytes": 4265189
+    },
+    {
+     "year": 2020,
+     "url": "https://www.mmcd.org/docs/publications/TAB-Final-2020.pdf",
+     "bytes": 6953876
+    },
+    {
+     "year": 2021,
+     "url": "https://www.mmcd.org/docs/publications/TAB-Final-2021.pdf",
+     "bytes": 6470552
+    },
+    {
+     "year": 2023,
+     "url": "https://www.mmcd.org/docs/publications/TAB-Final-2023.pdf",
+     "bytes": 24938306
+    }
+   ],
+   "reports_failed": [],
+   "probes": {
+    "metrics_dashboard": "https://metrics.mmcd.org/",
+    "district_maps": "https://mmcd.org/district-maps/",
+    "co2_weekly_updates": "https://mmcd.org/tag/co2-traps/"
+   }
+  },
+  "vectorsurv": {
+   "source": "California VectorSurv / CalSurv",
+   "availability": "needs account",
+   "agency_account_for_trap_export": true,
+   "open_data_portal": "https://opendata.vectorsurv.org/ requires visitor registration and email verification; data are aggregated and lagged 18 months.",
+   "public_maps": "maps.vectorsurv.org shows detections, not trap abundance downloads.",
+   "automatic_fetch": false,
+   "license": "CalSurv data policy: permission required before use; cite CalSurv and contributing agencies.",
+   "already_on_scorecard": "Riverside County via VecDyn, not VectorSurv.",
+   "probes": {
+    "gateway": {
+     "url": "https://gateway.vectorsurv.org/",
+     "ok": false,
+     "error": "GET failed for https://gateway.vectorsurv.org/: HTTP Error 504: Gateway Time-out"
+    },
+    "maps": {
+     "url": "https://maps.vectorsurv.org/",
+     "ok": true,
+     "bytes": 5055,
+     "snippet": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"/><meta name=\"theme-color\" content=\"#"
+    },
+    "open_data_portal": {
+     "url": "https://opendata.vectorsurv.org/",
+     "ok": true,
+     "bytes": 1289,
+     "snippet": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"/><meta name=\"theme-color\" content=\"#"
+    },
+    "docs": {
+     "url": "https://vectorsurv.org/starting/",
+     "ok": true,
+     "bytes": 66611,
+     "snippet": "<!doctype html>\n<html lang=\"en-US\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n    <meta name=\"viewport\" content=\"width=devic"
+    },
+    "data_policy": {
+     "url": "https://vectorsurv.org/assets/files/calsurv_data_policy.pdf",
+     "ok": true,
+     "bytes": 98343,
+     "snippet": "%PDF-1.6\r%\ufffd\ufffd\ufffd\ufffd\r\n68 0 obj\r<</Linearized 1/L 98343/O 70/E 71399/N 4/T 97967/H [ 488 301]>>\rendobj\r                   \r87 0 obj\r<</DecodeParms<</Columns 4/Predictor 12>>/Filter/FlateD"
+    },
+    "california_gateway": {
+     "url": "https://ca.vectorsurv.org/",
+     "ok": false,
+     "error": "GET failed for https://ca.vectorsurv.org/: HTTP Error 504: Gateway Time-out"
+    }
+   }
+  },
+  "florida": {
+   "keys_marathon": {
+    "availability": "available",
+    "automatic_fetch": true,
+    "license": "CC0",
+    "years": "2018-2021",
+    "format": "CSV, one row per trap collection, species M/F/Total",
+    "citation": "Murray HL (2022) RIO 8:e96714",
+    "doi": "https://doi.org/10.3897/rio.8.e96714",
+    "file": "cache/independent_florida/marathon_area_trap_data_2018_2021.csv",
+    "bytes": 920536
+   },
+   "already_used_not_new": {
+    "Lee County, Florida": "On the 14-network town scorecard (VecDyn).",
+    "Manatee County, Florida": "On the town scorecard and Florida districts test (Zenodo CC BY 4.0).",
+    "Orange County, Florida": "On the town scorecard and Florida districts test (Zenodo CC BY 4.0).",
+    "Anastasia / St Augustine": "Container Aedes BG-Sentinel test (Zenodo CC BY 4.0)."
+   },
+   "lee_county_live_gis": {
+    "url": "https://www.arcgis.com/sharing/rest/content/items/6e877730519546a8a892173129b5bbf0?f=json",
+    "ok": true,
+    "bytes": 1254,
+    "snippet": "{\"id\":\"6e877730519546a8a892173129b5bbf0\",\"owner\":\"erik.suring_ODFW\",\"ownerId\":\"5fdec60b186a4cb491a835117a113aa8\",\"orgId\":\"uUvqNMGPm7axC2dD\",\"created\":1696027621000,\"modified\":1697483411000,\"guid\":null,\"name\":\"LCM_AdultTrap_2023.zip\",\"title\""
+   },
+   "polk_trapresults": {
+    "url": "https://gis.polkfl.gov/hosting/rest/services/FieldSeekerMosquito/FieldSeekerSurveillance/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json",
+    "ok": true,
+    "bytes": 11,
+    "snippet": "{\"count\":0}"
+   },
+   "lee_note": "Lee County MCD publishes maps and takes public-records requests. A 2023 ArcGIS adult-trap item exists; the town scorecard already holds Lee County 2008-2018 from VecDyn, so it is not a new cohort."
+  }
+ },
+ "not_scored": {
+  "MMCD Twin Cities": "No automatic public trap-night download; maps prohibit scraping.",
+  "California VectorSurv": "Trap export needs an agency account; open-data portal needs registration and email verification.",
+  "Lee / Manatee / Orange / Anastasia": "Already on existing scorecards; not reused as a new cohort."
+ },
+ "scorecard": {
+  "Keys timing, median over guilds": [
+   0.2383904452052031,
+   true
+  ],
+  "Keys level error, doublings (median)": [
+   3.080038042490472,
+   false
+  ]
+ }
+}

@@ -64,7 +64,7 @@ def fetch_all(force: bool = False) -> Dict[str, Path]:
     gaz_zip = FOLDER / "2024_Gaz_counties_national.zip"
     download(GAZETTEER, gaz_zip, pause_s=0.6, force=force)
     gaz_txt = FOLDER / "county_centroids.csv"
-    if force or not gaz_txt.exists():
+    if force or not gaz_txt.exists() or gaz_txt.stat().st_size < 1000:
         write_centroids(gaz_zip, gaz_txt)
     out["centroids"] = gaz_txt
     pop = FOLDER / "state_population.csv"
@@ -92,14 +92,15 @@ def write_centroids(zip_path: Path, dest: Path) -> None:
     with dest.open("w", newline="") as handle:
         writer = csv.writer(handle)
         writer.writerow(["fips", "name", "lat", "lon", "aland_m2"])
-        for row in reader:
-            fips = (row.get("GEOID") or row.get("GEOID ") or "").strip()
-            lat = (row.get("INTPTLAT") or row.get("INTPTLAT ") or "").strip()
-            lon = (row.get("INTPTLONG") or row.get("INTPTLONG ") or "").strip()
+        for raw in reader:
+            row = {(k or "").strip(): (v or "").strip() for k, v in raw.items()}
+            fips = row.get("GEOID") or ""
+            lat = row.get("INTPTLAT") or ""
+            lon = row.get("INTPTLONG") or ""
             if not fips or not lat or not lon:
                 continue
-            writer.writerow([fips.zfill(5), (row.get("NAME") or "").strip(),
-                             lat, lon, (row.get("ALAND") or "").strip()])
+            writer.writerow([fips.zfill(5), row.get("NAME") or "",
+                             lat, lon, row.get("ALAND") or ""])
 
 
 def load_csv(path: Path) -> List[Dict[str, str]]:

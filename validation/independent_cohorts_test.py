@@ -225,8 +225,8 @@ def main() -> None:
               f"level {scores['level_doublings']:+.2f} d  temp {scores['temperature_alone']:+.2f}")
     if timing_vals:
         report["scorecard"] = {
-            "independent Keys / timing, median over guilds": [sorted(timing_vals)[len(timing_vals) // 2], True],
-            "independent Keys / level error, doublings (median)": [sorted(level_vals)[len(level_vals) // 2], False],
+            "Keys timing, median over guilds": [sorted(timing_vals)[len(timing_vals) // 2], True],
+            "Keys level error, doublings (median)": [sorted(level_vals)[len(level_vals) // 2], False],
         }
     RESULTS.write_text(json.dumps(report, indent=1) + "\n")
     print(f"wrote {RESULTS.relative_to(HERE.parent)}")

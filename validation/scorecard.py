@@ -104,7 +104,9 @@ def towns(out: Dict[str, Tuple[float, bool]]) -> None:
 EXTRA = (("human_biting_test.json", "bites on people"), ("florida_districts_test.json", "towns"),
          ("town_networks_test.json", "towns"), ("trap_level_test.json", "towns"),
          ("northern_diel_test.json", "time of day"), ("vectabundance_test.json", "container Aedes"),
-         ("tiger_mosquito_test.json", "container Aedes"))
+         ("tiger_mosquito_test.json", "container Aedes"),
+         ("arbonet_culex_test.json", "ArboNET"),
+         ("independent_cohorts_test.json", "independent cohorts"))
 
 
 def other_tests(out: Dict[str, Tuple[float, bool]]) -> None:
