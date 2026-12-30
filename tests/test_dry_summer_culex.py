@@ -9,9 +9,13 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "validation"))
 
 from dry_summer_culex import (  # noqa: E402
+    NIGHT_HOURS,
     blend,
     dry_summer_weight,
+    duan_smear,
     fit_linear,
+    level_error_night,
+    per_trap_night,
     predict_linear,
     prior_winter_precip_mm,
     summer_precip_mm,
@@ -70,6 +74,27 @@ class DrySummerRule(unittest.TestCase):
         self.assertIsNotNone(coef)
         pred = predict_linear(coef, {"t14": 20.0}, ["t14"])
         self.assertAlmostEqual(pred, math_exp(2.0), places=5)
+
+    def test_level_and_blend_use_per_trap_night(self):
+        # A per-hour catch of 1 is 15.4 per trap-night. Level error must not
+        # multiply a prediction that is already per trap-night by 15.4 again.
+        obs = [15.4, 15.4]
+        pred_night = [per_trap_night(1.0), per_trap_night(1.0)]
+        self.assertAlmostEqual(level_error_night(pred_night, obs), 0.0, places=6)
+        blended = blend(per_trap_night(1.0), 15.4, 0.5)
+        self.assertAlmostEqual(blended, 15.4, places=6)
+        self.assertEqual(blend(per_trap_night(2.0), 99.0, dry_summer_weight(90.0)), per_trap_night(2.0))
+
+    def test_smearing_corrects_log_back_transform_bias(self):
+        obs = [1.0, 2.0, 4.0, 8.0]
+        fitted_log = [0.0, 0.0, 0.0, 0.0]
+        smear = duan_smear(obs, fitted_log)
+        raw = [predict_linear([0.0], {}, []) for _ in obs]
+        corrected = [predict_linear([0.0], {}, [], smear) for _ in obs]
+        raw_err = abs(sum(raw) / len(raw) - sum(obs) / len(obs))
+        corr_err = abs(sum(corrected) / len(corrected) - sum(obs) / len(obs))
+        self.assertLess(corr_err, raw_err)
+        self.assertGreater(smear, 1.0)
 
 
 def math_exp(value: float) -> float:

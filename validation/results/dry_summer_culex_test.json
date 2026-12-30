@@ -5,251 +5,193 @@
    "lon": -121.72651,
    "summer_precip_mm": 12.63076923076923,
    "weight": 1.0,
-   "crop_5km": 0.17637610344734497,
-   "built_5km": 0.02289231433739168
+   "irrigated_land_share": 0.18408239999999998
   },
   "Colusa": {
    "lat": 39.153446,
    "lon": -122.083801,
    "summer_precip_mm": 6.234615384615385,
    "weight": 1.0,
-   "crop_5km": 0.6093790365344609,
-   "built_5km": 0.024922838457041074
+   "irrigated_land_share": 0.317192
   },
   "Fresno": {
    "lat": 36.743848,
    "lon": -119.765291,
    "summer_precip_mm": 3.888461538461539,
    "weight": 1.0,
-   "crop_5km": 0.026496951305178568,
-   "built_5km": 0.838110090196409
+   "irrigated_land_share": 0.25518240000000003
   },
   "Glenn": {
    "lat": 39.665777,
    "lon": -122.179287,
    "summer_precip_mm": 7.992307692307692,
    "weight": 1.0,
-   "crop_5km": 0.28203986343332926,
-   "built_5km": 0.024911272148226117
+   "irrigated_land_share": 0.289155
   },
   "Kern": {
    "lat": 35.369809,
    "lon": -118.941786,
    "summer_precip_mm": 3.3192307692307685,
    "weight": 1.0,
-   "crop_5km": 0.06426621306765391,
-   "built_5km": 0.5701482296773824
+   "irrigated_land_share": 0.1403703
   },
   "Kings": {
    "lat": 36.252657,
    "lon": -119.726922,
    "summer_precip_mm": 3.5576923076923084,
    "weight": 1.0,
-   "crop_5km": 0.480882041133649,
-   "built_5km": 0.03724644851226235
+   "irrigated_land_share": 0.4181562
   },
   "Los Angeles": {
    "lat": 34.067886,
    "lon": -118.24599,
    "summer_precip_mm": 8.580769230769231,
    "weight": 1.0,
-   "crop_5km": 5.809731299927379e-05,
-   "built_5km": 0.8360348583877996
+   "irrigated_land_share": 0.005251400000000001
   },
   "Madera": {
    "lat": 37.037074,
    "lon": -120.009796,
    "summer_precip_mm": 3.646153846153846,
    "weight": 1.0,
-   "crop_5km": 0.20037607778389285,
-   "built_5km": 0.028847917813245277
+   "irrigated_land_share": 0.2195744
   },
   "Merced": {
    "lat": 37.274812,
    "lon": -120.628944,
    "summer_precip_mm": 3.0038461538461543,
    "weight": 1.0,
-   "crop_5km": 0.49188563135788343,
-   "built_5km": 0.025243151975217336
+   "irrigated_land_share": 0.39857880000000007
   },
   "Orange": {
    "lat": 33.732683,
    "lon": -117.858773,
    "summer_precip_mm": 8.392307692307693,
    "weight": 1.0,
-   "crop_5km": 0.00488359549251425,
-   "built_5km": 0.8829394871495838
+   "irrigated_land_share": 0.008326400000000001
   },
   "Placer": {
    "lat": 38.839708,
    "lon": -121.198379,
    "summer_precip_mm": 9.207692307692309,
    "weight": 1.0,
-   "crop_5km": 0.004286923518007809,
-   "built_5km": 0.12531742347704994
+   "irrigated_land_share": 0.0224796
   },
   "Riverside": {
    "lat": 33.799274,
    "lon": -117.076969,
    "summer_precip_mm": 10.426923076923078,
    "weight": 1.0,
-   "crop_5km": 0.0913925230921647,
-   "built_5km": 0.05756286605087561
+   "irrigated_land_share": 0.0272745
   },
   "Sacramento": {
    "lat": 38.568337,
    "lon": -121.381235,
    "summer_precip_mm": 7.403846153846154,
    "weight": 1.0,
-   "crop_5km": 0.025792128056134195,
-   "built_5km": 0.5277381866023463
+   "irrigated_land_share": 0.1624218
   },
   "San Bernardino": {
    "lat": 34.190969,
    "lon": -117.359766,
    "summer_precip_mm": 21.553846153846152,
    "weight": 1.0,
-   "crop_5km": 0.00920783608601714,
-   "built_5km": 0.2431738758464684
+   "irrigated_land_share": 0.0016274999999999998
   },
   "San Joaquin": {
    "lat": 37.924541,
    "lon": -121.302289,
    "summer_precip_mm": 5.153846153846154,
    "weight": 1.0,
-   "crop_5km": 0.17280433670294415,
-   "built_5km": 0.4883216019249651
+   "irrigated_land_share": 0.5465568000000001
   },
   "Stanislaus": {
    "lat": 37.618447,
    "lon": -120.955882,
    "summer_precip_mm": 3.530769230769231,
    "weight": 1.0,
-   "crop_5km": 0.0786739993889398,
-   "built_5km": 0.5956031441824292
+   "irrigated_land_share": 0.3976585
   },
   "Sutter": {
    "lat": 39.137197,
    "lon": -121.643973,
    "summer_precip_mm": 7.1461538461538465,
    "weight": 1.0,
-   "crop_5km": 0.13113238333514632,
-   "built_5km": 0.3450179484390297
+   "irrigated_land_share": 0.5154396
   },
   "Tulare": {
    "lat": 36.254134,
    "lon": -119.23454,
    "summer_precip_mm": 5.253846153846154,
    "weight": 1.0,
-   "crop_5km": 0.37435665403540525,
-   "built_5km": 0.04213562581301963
+   "irrigated_land_share": 0.1840725
   },
   "Yolo": {
    "lat": 38.598163,
    "lon": -121.718874,
    "summer_precip_mm": 7.003846153846154,
    "weight": 1.0,
-   "crop_5km": 0.5585232489619164,
-   "built_5km": 0.07513943895520138
+   "irrigated_land_share": 0.3615048
   },
   "Yuba": {
    "lat": 39.131905,
    "lon": -121.510607,
    "summer_precip_mm": 8.907692307692308,
    "weight": 1.0,
-   "crop_5km": 0.38973138388303297,
-   "built_5km": 0.06882012920775246
+   "irrigated_land_share": 0.17919839999999998
   }
  },
- "terms": [
-  "t14",
-  "day_length",
-  "crop"
- ],
- "term_history": {
-  "t14+day_length": {
-   "n": 3141.0,
-   "timing_median": 0.5322464486924783,
-   "timing_pooled": 0.545438817187388,
-   "beyond_calendar": 0.14992891759988067,
-   "level_abs_median": 3.528308646412927,
-   "counties": 17.0
-  },
-  "t14+day_length+winter_mm": {
-   "n": 3141.0,
-   "timing_median": 0.5124436013888083,
-   "timing_pooled": 0.541765623632483,
-   "beyond_calendar": 0.11767459416199415,
-   "level_abs_median": 3.538429172037082,
-   "counties": 17.0
-  },
-  "t14+day_length+crop": {
-   "n": 3141.0,
-   "timing_median": 0.5314949535301874,
-   "timing_pooled": 0.556543620052617,
-   "beyond_calendar": 0.14983517319881964,
-   "level_abs_median": 3.3745392750499303,
-   "counties": 17.0
-  },
-  "t14+day_length+crop+built": {
-   "n": 3141.0,
-   "timing_median": 0.5300619249736247,
-   "timing_pooled": 0.49884756817525244,
-   "beyond_calendar": 0.15002844775446483,
-   "level_abs_median": 3.4708743185620134,
-   "counties": 17.0
-  }
- },
+ "units": "females per trap-night",
  "trap_types": {
   "CO2": {
    "leave_one_region_out": {
     "candidate": {
      "n": 3141.0,
-     "timing_median": 0.5314949535301874,
-     "timing_pooled": 0.556543620052617,
-     "beyond_calendar": 0.14983517319881964,
-     "level_abs_median": 3.3745392750499303,
+     "timing_median": 0.469567330977248,
+     "beyond_calendar": 0.17981567278503913,
+     "level_signed_median": 0.7791706556302772,
+     "level_abs_median": 0.8478460954450692,
      "counties": 17.0
     },
     "v101": {
      "n": 3141.0,
      "timing_median": -0.040573366476380573,
-     "timing_pooled": -0.03136295145330947,
-     "beyond_calendar": 0.14383453062255588,
+     "beyond_calendar": 0.14389916707276731,
+     "level_signed_median": -4.485141788609273,
      "level_abs_median": 4.485141788609273,
      "counties": 17.0
     },
     "calendar": {
-     "n": 3109.0,
-     "timing_median": 0.6124504016430784,
-     "timing_pooled": 0.820716042492175,
-     "beyond_calendar": -0.8968388540228821,
+     "n": 3141.0,
+     "timing_median": 0.4878136325621835,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
      "counties": 17.0
     }
    },
    "forward": {
     "candidate": {
-     "n": 1001.0,
-     "timing_median": 0.5551097071629812,
-     "timing_pooled": 0.6370838012131116,
-     "beyond_calendar": -0.009294921517249297,
-     "level_abs_median": 3.775521880663285,
+     "n": 981.0,
+     "timing_median": 0.4371188475390156,
+     "beyond_calendar": 0.02266824607505423,
+     "level_signed_median": -0.0062035640261406556,
+     "level_abs_median": 0.6065818450240767,
      "counties": 17.0
     },
     "v101": {
-     "n": 1001.0,
-     "timing_median": -0.0006720430107526882,
-     "timing_pooled": -0.007339546845769854,
-     "beyond_calendar": 0.1232038386005302,
+     "n": 981.0,
+     "timing_median": -0.053217223028543786,
+     "beyond_calendar": 0.11728578021797594,
+     "level_signed_median": -4.40215612682405,
      "level_abs_median": 4.40215612682405,
      "counties": 17.0
     },
     "calendar": {
      "n": 981.0,
      "timing_median": 0.6322538157613049,
-     "timing_pooled": 0.802665477837944,
-     "beyond_calendar": 0.012957098266732945,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
      "counties": 17.0
     }
@@ -259,51 +201,51 @@
    "leave_one_region_out": {
     "candidate": {
      "n": 2834.0,
-     "timing_median": 0.44320613113198365,
-     "timing_pooled": -0.011212229590580642,
-     "beyond_calendar": 0.20296454287352936,
+     "timing_median": 0.41500270656850957,
+     "beyond_calendar": 0.19658823667823053,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
      "counties": 17.0
     },
     "v101": {
      "n": 2834.0,
      "timing_median": 0.11202094913619101,
-     "timing_pooled": 0.04113857561326873,
-     "beyond_calendar": 0.11852865073217535,
+     "beyond_calendar": 0.11233038031255788,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
      "counties": 17.0
     },
     "calendar": {
-     "n": 2793.0,
-     "timing_median": 0.4874966480808529,
-     "timing_pooled": 0.8830400415709491,
-     "beyond_calendar": -0.9197001162085646,
+     "n": 2834.0,
+     "timing_median": 0.5107500283293434,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
-     "counties": 15.0
+     "counties": 17.0
     }
    },
    "forward": {
     "candidate": {
-     "n": 911.0,
-     "timing_median": 0.7108591208869407,
-     "timing_pooled": 0.4682201745903467,
-     "beyond_calendar": 0.13229025053907734,
+     "n": 877.0,
+     "timing_median": 0.6662349141203472,
+     "beyond_calendar": 0.17901080146370127,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
      "counties": 14.0
     },
     "v101": {
-     "n": 911.0,
+     "n": 877.0,
      "timing_median": 0.22620245027732683,
-     "timing_pooled": 0.11247298898309668,
-     "beyond_calendar": 0.1920398480314286,
+     "beyond_calendar": 0.18171040240133499,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
      "counties": 14.0
     },
     "calendar": {
      "n": 877.0,
      "timing_median": 0.7206423759457159,
-     "timing_pooled": 0.8720265192213276,
-     "beyond_calendar": -0.020596717423990024,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
      "counties": 14.0
     }
@@ -313,53 +255,53 @@
    "leave_one_region_out": {
     "candidate": {
      "n": 2653.0,
-     "timing_median": 0.5346250870776977,
-     "timing_pooled": 0.509920161940052,
-     "beyond_calendar": 0.08784221751172805,
+     "timing_median": 0.5610726314105574,
+     "beyond_calendar": 0.06893116018888355,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
      "counties": 19.0
     },
     "v101": {
      "n": 2653.0,
      "timing_median": 0.058810663021189334,
-     "timing_pooled": 0.11395637149518882,
-     "beyond_calendar": 0.0624496439011157,
+     "beyond_calendar": 0.07337555523224458,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
      "counties": 19.0
     },
     "calendar": {
-     "n": 2596.0,
-     "timing_median": 0.42517114792089017,
-     "timing_pooled": 0.7133023426635303,
-     "beyond_calendar": -0.889107951739467,
+     "n": 2653.0,
+     "timing_median": 0.5338820896241857,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
-     "counties": 18.0
+     "counties": 19.0
     }
    },
    "forward": {
     "candidate": {
-     "n": 485.0,
-     "timing_median": 0.4171492629509238,
-     "timing_pooled": 0.5438619076296024,
-     "beyond_calendar": -0.007864526607457052,
+     "n": 481.0,
+     "timing_median": 0.6826530612244898,
+     "beyond_calendar": 0.03129588272655037,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
-     "counties": 9.0
+     "counties": 11.0
     },
     "v101": {
-     "n": 485.0,
-     "timing_median": -0.03744897959183673,
-     "timing_pooled": 0.026841891392966832,
-     "beyond_calendar": -0.005436071488153503,
+     "n": 481.0,
+     "timing_median": 0.05815295815295816,
+     "beyond_calendar": 0.022887950070635325,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
-     "counties": 9.0
+     "counties": 11.0
     },
     "calendar": {
      "n": 481.0,
-     "timing_median": 0.5724967206109849,
-     "timing_pooled": 0.6578866302925495,
-     "beyond_calendar": 0.020128210310775205,
+     "timing_median": 0.79285466879977,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
-     "counties": 9.0
+     "counties": 11.0
     }
    }
   },
@@ -367,110 +309,179 @@
    "leave_one_region_out": {
     "candidate": {
      "n": 1537.0,
-     "timing_median": 0.4646326558369559,
-     "timing_pooled": 0.07344011733643849,
-     "beyond_calendar": -0.056657622894296523,
+     "timing_median": 0.3810697982146478,
+     "beyond_calendar": 0.029531364793038646,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
-     "counties": 17.0
+     "counties": 18.0
     },
     "v101": {
      "n": 1537.0,
-     "timing_median": 0.20919899028366953,
-     "timing_pooled": 0.1029374284883097,
-     "beyond_calendar": 0.1976995812143671,
+     "timing_median": 0.2153335086480705,
+     "beyond_calendar": 0.20584585367594418,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
-     "counties": 17.0
+     "counties": 18.0
     },
     "calendar": {
-     "n": 1470.0,
-     "timing_median": 0.271588337567516,
-     "timing_pooled": 0.6196822957258892,
-     "beyond_calendar": -0.8708114032028358,
+     "n": 1537.0,
+     "timing_median": 0.4160200610997109,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
-     "counties": 17.0
+     "counties": 18.0
     }
    },
    "forward": {
     "candidate": {
-     "n": 961.0,
-     "timing_median": 0.533981322660568,
-     "timing_pooled": 0.2538666557704346,
-     "beyond_calendar": -0.033309187279794567,
+     "n": 491.0,
+     "timing_median": 0.21021969916493244,
+     "beyond_calendar": 0.1348027614949323,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
-     "counties": 17.0
+     "counties": 10.0
     },
     "v101": {
-     "n": 961.0,
-     "timing_median": 0.25268276324614347,
-     "timing_pooled": 0.12727888589402286,
-     "beyond_calendar": 0.2541317316607034,
+     "n": 491.0,
+     "timing_median": 0.23196039084196973,
+     "beyond_calendar": 0.34236690982970125,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
-     "counties": 17.0
+     "counties": 10.0
     },
     "calendar": {
      "n": 491.0,
      "timing_median": 0.28507164697477416,
-     "timing_pooled": 0.4958120515153097,
-     "beyond_calendar": -0.02312457242657147,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
      "level_abs_median": NaN,
      "counties": 10.0
     }
    }
+  },
+  "KERN": {
+   "leave_one_region_out": {
+    "candidate": {
+     "n": 444.0,
+     "timing_median": 0.4119701359500607,
+     "beyond_calendar": 0.21779133298447337,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 1.0
+    },
+    "v101": {
+     "n": 444.0,
+     "timing_median": -0.1294091831980426,
+     "beyond_calendar": 0.2292414008948328,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 1.0
+    },
+    "calendar": {
+     "n": 444.0,
+     "timing_median": 0.3474987939837954,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 1.0
+    }
+   },
+   "forward": {
+    "candidate": {
+     "n": 147.0,
+     "timing_median": 0.157568247587817,
+     "beyond_calendar": 0.029914378183506535,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 1.0
+    },
+    "v101": {
+     "n": 147.0,
+     "timing_median": 0.11062040514095306,
+     "beyond_calendar": 0.38295484029551136,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 1.0
+    },
+    "calendar": {
+     "n": 147.0,
+     "timing_median": 0.30284077866232023,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 1.0
+    }
+   }
+  }
+ },
+ "selection": {
+  "CO2": {
+   "leave_one_region_out": [
+    "curve_temp",
+    "season_v101",
+    "curve_temp",
+    "curve_temp",
+    "season_v101"
+   ],
+   "forward": "curve_temp"
+  },
+  "GRAV": {
+   "leave_one_region_out": [
+    "curve_temp",
+    "season_v101",
+    "curve_temp",
+    "curve_temp",
+    "season_v101"
+   ],
+   "forward": "curve_temp"
+  },
+  "NJLT": {
+   "leave_one_region_out": [
+    "curve_temp",
+    "season_v101",
+    "curve_temp",
+    "curve_temp",
+    "season_v101"
+   ],
+   "forward": "curve_temp"
+  },
+  "BGS": {
+   "leave_one_region_out": [
+    "curve_temp",
+    "season_v101",
+    "curve_temp",
+    "curve_temp",
+    "season_v101"
+   ],
+   "forward": "curve_temp"
+  },
+  "KERN": {
+   "leave_one_region_out": [
+    "curve_temp",
+    "season_v101",
+    "curve_temp",
+    "curve_temp",
+    "season_v101"
+   ],
+   "forward": "curve_temp"
   }
  },
  "western_towns": {
+  "selected": "season_v101",
   "Ada County (Boise), Idaho": {
    "n": 1284.0,
    "weight": 0.8440000000000001,
-   "summer_precip_mm": 32.8,
-   "candidate_timing": 0.716680186110988,
-   "v101_timing": 0.6299858051211997,
-   "calendar_timing": 0.6204152201508071,
-   "calendar_n": 1261.0
+   "candidate_timing": 0.5403638020692925,
+   "v101_timing": 0.6299858051211997
   },
   "Las Vegas, Nevada": {
-   "n": 106.0,
-   "weight": 1.0,
-   "summer_precip_mm": 20.36,
-   "candidate_timing": -0.06777594442495548,
-   "v101_timing": 0.1609451088588734,
-   "calendar_timing": NaN,
-   "calendar_n": 0.0
+   "skipped": "fit, weather, or irrigation missing"
   },
   "Salt Lake City, Utah": {
    "n": 205.0,
    "weight": 0.8057499999999999,
-   "summer_precip_mm": 34.712500000000006,
-   "candidate_timing": 0.8463581786017746,
-   "v101_timing": 0.7961624716190052,
-   "calendar_timing": 0.7412587412587412,
-   "calendar_n": 12.0
-  }
- },
- "kern": {
-  "candidate": {
-   "n": 444.0,
-   "timing_median": 0.23920306045661524,
-   "timing_pooled": 0.23920306045661524,
-   "beyond_calendar": -0.2527395017255712,
-   "level_abs_median": NaN,
-   "counties": 1.0
-  },
-  "v101": {
-   "n": 444.0,
-   "timing_median": -0.1294091831980426,
-   "timing_pooled": -0.1294091831980426,
-   "beyond_calendar": 0.17105070912159606,
-   "level_abs_median": NaN,
-   "counties": 1.0
-  },
-  "calendar": {
-   "n": 439.0,
-   "timing_median": 0.1633315011800762,
-   "timing_pooled": 0.1633315011800762,
-   "beyond_calendar": -0.6888026803032974,
-   "level_abs_median": NaN,
-   "counties": 1.0
+   "candidate_timing": 0.6850970177320277,
+   "v101_timing": 0.7961624716190052
   }
  }
 }

@@ -18,6 +18,7 @@ from typing import Dict, List, Optional, Sequence, Tuple
 SUMMER_FULL_MM = 25.0
 SUMMER_NONE_MM = 75.0
 MIN_CLIMATE_DAYS = 2 * 365
+NIGHT_HOURS = 15.4  # same footing as the town tests; predictions below are per trap-night
 
 
 def summer_precip_mm(days: Sequence[object]) -> Optional[float]:
@@ -98,11 +99,36 @@ def fit_linear(rows: Sequence[Dict[str, float]], names: Sequence[str], target: s
     return _solve(xtx, xty)
 
 
-def predict_linear(coef: Sequence[float], row: Dict[str, float], names: Sequence[str]) -> float:
+def predict_linear(coef: Sequence[float], row: Dict[str, float], names: Sequence[str],
+                   smear: float = 1.0) -> float:
+    """Back-transform a log fit. ``smear`` is the Duan factor from training residuals."""
     value = coef[0]
     for c, name in zip(coef[1:], names):
         value += c * row[name]
-    return math.exp(value)
+    return smear * math.exp(value)
+
+
+def duan_smear(obs: Sequence[float], fitted_log: Sequence[float]) -> float:
+    """Mean of observed / exp(fitted log). Corrects the log back-transform bias."""
+    ratios = []
+    for y, lp in zip(obs, fitted_log):
+        ratios.append((y + 0.01) / math.exp(lp))
+    if not ratios:
+        return 1.0
+    return sum(ratios) / len(ratios)
+
+
+def per_trap_night(per_hour: float) -> float:
+    return per_hour * NIGHT_HOURS
+
+
+def level_error_night(pred_night: Sequence[float], obs_night: Sequence[float]) -> float:
+    """Signed doublings. Both series are already females per trap-night."""
+    if not pred_night or not obs_night:
+        return float("nan")
+    pred = sum(pred_night) / len(pred_night)
+    obs = sum(obs_night) / len(obs_night)
+    return math.log2((pred + 0.01) / (obs + 0.01))
 
 
 def _solve(matrix: List[List[float]], vector: List[float]) -> Optional[List[float]]:
@@ -132,6 +158,32 @@ REGIONS = {
     "south_valley": ("Fresno", "Madera", "Kings", "Tulare", "Kern"),
     "south_coast": ("Los Angeles", "Orange", "Riverside", "San Bernardino"),
 }
+
+
+def seasonal_curve(rows: Sequence[Dict[str, float]], period_key: str = "month") -> Dict[int, float]:
+    """Pooled seasonal shape. Each county is normalized to mean 1 before averaging."""
+    by_county: Dict[str, Dict[int, List[float]]] = {}
+    for row in rows:
+        by_county.setdefault(str(row["county"]), {}).setdefault(int(row[period_key]), []).append(float(row["per_trap_night"]))
+    curves = []
+    for periods in by_county.values():
+        means = {p: sum(v) / len(v) for p, v in periods.items() if v}
+        if len(means) < 4:
+            continue
+        scale = sum(means.values()) / len(means)
+        if scale <= 0:
+            continue
+        curves.append({p: m / scale for p, m in means.items()})
+    if not curves:
+        return {}
+    periods = sorted({p for curve in curves for p in curve})
+    out = {}
+    for period in periods:
+        vals = [curve[period] for curve in curves if period in curve]
+        if vals:
+            out[period] = sum(vals) / len(vals)
+    scale = sum(out.values()) / len(out) if out else 1.0
+    return {p: v / scale for p, v in out.items()} if scale else out
 
 
 def region_of(county: str) -> Optional[str]:
