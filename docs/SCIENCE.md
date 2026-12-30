@@ -1965,6 +1965,19 @@ To prevent spatial leakage across nearby NEON sites (25 site pairs lie within 15
   stronger mammal feeding in *Cx. erythrothorax* (41% mammal, PMID 21118934) and
   *Cx. erraticus* (73.1% mammal, PMID 42554736).
 
+### 5.21b ArboNET, an independent Keys series, and error breakdown
+
+These checks do not change the package. CDC ArboNET neuroinvasive West Nile
+incidence, 2004–2025, is only weakly related to the June–September *Culex*
+signal when state-years or a 260-county sample are pooled (Spearman 0.04 and
+−0.00). Temperature is similar at state level and higher at county level
+(0.14). A zero-shot test on Florida Keys Marathon CO2 light traps, 2018–2021,
+finds floodwater timing 0.58 and *Culex* timing 0.24, with *Culex* level
+5.3 doublings too high. The full tables are in
+`validation/results/arbonet_culex_test.json`,
+`validation/results/independent_cohorts_test.json`, and
+`validation/results/error_breakdown.md`.
+
 ### 5.21 Not validated
 
 - **Anywhere outside the United States.** Every trap the model has learned from or

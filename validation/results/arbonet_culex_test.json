@@ -1,0 +1,163 @@
+{
+ "model": "MosquitoMap Bite Index v1.0.1 packaged Culex catch, June-September mean",
+ "outcome": "CDC ArboNET neuroinvasive West Nile incidence per 100,000, using 2024 state population or the CDC county incidence-file population",
+ "nonhuman": "Public county files flag non-human activity; they do not publish mosquito, bird, or veterinary counts.",
+ "limitations": [
+  "Cases are by county of residence, not exposure.",
+  "Non-neuroinvasive counts are not used.",
+  "A single weather point stands in for a state or county.",
+  "County-years missing from the CDC yearly file are treated as zero reported cases.",
+  "The county analysis is a sample, not every US county."
+ ],
+ "state": {
+  "n": 941,
+  "places": 49,
+  "years": [
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "pooled_culex": {
+   "n": 941.0,
+   "rho": 0.0356,
+   "ci_low": -0.0297,
+   "ci_high": 0.1053,
+   "n_boot": 1000.0
+  },
+  "pooled_temperature": {
+   "n": 941.0,
+   "rho": 0.037,
+   "ci_low": -0.0275,
+   "ci_high": 0.1052,
+   "n_boot": 1000.0
+  },
+  "within_place_culex": {
+   "places": 47.0,
+   "median_rho": 0.1752
+  },
+  "within_place_temperature": {
+   "places": 47.0,
+   "median_rho": 0.0274
+  },
+  "between_place_culex": {
+   "n": 49.0,
+   "rho": 0.0587,
+   "ci_low": -0.257,
+   "ci_high": 0.3645,
+   "n_boot": 1000.0
+  },
+  "between_place_temperature": {
+   "n": 49.0,
+   "rho": 0.0805,
+   "ci_low": -0.2759,
+   "ci_high": 0.3686,
+   "n_boot": 1000.0
+  }
+ },
+ "county": {
+  "n": 5720,
+  "places": 260,
+  "years": [
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "pooled_culex": {
+   "n": 5720.0,
+   "rho": -0.0019,
+   "ci_low": -0.0284,
+   "ci_high": 0.0253,
+   "n_boot": 1000.0
+  },
+  "pooled_temperature": {
+   "n": 5720.0,
+   "rho": 0.1394,
+   "ci_low": 0.1131,
+   "ci_high": 0.1651,
+   "n_boot": 1000.0
+  },
+  "within_place_culex": {
+   "places": 259.0,
+   "median_rho": 0.1485
+  },
+  "within_place_temperature": {
+   "places": 259.0,
+   "median_rho": 0.074
+  },
+  "between_place_culex": {
+   "n": 260.0,
+   "rho": 0.047,
+   "ci_low": -0.0942,
+   "ci_high": 0.1869,
+   "n_boot": 1000.0
+  },
+  "between_place_temperature": {
+   "n": 260.0,
+   "rho": 0.2278,
+   "ci_low": 0.0882,
+   "ci_high": 0.3601,
+   "n_boot": 1000.0
+  }
+ },
+ "county_sample_rule": {
+  "min_population": 250000,
+  "also": "most populous county in each contiguous state and DC",
+  "n_counties": 260
+ },
+ "scorecard": {
+  "state incidence vs Culex, Spearman": [
+   0.0356,
+   true
+  ],
+  "state incidence vs temperature, Spearman": [
+   0.037,
+   true
+  ],
+  "county sample incidence vs Culex, Spearman": [
+   -0.0019,
+   true
+  ],
+  "county sample incidence vs temperature, Spearman": [
+   0.1394,
+   true
+  ]
+ }
+}

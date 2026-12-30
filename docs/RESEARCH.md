@@ -173,14 +173,17 @@ settings, or a request to the owner.
 |---|---|---|
 | Florida district files on Zenodo (CC BY 4.0) | Orange 2012–17, Manatee 2012–16, Hernando 2014–17, South Walton 2014–17, Anastasia 2004–16 with BG-Sentinel 2014–17. One row per trap-night and species | In use: Orange, Manatee, Anastasia BG |
 | VecDyn (VectorByte, Notre Dame) | About 27 US series. CO2 traps: Manatee FL 2003–2020, Ada County ID 2007–2023, Salt Lake City, Riverside CA, Las Vegas, Suffolk VA. Unbaited light traps: Iowa 1969–2017, Fargo, North Dakota, Chicago suburbs | Needs `vectorbyte.crc.nd.edu` allowed. 50 rows per request; no licence stated. Fargo-Moorhead (2011–2017) is listed, but the service returns no rows for any of its datasets. Not every series is a count of the catch: the Florida Keys series is one species (*Deinocerites cancer*), and two small Iowa datasets are corn flea beetles; traps that recorded fewer than three species are not scored. Thirty of the 332 datasets are an earlier upload of another; only the latest is used. Boise's 2017 is there twice with different row counts; a dataset is passed over when most of its collections are in a larger one. Where a collection has one date it is the day the trap was set (checked against the district files for Orange County and Anastasia). The bait label is per dataset and can be wrong: Orange County's files say light only before May 2015. On 11 November 2026 the service began refusing every request; the harvester stops at a refusal, and the rest (Manatee 2005 and 115 datasets above the size limit) needs a bulk export |
-| Florida Keys data papers on Zenodo (CC0) | Marathon 2018–21: 2,003 CO2 light-trap and 592 BG-trap nights with explicit zeros. Key West BG-Sentinel 2010–20. Vaca Key, Big Pine Key, Key Largo back to 1998 | Reachable. Waiting on weather for the Keys |
+| Florida Keys data papers (CC0) | Marathon 2018–21: 2,003 CO2 light-trap and 592 BG-trap nights with explicit zeros. Key West BG-Sentinel 2010–20. Vaca Key, Big Pine Key, Key Largo back to 1998 | Marathon series scored zero-shot (`independent_cohorts_test.py`). Other Keys papers not scored this round |
 | St Joseph County, Indiana, 1976–1997 (Zenodo, CC0) | 78,839 rows, 45 species, mostly unbaited light traps | Reachable |
 | Norfolk, Virginia, trap counts, 2015 on | Coastal town with tidal marsh | Needs the city portal allowed; columns unconfirmed |
 | Edmonton 1990–2023 and Winnipeg 2015 on | Long northern-plains series. Winnipeg has no species or trap coordinates | Portals need allowing; a Winnipeg mirror on GitHub is reachable |
 | Washington DC 2016–18, San Diego County, coastal Connecticut 2019–20 | Smaller town series, some with BG-Sentinel and gravid traps | Portals or Dryad need allowing |
 | Kalmouni et al. 2024, Maricopa County | Hourly rotator-trap catches of *Culex tarsalis* in an irrigated desert | Journal supplement, not yet opened |
 | New York City 311 "Mosquitoes" complaints; Baton Rouge service requests | Not trap data: when people complain | Portals need allowing |
-| Not open | California (VectorSurv needs an agency account); Maricopa, Harris and Miami-Dade county series; landing-rate counts; hourly data from northern sites | Request to the owner |
+| MMCD Twin Cities annual TAB reports | Yearly district-mean CO2 catches by group; species tables for a few traps. Nightly maps prohibit scraping | Partial: PDFs public; no automatic trap-night download |
+| California VectorSurv / CalSurv | Agency trap export; public maps of detections; open-data portal with registration | Needs account. Gateway needs an agency login; open-data portal needs email verification |
+| CDC ArboNET West Nile tables | County-year and state-year human cases; non-human activity flag, not counts | Available (`fetch_arbonet.py`) |
+| Not open | Maricopa, Harris and Miami-Dade county series; landing-rate counts; hourly data from northern sites | Request to the owner |
 
 ### Species: where they live and how they behave
 
@@ -302,3 +305,86 @@ the model now reads flat.
   Dual-date Sentinel-2 10 m/px `permanent_wetland` correlated strongly with OOF weather residuals (+0.626 *Culex*, +0.552 floodwater, +0.489 marsh), validating hydrologic permanence detection, while 6 m/px Esri NaturalColor 5-tile rosettes remained stronger (+0.720 nationwide) for production habitat scoring.
 - **Validated (held back to preserve zero-shot holdout) — Joint wildland + town 2-stage Hurdle GBDT (`validation/track1_joint_town_benchmark.py`, 5-fold whole-town-held-out CV across 14 US towns + 5-fold NEON Domain CV).**
   Unlike the old pre-Hurdle log-L2 model (which stalled at 2.3–2.4 doublings on towns), training our 2-stage Hurdle GBDT jointly on 46 NEON sites + held-in towns lifted strictly unseen-town median timing from **0.358 → 0.458** (+0.100; **0.493** with an explicit `is_town` flag) and cut unseen-town level error by **−0.38 doublings** (2.09 → 1.71d, p90 5.50 → 4.60d). A 75/25 wildland/joint geometric blend captured +0.040 unseen-town timing and −0.22d level error while lifting NEON floodwater (0.684 → 0.704), snowmelt (warm 0.623 → 0.638, rank 0.762 → 0.771), and *Culex* (0.652 → 0.657). Held back from `abundance_trees.json` intentionally so all 14 US CO2 municipal networks remain a strictly zero-shot holdout benchmark until a second independent municipal cohort is added.
+
+## 7. Validation strengthening (v1.0.1, no model change)
+
+This round only measures the frozen v1.0.1 package. Trees, habitat priors, and
+scorecard history were left alone. Downloads sit in git-ignored `validation/cache/`.
+
+### CDC ArboNET West Nile virus
+
+Public CSVs behind the CDC historic-data dashboards give county-year and
+state-year human cases for 1999–2025. Neuroinvasive cases are the outcome.
+The county files flag non-human activity; they do not publish mosquito, bird,
+or veterinary counts.
+
+June–September mean packaged *Culex* catch was scored at one point per state
+(contiguous US + DC, 2004–2025, n = 941 state-years) and at 260 counties
+(population ≥ 250,000, plus the most populous county in each state). Spearman
+intervals are percentile bootstraps (1,000 resamples).
+
+| Comparison | Spearman | 95% bootstrap interval |
+|---|---:|---|
+| State incidence vs *Culex* | 0.036 | −0.030 to 0.105 |
+| State incidence vs temperature | 0.037 | −0.028 to 0.105 |
+| County-sample incidence vs *Culex* | −0.002 | −0.028 to 0.025 |
+| County-sample incidence vs temperature | 0.139 | 0.113 to 0.165 |
+| Within-state median, *Culex* | 0.175 | 47 states |
+| Within-county median, *Culex* | 0.149 | 259 counties |
+
+Pooled across places and years, the *Culex* signal does not track neuroinvasive
+incidence. Temperature does a little better at county level. Within a state or
+county, year-to-year *Culex* ranks have a modest positive median correlation.
+A single weather point is a coarse stand-in for a state or large county, and
+cases are counted by residence.
+
+Reproduce: `python validation/fetch_arbonet.py` then
+`python validation/arbonet_culex_test.py`. Results:
+`validation/results/arbonet_culex_test.json`.
+
+### Independent trap cohorts
+
+| Source | Availability | Scored? |
+|---|---|---|
+| MMCD Twin Cities | Partial. Annual PDFs and dashboards; maps prohibit scraping | No trap-night series |
+| California VectorSurv | Needs account. Gateway: agency login. Open-data portal: registration and email verification | No |
+| Lee, Manatee, Orange, Anastasia | Public, already on existing scorecards | Not reused as a new cohort |
+| Florida Keys Marathon, Murray 2022, CC0 | Available, automatic CSV | Yes, zero-shot |
+
+Keys CO2 light traps, 400 nights, 2018–2021:
+
+| Guild | Timing | Beyond calendar | Level (doublings) | Temperature alone |
+|---|---:|---:|---:|---:|
+| Floodwater | 0.58 | 0.31 | +1.32 | 0.50 |
+| Marsh | 0.01 | 0.03 | +3.08 | 0.06 |
+| *Culex* | 0.24 | −0.05 | +5.26 | 0.20 |
+
+The model was not trained on this series. *Culex* level is the large miss:
+the packaged catch sits about five doublings above the bite-weighted trap mean.
+
+### Error breakdown
+
+`validation/results/error_breakdown.json` and `error_breakdown.md` split the
+existing town scorecard by latitude, coarse climate, and guild, and re-score
+kept nightly means by season and wet/dry × hot/cool year type.
+
+The five largest patterns in that file:
+
+1. Town level error is worst in the arid West (median |level| 1.94 doublings);
+   Salt Lake City floodwater is 6.34 doublings too low.
+2. Timing is weakest at 32–40° N (median 0.25) and for marsh mosquitoes
+   (median 0.25). Las Vegas marsh timing is −0.14.
+3. Chicago between-years *Culex* remains negative (−0.09). Season-mean trap
+   catch falls with summer rain (Spearman −0.28); the model rises (+0.34).
+4. Fourteen other network–guild pairs have opposite rain–catch signs. The
+   largest gaps are Boise floodwater, Las Vegas marsh, Salt Lake marsh and
+   floodwater, and Riverside *Culex*.
+5. Nightly absolute level error is largest in spring (median 1.74 log2 units).
+   Dry/cool years have the largest median |level| among year types (1.93).
+
+### Check-in calibration readiness
+
+`validation/checkin_calibration.py` fits a binned and isotonic map from the
+0–10 index to reported bite levels. It refuses to fit below 250 rows. The unit
+test uses labelled synthetic rows. No real check-in file is in this repository,
+so no real calibration is reported.

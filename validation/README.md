@@ -131,6 +131,25 @@ python validation/climatology.py coastal --florida
 The first prints the median June-August daily peak over the fifteen cities. The
 scale is anchored by setting `B10` in `mosquitomap/index.py` so that this is 5.0.
 
+## West Nile, independent cohorts, and error breakdown
+
+These scripts do not change the packaged model.
+
+```
+python validation/fetch_arbonet.py
+python validation/arbonet_culex_test.py
+python validation/fetch_mmcd.py
+python validation/fetch_vectorsurv.py
+python validation/fetch_independent_florida.py
+python validation/independent_cohorts_test.py
+python validation/error_breakdown.py
+python validation/checkin_calibration.py --csv path/to/checkins.csv
+```
+
+ArboNET correlations, the Keys zero-shot scores, and the error tables are in
+`results/`. Check-in calibration needs a real CSV and at least 250 rows; the
+unit test uses synthetic rows only.
+
 ## Files
 
 | Path | Contents |
@@ -161,6 +180,9 @@ scale is anchored by setting `B10` in `mosquitomap/index.py` so that this is 5.0
 | `results/trap_level_test.json` | Each town network's gap and the spread between its trap sites; what is left of the gap when a held-out network is predicted from land cover, wetlands, climate or the model's own level |
 | `results/human_biting_test.json` | Bites by quarter hour against the curve; landings per trapped female, measured and implied |
 | `results/northern_diel_test.json` | Hourly shares caught and predicted at Toledo, by species |
+| `results/arbonet_culex_test.json` | Spearman correlations of packaged *Culex* and of temperature with CDC ArboNET neuroinvasive incidence |
+| `results/independent_cohorts_test.json` | Zero-shot v1.0.1 scores on the Florida Keys Marathon series, plus availability notes |
+| `results/error_breakdown.json`, `results/error_breakdown.md` | Town and NEON errors by region, guild, season, and year type |
 | `results/scorecard_history.json` | Every saved scorecard |
 | `results/neon_between_sites.json` | Mean catch and mean model value per site, and their rank correlation |
 | `results/neon_diel.json` | Observed and predicted day-trap share per site |
