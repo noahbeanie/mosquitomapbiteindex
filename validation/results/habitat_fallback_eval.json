@@ -1,0 +1,162 @@
+{
+ "n_priors": 333,
+ "fields": {
+  "wet": {
+   "holdout_spearman": 0.28698009685886644,
+   "holdout_mae": 0.15700591920641285,
+   "insample_spearman": 0.435110380543077,
+   "insample_mae": 0.147290774794882,
+   "coefficients": {
+    "intercept": 0.2653432603520041,
+    "nwi_wet": 0.11388005419357118,
+    "nlcd_wet": 0.6778614494639447,
+    "wc_wetland": -0.4570612049451311,
+    "tidal_water": -0.06782210550608005,
+    "open_water": 0.08437032402518926,
+    "nwi_pond": 2.5870849129874065,
+    "developed": -0.0480025857648539,
+    "irrigated": 0.13370391489883343,
+    "crop": 0.1107297318523183,
+    "dry_cover": -0.021648304179660502,
+    "forest": 0.01970183242253018
+   }
+  },
+  "oasis": {
+   "holdout_spearman": 0.6037969614505833,
+   "holdout_mae": 0.18538971874932275,
+   "insample_spearman": 0.6806423280638424,
+   "insample_mae": 0.16743043602347576,
+   "coefficients": {
+    "intercept": 0.3820451210667025,
+    "nwi_wet": -0.12740562636061672,
+    "nlcd_wet": 0.1267427738377741,
+    "wc_wetland": -0.11607167995353133,
+    "tidal_water": -0.1163990013629666,
+    "open_water": -0.22163535259313893,
+    "nwi_pond": -1.5087545077065458,
+    "developed": -0.060838585817494156,
+    "irrigated": 1.3104092789645967,
+    "crop": -0.23417630197460287,
+    "dry_cover": 0.20511689006111714,
+    "forest": -0.23716930657343296
+   }
+  },
+  "arid": {
+   "holdout_spearman": 0.6037073405466058,
+   "holdout_mae": 0.17514301597671245,
+   "insample_spearman": 0.6768848174130712,
+   "insample_mae": 0.16014940905961658,
+   "coefficients": {
+    "intercept": 0.5230938448100296,
+    "nwi_wet": -0.20474293074376537,
+    "nlcd_wet": -0.061631247086489885,
+    "wc_wetland": 0.6682843727955414,
+    "tidal_water": -0.13255386505788888,
+    "open_water": -0.21690149968210123,
+    "nwi_pond": -3.58465937868951,
+    "developed": -0.1668255881017724,
+    "irrigated": 0.7027142219979995,
+    "crop": -0.22581501272747292,
+    "dry_cover": 0.44409587314821136,
+    "forest": -0.22437094274180625
+   }
+  },
+  "tidal": {
+   "holdout_spearman": 0.5660432352180583,
+   "holdout_mae": 0.11898751011004739,
+   "insample_spearman": 0.6136431986846574,
+   "insample_mae": 0.11179105251869215,
+   "coefficients": {
+    "intercept": 0.2283920107944121,
+    "nwi_wet": 0.37568702325289566,
+    "nlcd_wet": -0.3095164011468424,
+    "wc_wetland": 0.07999721997622203,
+    "tidal_water": 0.27183169684206976,
+    "open_water": 0.5119535015533622,
+    "nwi_pond": -2.4887920555875063,
+    "developed": -0.09904775384992265,
+    "irrigated": 0.17023185691464054,
+    "crop": -0.21412890850890576,
+    "dry_cover": -0.06359220800149963,
+    "forest": -0.06519965002707914
+   }
+  },
+  "canals": {
+   "holdout_spearman": 0.5241768877773346,
+   "holdout_mae": 0.1334459166539265,
+   "insample_spearman": 0.5769439833327139,
+   "insample_mae": 0.12379031994234002,
+   "coefficients": {
+    "intercept": 0.26074246250480865,
+    "nwi_wet": -0.04071281369290382,
+    "nlcd_wet": 0.09224054194864968,
+    "wc_wetland": -0.045390656206932736,
+    "tidal_water": -0.06292825316264593,
+    "open_water": -0.109998291743344,
+    "nwi_pond": 1.275859983626588,
+    "developed": -0.08687731134311807,
+    "irrigated": 0.9691124462048702,
+    "crop": 0.28525513572497024,
+    "dry_cover": 0.035401897527500566,
+    "forest": -0.13407555550188177
+   }
+  },
+  "ret_ponds": {
+   "holdout_spearman": 0.4606748703490372,
+   "holdout_mae": 0.14880213483115273,
+   "insample_spearman": 0.5253706771564908,
+   "insample_mae": 0.1416098238994207,
+   "coefficients": {
+    "intercept": 0.1750631485873437,
+    "nwi_wet": -0.08564526465756367,
+    "nlcd_wet": -0.013483795340031081,
+    "wc_wetland": 0.044346930405699814,
+    "tidal_water": 0.003950477815104048,
+    "open_water": -0.03130448149655125,
+    "nwi_pond": 5.770987033782232,
+    "developed": 0.33048408742013285,
+    "irrigated": -0.3499770758184137,
+    "crop": 0.2590176161089741,
+    "dry_cover": -0.06825647622348852,
+    "forest": 0.01247933865044204
+   }
+  },
+  "urban": {
+   "holdout_spearman": 0.653022521317251,
+   "holdout_mae": 0.3365020928216202,
+   "insample_spearman": 0.6850905081365127,
+   "insample_mae": 0.31629668345986317,
+   "coefficients": {
+    "intercept": 1.1831728772450454,
+    "nwi_wet": 0.3783129714743185,
+    "nlcd_wet": -0.5349616526706872,
+    "wc_wetland": -1.2153000896677326,
+    "tidal_water": 0.08176842895772496,
+    "open_water": 0.11687031508062887,
+    "nwi_pond": 8.958771588870604,
+    "developed": 1.1671115999457604,
+    "irrigated": -1.4814502207920635,
+    "crop": 0.6029651050782191,
+    "dry_cover": -0.7915227049374964,
+    "forest": -0.2726965047260135
+   }
+  }
+ },
+ "gates": {
+  "n": 333,
+  "agreement": {
+   "wet_gate": 0.8438438438438438,
+   "oasis_gate": 0.7777777777777778,
+   "tidal_spot": 0.8978978978978979,
+   "wetland_spot": 0.8708708708708709
+  },
+  "wet_gate_true": 51,
+  "wet_gate_pred": 13,
+  "oasis_gate_true": 95,
+  "oasis_gate_pred": 127,
+  "wet_majority_baseline": 0.8468468468468469,
+  "oasis_majority_baseline": 0.7147147147147147
+ },
+ "recommendation": "Do not ship the public-data fallback. Hold-out reconstruction of the Jev wet and oasis scores is too weak to preserve the calibrated gates.",
+ "holds_up": false
+}

@@ -1,0 +1,476 @@
+[
+ {
+  "town": "Ada County (Boise), Idaho",
+  "lat": 43.631,
+  "lon": -116.347,
+  "covered": true,
+  "jev": {
+   "wet": 0.11,
+   "oasis": 0.47,
+   "urban": 1.89,
+   "tidal": 0.07
+  },
+  "fallback": {
+   "wet": 0.231,
+   "oasis": 0.279,
+   "urban": 2.205,
+   "tidal": 0.11
+  },
+  "jev_culex_mult_at_400mm": 2.079158870350557,
+  "fallback_culex_mult_at_400mm": 1.3107546518794964,
+  "mirad": 0.015873015873015872,
+  "nlcd_wet": 0.0,
+  "nwi_wet": 0.001010807542008525,
+  "annual_precip_mm_assumed": 300.0,
+  "jev_multipliers": {
+   "floodwater": 2.497,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 2.497
+  },
+  "fallback_multipliers": {
+   "floodwater": 1.403,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.403
+  }
+ },
+ {
+  "town": "Collier County, Florida",
+  "lat": 26.23,
+  "lon": -81.62,
+  "covered": false,
+  "jev": null,
+  "fallback": {
+   "wet": 0.682,
+   "oasis": 0.131,
+   "urban": 1.446,
+   "tidal": 0.254
+  },
+  "jev_culex_mult_at_400mm": 1.0,
+  "fallback_culex_mult_at_400mm": 1.7971883868101146,
+  "mirad": 0.0,
+  "nlcd_wet": 0.5029296875,
+  "nwi_wet": 0.6307359924000188,
+  "annual_precip_mm_assumed": 1000.0,
+  "jev_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  },
+  "fallback_multipliers": {
+   "floodwater": 1.851,
+   "snowmelt": 1.0,
+   "marsh": 2.828,
+   "culex": 1.798
+  }
+ },
+ {
+  "town": "Columbus, Ohio",
+  "lat": 39.997,
+  "lon": -83.017,
+  "covered": true,
+  "jev": {
+   "wet": 0.46,
+   "oasis": 0.18,
+   "urban": 2.296,
+   "tidal": 0.17
+  },
+  "fallback": {
+   "wet": 0.232,
+   "oasis": 0.261,
+   "urban": 2.308,
+   "tidal": 0.111
+  },
+  "jev_culex_mult_at_400mm": 1.4247610679606189,
+  "fallback_culex_mult_at_400mm": 1.4399418408093703,
+  "mirad": 0.0,
+  "nlcd_wet": 0.000732421875,
+  "nwi_wet": 0.0005256529640765749,
+  "annual_precip_mm_assumed": 1000.0,
+  "jev_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  },
+  "fallback_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  }
+ },
+ {
+  "town": "Hernando County, Florida",
+  "lat": 28.531,
+  "lon": -82.45,
+  "covered": false,
+  "jev": null,
+  "fallback": {
+   "wet": 0.3,
+   "oasis": 0.105,
+   "urban": 1.328,
+   "tidal": 0.105
+  },
+  "jev_culex_mult_at_400mm": 1.0,
+  "fallback_culex_mult_at_400mm": 1.0,
+  "mirad": 0.0,
+  "nlcd_wet": 0.028564453125,
+  "nwi_wet": 0.011045727878473226,
+  "annual_precip_mm_assumed": 1000.0,
+  "jev_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  },
+  "fallback_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  }
+ },
+ {
+  "town": "Las Vegas, Nevada",
+  "lat": 36.259,
+  "lon": -115.019,
+  "covered": true,
+  "jev": {
+   "wet": 0.05,
+   "oasis": 0.41,
+   "urban": 2.462,
+   "tidal": 0.05
+  },
+  "fallback": {
+   "wet": 0.219,
+   "oasis": 0.604,
+   "urban": 0.795,
+   "tidal": 0.097
+  },
+  "jev_culex_mult_at_400mm": 1.70290741549789,
+  "fallback_culex_mult_at_400mm": 3.244430974880461,
+  "mirad": 0.0,
+  "nlcd_wet": 0.0,
+  "nwi_wet": 0.00043797932175023866,
+  "annual_precip_mm_assumed": 300.0,
+  "jev_multipliers": {
+   "floodwater": 1.945,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.945
+  },
+  "fallback_multipliers": {
+   "floodwater": 4.359,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 4.359
+  }
+ },
+ {
+  "town": "Lee County, Florida",
+  "lat": 26.57,
+  "lon": -81.846,
+  "covered": true,
+  "jev": {
+   "wet": 0.26,
+   "oasis": 0.11,
+   "urban": 2.07,
+   "tidal": 0.05
+  },
+  "fallback": {
+   "wet": 0.489,
+   "oasis": 0.133,
+   "urban": 2.438,
+   "tidal": 0.139
+  },
+  "jev_culex_mult_at_400mm": 1.15861399767633,
+  "fallback_culex_mult_at_400mm": 1.6225382308696568,
+  "mirad": 0.0,
+  "nlcd_wet": 0.161865234375,
+  "nwi_wet": 0.40888010200464986,
+  "annual_precip_mm_assumed": 1000.0,
+  "jev_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  },
+  "fallback_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  }
+ },
+ {
+  "town": "Manatee County, Florida",
+  "lat": 27.522,
+  "lon": -82.443,
+  "covered": false,
+  "jev": null,
+  "fallback": {
+   "wet": 0.633,
+   "oasis": 0.095,
+   "urban": 2.306,
+   "tidal": 0.064
+  },
+  "jev_culex_mult_at_400mm": 1.0,
+  "fallback_culex_mult_at_400mm": 2.207746158579606,
+  "mirad": 0.018140589569160998,
+  "nlcd_wet": 0.2783203125,
+  "nwi_wet": 0.13141487843674046,
+  "annual_precip_mm_assumed": 1000.0,
+  "jev_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  },
+  "fallback_multipliers": {
+   "floodwater": 1.568,
+   "snowmelt": 1.0,
+   "marsh": 2.828,
+   "culex": 1.535
+  }
+ },
+ {
+  "town": "Maryland statewide",
+  "lat": 38.954,
+  "lon": -76.836,
+  "covered": true,
+  "jev": {
+   "wet": 0.18,
+   "oasis": 0.06,
+   "urban": 2.374,
+   "tidal": 0.59
+  },
+  "fallback": {
+   "wet": 0.299,
+   "oasis": 0.128,
+   "urban": 2.023,
+   "tidal": 0.072
+  },
+  "jev_culex_mult_at_400mm": 1.5301573324221973,
+  "fallback_culex_mult_at_400mm": 1.1097203569076917,
+  "mirad": 0.0,
+  "nlcd_wet": 0.04150390625,
+  "nwi_wet": 0.04201669833164373,
+  "annual_precip_mm_assumed": 1000.0,
+  "jev_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  },
+  "fallback_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  }
+ },
+ {
+  "town": "Norfolk County, Massachusetts",
+  "lat": 42.156,
+  "lon": -71.197,
+  "covered": false,
+  "jev": null,
+  "fallback": {
+   "wet": 0.413,
+   "oasis": 0.109,
+   "urban": 1.721,
+   "tidal": 0.081
+  },
+  "jev_culex_mult_at_400mm": 1.0,
+  "fallback_culex_mult_at_400mm": 1.0,
+  "mirad": 0.0,
+  "nlcd_wet": 0.171142578125,
+  "nwi_wet": 0.14147429623258856,
+  "annual_precip_mm_assumed": 1000.0,
+  "jev_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  },
+  "fallback_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  }
+ },
+ {
+  "town": "Orange County, Florida",
+  "lat": 28.533,
+  "lon": -81.358,
+  "covered": true,
+  "jev": {
+   "wet": 0.17,
+   "oasis": 0.04,
+   "urban": 2.45,
+   "tidal": 0.05
+  },
+  "fallback": {
+   "wet": 0.332,
+   "oasis": 0.145,
+   "urban": 2.43,
+   "tidal": 0.095
+  },
+  "jev_culex_mult_at_400mm": 1.6403458223934533,
+  "fallback_culex_mult_at_400mm": 1.6102625324220494,
+  "mirad": 0.0,
+  "nlcd_wet": 0.010986328125,
+  "nwi_wet": 0.006420515908700232,
+  "annual_precip_mm_assumed": 1000.0,
+  "jev_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  },
+  "fallback_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  }
+ },
+ {
+  "town": "Riverside County, California",
+  "lat": 33.896,
+  "lon": -117.482,
+  "covered": true,
+  "jev": {
+   "wet": 0.06,
+   "oasis": 0.86,
+   "urban": 1.93,
+   "tidal": 0.09
+  },
+  "fallback": {
+   "wet": 0.23,
+   "oasis": 0.37,
+   "urban": 1.826,
+   "tidal": 0.12
+  },
+  "jev_culex_mult_at_400mm": 4.0,
+  "fallback_culex_mult_at_400mm": 1.4909251269676318,
+  "mirad": 0.0,
+  "nlcd_wet": 0.001220703125,
+  "nwi_wet": 0.004364576988850727,
+  "annual_precip_mm_assumed": 300.0,
+  "jev_multipliers": {
+   "floodwater": 5.657,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 5.657
+  },
+  "fallback_multipliers": {
+   "floodwater": 1.647,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.647
+  }
+ },
+ {
+  "town": "Salt Lake City, Utah",
+  "lat": 40.798,
+  "lon": -111.967,
+  "covered": true,
+  "jev": {
+   "wet": 0.15,
+   "oasis": 0.44,
+   "urban": 2.146,
+   "tidal": 0.11
+  },
+  "fallback": {
+   "wet": 0.346,
+   "oasis": 0.455,
+   "urban": 1.758,
+   "tidal": 0.112
+  },
+  "jev_culex_mult_at_400mm": 1.8816522150275754,
+  "fallback_culex_mult_at_400mm": 1.9772131958011379,
+  "mirad": 0.07029478458049887,
+  "nlcd_wet": 0.11962890625,
+  "nwi_wet": 0.025870536004867068,
+  "annual_precip_mm_assumed": 300.0,
+  "jev_multipliers": {
+   "floodwater": 2.204,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 2.204
+  },
+  "fallback_multipliers": {
+   "floodwater": 2.346,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 2.346
+  }
+ },
+ {
+  "town": "South Bend, Indiana",
+  "lat": 41.674,
+  "lon": -86.291,
+  "covered": false,
+  "jev": null,
+  "fallback": {
+   "wet": 0.291,
+   "oasis": 0.205,
+   "urban": 2.121,
+   "tidal": 0.08
+  },
+  "jev_culex_mult_at_400mm": 1.0,
+  "fallback_culex_mult_at_400mm": 1.2140357597983165,
+  "mirad": 0.0,
+  "nlcd_wet": 0.0439453125,
+  "nwi_wet": 0.018323687695411428,
+  "annual_precip_mm_assumed": 1000.0,
+  "jev_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  },
+  "fallback_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  }
+ },
+ {
+  "town": "Suffolk, Virginia",
+  "lat": 36.776,
+  "lon": -76.561,
+  "covered": false,
+  "jev": null,
+  "fallback": {
+   "wet": 0.384,
+   "oasis": 0.016,
+   "urban": 1.481,
+   "tidal": 0.461
+  },
+  "jev_culex_mult_at_400mm": 1.0,
+  "fallback_culex_mult_at_400mm": 1.0,
+  "mirad": 0.0,
+  "nlcd_wet": 0.328857421875,
+  "nwi_wet": 0.0640277495950595,
+  "annual_precip_mm_assumed": 1000.0,
+  "jev_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  },
+  "fallback_multipliers": {
+   "floodwater": 1.0,
+   "snowmelt": 1.0,
+   "marsh": 1.0,
+   "culex": 1.0
+  }
+ }
+]
