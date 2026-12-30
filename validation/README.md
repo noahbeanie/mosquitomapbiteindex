@@ -86,6 +86,15 @@ python validation/fetch_wetlands.py --towns     # mapped wetlands around the sam
 python validation/trap_level_test.py        # one trap site at a time: does what is around it explain its level?
 ```
 
+## Held-out trap sources (not on the scorecard)
+
+```
+python validation/fetch_heldout_traps.py    # VectorSurv California, Kern County weekly Culex, Norfolk trap counts
+python validation/heldout_traps_test.py     # frozen v1.0.1, zero-shot; does not change the scorecard
+python validation/dry_summer_culex_test.py  # dry-summer Culex experiment; does not change the packaged model
+```
+
+
 ## Container Aedes in Europe
 
 ```
