@@ -11,3 +11,5 @@
 | Anastasia / St Augustine | Already used | Zenodo CSV | BG-Sentinel 2014–2017 | Species | CC BY 4.0 | Already fetched by existing scripts |
 | Florida Keys Marathon | Available | CSV | 2018–2021 | Species | CC0 | Yes, `fetch_independent_florida.py` |
 | Polk County TrapResults | Public API, empty | ArcGIS JSON | unknown | Total females only | County GIS | Probe only; count was 0 |
+| NYC / Baton Rouge / New Orleans / Miami-Dade mosquito complaints | Available | Socrata or ArcGIS, daily counts cached | 2016–2026, 2019–2026, 2012–2026, 2017–2026 | Complaints, not species | See `complaints_datasets.json` | Yes, `fetch_complaints.py` |
+| Miami-Dade landing rates | Available | ArcGIS table | 2017–2026 | Landing rate, not species | County GIS, licence not stated | Yes, `fetch_complaints.py` |
