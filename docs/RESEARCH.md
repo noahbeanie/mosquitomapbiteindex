@@ -388,3 +388,22 @@ The five largest patterns in that file:
 0–10 index to reported bite levels. It refuses to fit below 250 rows. The unit
 test uses labelled synthetic rows. No real check-in file is in this repository,
 so no real calibration is reported.
+
+### Complaints and landing rates as a bite proxy
+
+Open 311 or mosquito-control series with a mosquito-specific category were
+scored weekly against the frozen hourly index
+(`validation/complaints_index_test.py`). Complaints are a noisy proxy.
+
+| Place | Index all weeks | Unweighted catch | Calendar | Temperature |
+|---|---:|---:|---:|---:|
+| New York City complaints | 0.54 | 0.04 | 0.30 | 0.29 |
+| Baton Rouge requests | 0.03 | 0.01 | 0.06 | 0.30 |
+| New Orleans complaints | 0.28 | 0.24 | 0.11 | 0.09 |
+| Miami-Dade requests | 0.26 | 0.21 | 0.19 | 0.30 |
+| Miami-Dade landing rates | 0.27 | 0.12 | 0.37 | 0.20 |
+
+Bite weighting beat unweighted catch in four of the five series. Baton Rouge
+request totals rose across years and followed temperature, not the index.
+Miami-Dade landing rates followed the calendar more than the index. Details:
+`validation/results/complaints_index_test.md`.

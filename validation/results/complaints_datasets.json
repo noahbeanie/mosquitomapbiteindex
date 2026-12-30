@@ -1,0 +1,81 @@
+{
+  "note": "Open mosquito complaint and landing-rate sources checked for the v1.0.1 bite-proxy test. Personal fields were not stored. District records contacts are omitted on purpose.",
+  "usable": [
+    {
+      "id": "nyc",
+      "place": "New York City",
+      "kind": "311 complaints",
+      "category": "complaint_type = Mosquitoes",
+      "years": "2016-05-31 to 2026-10-31",
+      "n": 5852,
+      "license": "NYC Open Data Terms of Use; Open Data Law, no restriction on use of the data",
+      "url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json"
+    },
+    {
+      "id": "baton_rouge",
+      "place": "East Baton Rouge Parish",
+      "kind": "mosquito control service requests",
+      "category": "type = MOSQUITO or BOTH",
+      "years": "2019-02-07 to 2026-12-29",
+      "n": 211390,
+      "license": "Public Domain",
+      "url": "https://data.brla.gov/resource/bktv-u9ua.json"
+    },
+    {
+      "id": "new_orleans",
+      "place": "New Orleans",
+      "kind": "311 complaints",
+      "category": "Mosquito Control / Mosquito Complaint",
+      "years": "2012-09-05 to 2026-12-27, January 2019 dropped",
+      "n": 4340,
+      "license": "CC0 1.0 on the current 311 dataset",
+      "url": "https://data.nola.gov/resource/2jgv-pqrq.json"
+    },
+    {
+      "id": "miami_dade_sr",
+      "place": "Miami-Dade County",
+      "kind": "mosquito control service requests",
+      "category": "completed mosquito-control service requests",
+      "years": "2017-04-28 to 2026-12-30",
+      "n": 409273,
+      "license": "Miami-Dade County public GIS; no separate licence stated on the service",
+      "url": "https://gisweb.miamidade.gov/ArcGIS/rest/services/SolidWaste/MD_MosquitoControlSR/FeatureServer/2"
+    },
+    {
+      "id": "miami_dade_lrc",
+      "place": "Miami-Dade County",
+      "kind": "landing-rate counts",
+      "category": "LandRate",
+      "years": "2017-02-28 to 2026-12-30",
+      "n": 29913,
+      "nonzero": 7322,
+      "traps": 38,
+      "license": "Miami-Dade County public GIS; no separate licence stated on the service",
+      "url": "https://gisweb.miamidade.gov/ArcGIS/rest/services/SolidWaste/MSQViewTrapCountsData/MapServer/4"
+    }
+  ],
+  "found_not_scored": [
+    {
+      "id": "chicago_hlc",
+      "place": "Chicago suburbs",
+      "reason": "Uelmen et al. 2023 HLC: 223 mosquitoes on 28 dates. Already used for evening-peak timing. Too few dates for weekly skill.",
+      "license": "Paper CC BY 4.0; GitHub deposit has no separate licence file"
+    },
+    {
+      "id": "boston",
+      "place": "Boston",
+      "reason": "Mosquitoes (West Nile) exists: 9 complaints in 2023 and 15 in 2024. Too thin for weekly skill.",
+      "license": "Open Data Commons PDDL"
+    }
+  ],
+  "checked_no_mosquito_category": [
+    "Chicago 311",
+    "Austin 311",
+    "Seattle customer service requests",
+    "Philadelphia 311",
+    "Houston 311 (2024 extract)",
+    "Washington DC 311",
+    "Kansas City 311",
+    "Minneapolis 311"
+  ]
+}

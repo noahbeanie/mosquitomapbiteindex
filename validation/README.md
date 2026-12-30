@@ -144,11 +144,15 @@ python validation/fetch_independent_florida.py
 python validation/independent_cohorts_test.py
 python validation/error_breakdown.py
 python validation/checkin_calibration.py --csv path/to/checkins.csv
+python validation/fetch_complaints.py
+python validation/complaints_index_test.py
 ```
 
 ArboNET correlations, the Keys zero-shot scores, and the error tables are in
 `results/`. Check-in calibration needs a real CSV and at least 250 rows; the
-unit test uses synthetic rows only.
+unit test uses synthetic rows only. The complaint scripts compare weekly 311
+and mosquito-control requests, and Miami-Dade landing rates, with the frozen
+v1.0.1 index.
 
 ## Files
 
@@ -183,6 +187,8 @@ unit test uses synthetic rows only.
 | `results/arbonet_culex_test.json` | Spearman correlations of packaged *Culex* and of temperature with CDC ArboNET neuroinvasive incidence |
 | `results/independent_cohorts_test.json` | Zero-shot v1.0.1 scores on the Florida Keys Marathon series, plus availability notes |
 | `results/error_breakdown.json`, `results/error_breakdown.md` | Town and NEON errors by region, guild, season, and year type |
+| `results/complaints_index_test.json`, `results/complaints_index_test.md` | Weekly 311 / service-request and Miami-Dade landing-rate scores against the frozen index |
+| `results/complaints_datasets.json` | Open complaint and landing-rate sources that were downloaded or rejected |
 | `results/scorecard_history.json` | Every saved scorecard |
 | `results/neon_between_sites.json` | Mean catch and mean model value per site, and their rank correlation |
 | `results/neon_diel.json` | Observed and predicted day-trap share per site |
