@@ -54,6 +54,8 @@ Temperature is the period mean of daily mean temperature. Calendar is the leave-
 - Norfolk, Chicago, Key West, and Marathon use Open-Meteo daily weather. Brownsville and Baltimore use NASA POWER daily weather because the Open-Meteo free archive returned a daily request limit.
 - CDC challenge files are used only for the northern-edge presence check. They are not used for fitting.
 - No model change was made. The aegypti chain, already computed as a diagnostic, does not beat the packaged mix on Key West and still loses to temperature on the aegypti series.
+- A later pre-specified candidate, `aegypti_lag14_blend`, raised median aegypti timing by 0.094 and did not worsen the albopictus checks. It was not adopted: warm-season timing fell by more than 0.02 at all three aegypti sites, and Marathon beyond-calendar fell by 0.067. See `aegypti_candidate_2026-12.md`.
+- Chicago winter taper cuts Cook County tiger weight from 0.615 to 0.167, which looks too strong beside 34,184 female *Ae. albopictus* counted in 2016–2026.
 
 ## Attribution
 

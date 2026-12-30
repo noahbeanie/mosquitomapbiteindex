@@ -95,6 +95,12 @@ python validation/container_heldout_test.py
 
 Zero-shot scores of the packaged container model on Norfolk, Chicago, Key West, Marathon, Brownsville, and Baltimore. St Augustine and the European ovitraps are excluded because they were used to train or choose the hybrid.
 
+```
+python validation/aegypti_candidate_test.py
+```
+
+Scores the pre-specified `aegypti_lag14_blend` candidate. It is not part of the package.
+
 ## Container Aedes in Europe
 
 ```
@@ -192,6 +198,7 @@ unit test uses synthetic rows only.
 | `results/arbonet_culex_test.json` | Spearman correlations of packaged *Culex* and of temperature with CDC ArboNET neuroinvasive incidence |
 | `results/independent_cohorts_test.json` | Zero-shot v1.0.1 scores on the Florida Keys Marathon series, plus availability notes |
 | `results/container_heldout_test.json`, `results/container_heldout_2026-12.md` | Zero-shot container-*Aedes* scores on held-out US BG-Sentinel and weekly series |
+| `results/aegypti_candidate_spec.md`, `results/aegypti_candidate_test.json`, `results/aegypti_candidate_2026-12.md` | Pre-specified aegypti candidate, scored and not adopted |
 | `results/error_breakdown.json`, `results/error_breakdown.md` | Town and NEON errors by region, guild, season, and year type |
 | `results/scorecard_history.json` | Every saved scorecard |
 | `results/neon_between_sites.json` | Mean catch and mean model value per site, and their rank correlation |

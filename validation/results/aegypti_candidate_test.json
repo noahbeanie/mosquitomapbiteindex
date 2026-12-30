@@ -1,0 +1,241 @@
+{
+ "candidate": "aegypti_lag14_blend",
+ "spec": "validation/results/aegypti_candidate_spec.md",
+ "fitted_on_heldout_sites": false,
+ "sites": {
+  "norfolk_bg": {
+   "label": "Norfolk VA BG-Sentinel Ae. albopictus",
+   "current": {
+    "n": 312.0,
+    "timing": 0.384,
+    "warm_season": 0.0168,
+    "within_season_median": 0.4318,
+    "between_years": 0.3706,
+    "between_years_n": 12.0,
+    "beyond_calendar": 0.3219,
+    "mean_obs": 27.2159
+   },
+   "candidate": {
+    "n": 312.0,
+    "timing": 0.384,
+    "warm_season": 0.0168,
+    "within_season_median": 0.4318,
+    "between_years": 0.3706,
+    "between_years_n": 12.0,
+    "beyond_calendar": 0.3219,
+    "mean_obs": 27.2159
+   },
+   "timing_change": 0.0,
+   "warm_season_change": 0.0,
+   "beyond_calendar_change": 0.0,
+   "yellow_weight": 0.0,
+   "tiger_weight": 1.0
+  },
+  "chicago_weekly": {
+   "label": "Chicago weekly Ae. albopictus females",
+   "current": {
+    "n": 179.0,
+    "timing": 0.19,
+    "warm_season": 0.2008,
+    "within_season_median": 0.1476,
+    "between_years": 0.3091,
+    "between_years_n": 11.0,
+    "beyond_calendar": 0.1723,
+    "mean_obs": 190.9721
+   },
+   "candidate": {
+    "n": 179.0,
+    "timing": 0.2098,
+    "warm_season": 0.2213,
+    "within_season_median": 0.1744,
+    "between_years": 0.4182,
+    "between_years_n": 11.0,
+    "beyond_calendar": 0.1825,
+    "mean_obs": 190.9721
+   },
+   "timing_change": 0.0198,
+   "warm_season_change": 0.0205,
+   "beyond_calendar_change": 0.0102,
+   "yellow_weight": 0.0368,
+   "tiger_weight": 0.162
+  },
+  "key_west_bg": {
+   "label": "Key West BG-Sentinel Ae. aegypti",
+   "current": {
+    "n": 546.0,
+    "timing": 0.2193,
+    "warm_season": 0.0757,
+    "within_season_median": 0.1231,
+    "between_years": -0.3455,
+    "between_years_n": 11.0,
+    "beyond_calendar": 0.1661,
+    "mean_obs": 3.4094
+   },
+   "candidate": {
+    "n": 546.0,
+    "timing": 0.3561,
+    "warm_season": 0.0388,
+    "within_season_median": 0.3345,
+    "between_years": -0.3273,
+    "between_years_n": 11.0,
+    "beyond_calendar": 0.1773,
+    "mean_obs": 3.4094
+   },
+   "timing_change": 0.1369,
+   "warm_season_change": -0.0369,
+   "beyond_calendar_change": 0.0112,
+   "yellow_weight": 0.4573,
+   "tiger_weight": 0.5422,
+   "forward": {
+    "early": {
+     "years": "2010-2015",
+     "current_timing": 0.2998,
+     "candidate_timing": 0.4243,
+     "timing_change": 0.1245,
+     "current_warm_season": 0.0763,
+     "candidate_warm_season": 0.0319,
+     "n": 307.0
+    },
+    "late": {
+     "years": "2016-2020",
+     "current_timing": 0.139,
+     "candidate_timing": 0.3004,
+     "timing_change": 0.1614,
+     "current_warm_season": 0.1361,
+     "candidate_warm_season": 0.0982,
+     "n": 239.0
+    }
+   }
+  },
+  "marathon_bg": {
+   "label": "Marathon area BG traps Ae. aegypti",
+   "current": {
+    "n": 199.0,
+    "timing": 0.4126,
+    "warm_season": 0.3338,
+    "within_season_median": 0.3681,
+    "between_years": 0.4,
+    "between_years_n": 4.0,
+    "beyond_calendar": 0.3529,
+    "mean_obs": 18.0151
+   },
+   "candidate": {
+    "n": 199.0,
+    "timing": 0.5066,
+    "warm_season": 0.2858,
+    "within_season_median": 0.4612,
+    "between_years": 0.2,
+    "between_years_n": 4.0,
+    "beyond_calendar": 0.2862,
+    "mean_obs": 18.0151
+   },
+   "timing_change": 0.094,
+   "warm_season_change": -0.048,
+   "beyond_calendar_change": -0.0666,
+   "yellow_weight": 0.4573,
+   "tiger_weight": 0.5422,
+   "forward": {
+    "early": {
+     "years": "2018-2019",
+     "current_timing": 0.4069,
+     "candidate_timing": 0.4656,
+     "timing_change": 0.0587,
+     "current_warm_season": -0.1447,
+     "candidate_warm_season": -0.1629,
+     "n": 102.0
+    },
+    "late": {
+     "years": "2020-2021",
+     "current_timing": 0.42,
+     "candidate_timing": 0.56,
+     "timing_change": 0.1399,
+     "current_warm_season": 0.6815,
+     "candidate_warm_season": 0.6498,
+     "n": 97.0
+    }
+   }
+  },
+  "brownsville_bg": {
+   "label": "Brownsville 2017 BG-Sentinel container Aedes",
+   "current": {
+    "n": 47.0,
+    "timing": 0.1348,
+    "warm_season": 0.2301,
+    "within_season_median": 0.1348,
+    "between_years": null,
+    "between_years_n": 1.0,
+    "beyond_calendar": null,
+    "mean_obs": 7.1384
+   },
+   "candidate": {
+    "n": 47.0,
+    "timing": 0.1945,
+    "warm_season": 0.2074,
+    "within_season_median": 0.1945,
+    "between_years": null,
+    "between_years_n": 1.0,
+    "beyond_calendar": null,
+    "mean_obs": 7.1384
+   },
+   "timing_change": 0.0597,
+   "warm_season_change": -0.0227,
+   "beyond_calendar_change": null,
+   "yellow_weight": 0.4627,
+   "tiger_weight": 0.532
+  },
+  "baltimore_bg": {
+   "label": "Baltimore BG-Sentinel Ae. albopictus",
+   "current": {
+    "n": 38.0,
+    "timing": 0.5396,
+    "warm_season": 0.2605,
+    "within_season_median": 0.6071,
+    "between_years": 0.3,
+    "between_years_n": 5.0,
+    "beyond_calendar": null,
+    "mean_obs": 38.3924
+   },
+   "candidate": {
+    "n": 38.0,
+    "timing": 0.5396,
+    "warm_season": 0.2605,
+    "within_season_median": 0.6071,
+    "between_years": 0.3,
+    "between_years_n": 5.0,
+    "beyond_calendar": null,
+    "mean_obs": 38.3924
+   },
+   "timing_change": 0.0,
+   "warm_season_change": 0.0,
+   "beyond_calendar_change": null,
+   "yellow_weight": 0.0,
+   "tiger_weight": 0.9645
+  }
+ },
+ "st_augustine": {
+  "nights": 89,
+  "weather": "NASA POWER daily, because the Open-Meteo archive returned a daily limit",
+  "index_mix_current": 0.6978,
+  "index_mix_candidate": 0.7424,
+  "tiger_hybrid": 0.734,
+  "timing_change": 0.0446,
+  "yellow_weight": 0.4568,
+  "tiger_weight": 0.5432,
+  "note": "The published St Augustine score uses the tiger hybrid only. The index mix is the abundance the live index uses."
+ },
+ "european_cells": {
+  "rescored": false,
+  "reason": "The candidate does not change the tiger hybrid or the tiger chain. European albopictus scores that use those paths are unchanged by construction. Cell weather was not re-downloaded."
+ },
+ "gate": {
+  "median_aegypti_timing_change": 0.094,
+  "key_west_late_timing_change": 0.1614,
+  "albopictus_not_worse_by_0_02": true,
+  "st_augustine_mix_not_worse_by_0_02": true,
+  "passed": false,
+  "timing_gate_passed": true,
+  "adopted": false,
+  "not_adopted_because": "Warm-season timing fell by more than 0.02 at Key West, Marathon, and Brownsville, and Marathon beyond-calendar fell by 0.067."
+ },
+ "evidence_note": "Three aegypti sites are thin evidence."
+}
