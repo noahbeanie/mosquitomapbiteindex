@@ -150,6 +150,15 @@ ArboNET correlations, the Keys zero-shot scores, and the error tables are in
 `results/`. Check-in calibration needs a real CSV and at least 250 rows; the
 unit test uses synthetic rows only.
 
+## Seven-day outlook hindcast
+
+```
+python validation/fetch_forecast_skill.py    # cache ERA5 and Previous Runs; skip files already saved
+python validation/forecast_skill.py          # frozen v1.0.1, leads 0-6, 2024-2026 mosquito season
+```
+
+The shipped model is not changed. Results are in `results/forecast_skill.md`.
+
 ## Files
 
 | Path | Contents |
