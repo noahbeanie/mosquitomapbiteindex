@@ -1,0 +1,75 @@
+{
+ "seed_only_audit": {
+  "comparisons": 12,
+  "accepted": 0,
+  "rejected_for_no_gain": 12,
+  "new_false_regressions": 0,
+  "old_false_regressions": 62,
+  "mean_new_false_regressions": 0.0,
+  "mean_old_false_regressions": 5.166666666666667
+ },
+ "joint_town": {
+  "1_joint_hurdle_no_flag": {
+   "town_timing_before": 0.358,
+   "town_timing_after": 0.458,
+   "town_level_before": 2.093,
+   "town_level_after": 1.712,
+   "old_gate": {
+    "passed": false,
+    "regressions": [
+     "neon_floodwater_warm",
+     "neon_floodwater_level_med",
+     "neon_snowmelt_level_med",
+     "neon_marsh_within",
+     "neon_marsh_warm",
+     "neon_marsh_level_med",
+     "neon_culex_warm",
+     "neon_culex_level_med"
+    ]
+   },
+   "noise_gate": {
+    "passed": false,
+    "target_pass": true,
+    "regressions": [
+     "neon_floodwater_warm",
+     "neon_floodwater_level_med",
+     "neon_snowmelt_level_med",
+     "neon_marsh_warm",
+     "neon_culex_warm",
+     "neon_culex_level_med"
+    ]
+   }
+  },
+  "3_joint_hurdle_debiased": {
+   "town_timing_before": 0.358,
+   "town_timing_after": 0.462,
+   "town_level_before": 2.093,
+   "town_level_after": 1.94,
+   "old_gate": {
+    "passed": false,
+    "regressions": [
+     "neon_floodwater_warm",
+     "neon_floodwater_level_med",
+     "neon_snowmelt_level_med",
+     "neon_marsh_warm",
+     "neon_marsh_level_med",
+     "neon_culex_warm",
+     "neon_culex_rank",
+     "neon_culex_level_med"
+    ]
+   },
+   "noise_gate": {
+    "passed": false,
+    "target_pass": true,
+    "regressions": [
+     "neon_snowmelt_level_med",
+     "neon_marsh_warm",
+     "neon_culex_warm",
+     "neon_culex_rank",
+     "neon_culex_level_med"
+    ]
+   }
+  }
+ },
+ "note": "VecDyn licensing is unresolved. The joint-town rejudge is diagnostic only."
+}
