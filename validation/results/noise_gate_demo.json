@@ -1,0 +1,96 @@
+{
+ "subset": "NEON domain CV guild scores plus unseen-town timing and level",
+ "audit": {
+  "draws": 40,
+  "group_size": 4,
+  "n_seeds": 20,
+  "new_false_acceptance": 0.0,
+  "new_false_regression": 0.0,
+  "old_averaged_false_acceptance": 0.0,
+  "old_averaged_false_regression": 0.525,
+  "old_single_seed_false_regression": 0.9,
+  "old_single_seed_comparisons": 190
+ },
+ "power": [
+  {
+   "delta": 0.03,
+   "target_detection": 0.725,
+   "loss_detection": 1.0
+  },
+  {
+   "delta": 0.05,
+   "target_detection": 1.0,
+   "loss_detection": 1.0
+  },
+  {
+   "delta": 0.1,
+   "target_detection": 1.0,
+   "loss_detection": 1.0
+  }
+ ],
+ "note": "VecDyn licensing is unresolved. The joint-town demonstration is diagnostic only.",
+ "compute": {
+  "baseline_seeds": 20,
+  "baseline_elapsed_s": 709.3,
+  "subset": "NEON domain CV guild scores plus unseen-town timing and level",
+  "joint_seeds": 8,
+  "joint_elapsed_s": 569.3
+ },
+ "joint_paired": {
+  "seeds": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "means": {
+   "baseline_town_timing": 0.3710041201678223,
+   "joint_town_timing": 0.4568441759450338,
+   "baseline_town_level": 2.1645527694543274,
+   "joint_town_level": 2.0569257828748557
+  },
+  "old_gate": {
+   "passed": false,
+   "target_pass": true,
+   "regressions": [
+    "neon/marsh/level",
+    "neon/culex/within",
+    "neon/culex/level",
+    "neon/culex/warm",
+    "neon/marsh/warm",
+    "neon/snowmelt/level",
+    "neon/marsh/rank",
+    "neon/floodwater/level"
+   ]
+  },
+  "noise_gate": {
+   "passed": false,
+   "target_pass": true,
+   "regressions": [
+    "neon/culex/level",
+    "neon/culex/warm",
+    "neon/culex/within",
+    "neon/floodwater/level",
+    "neon/marsh/level",
+    "neon/marsh/rank",
+    "neon/marsh/warm",
+    "neon/snowmelt/level"
+   ],
+   "hard_cap_losses": [
+    "neon/culex/level",
+    "neon/culex/warm",
+    "neon/floodwater/level",
+    "neon/marsh/rank",
+    "neon/marsh/warm",
+    "neon/snowmelt/level"
+   ],
+   "missing": []
+  },
+  "town_timing_mean_gain": 0.08584005577721152,
+  "town_level_mean_gain": 0.10762698657947173
+ }
+}
