@@ -1,0 +1,472 @@
+{
+ "design": "smooth statewide curve times v1.0.1 anomaly, CO2 level",
+ "trap_types": {
+  "CO2": {
+   "leave_one_region_out": {
+    "candidate": {
+     "n": 3141.0,
+     "timing_median": 0.532914922685545,
+     "beyond_calendar": 0.12326870190734096,
+     "level_signed_median": -1.1715190691347064,
+     "level_abs_median": 1.3033407609380774,
+     "counties": 17.0
+    },
+    "v101": {
+     "n": 3141.0,
+     "timing_median": -0.040573366476380573,
+     "beyond_calendar": 0.14389916707276731,
+     "level_signed_median": -4.485141788609273,
+     "level_abs_median": 4.485141788609273,
+     "counties": 17.0
+    },
+    "calendar": {
+     "n": 3141.0,
+     "timing_median": 0.4878136325621835,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 17.0
+    }
+   },
+   "forward": {
+    "candidate": {
+     "n": 981.0,
+     "timing_median": 0.5742622157716497,
+     "beyond_calendar": 0.1240716884082433,
+     "level_signed_median": -0.039781807411984095,
+     "level_abs_median": 0.6077173602176902,
+     "counties": 17.0
+    },
+    "v101": {
+     "n": 981.0,
+     "timing_median": -0.053217223028543786,
+     "beyond_calendar": 0.11728578021797594,
+     "level_signed_median": -4.40215612682405,
+     "level_abs_median": 4.40215612682405,
+     "counties": 17.0
+    },
+    "calendar": {
+     "n": 981.0,
+     "timing_median": 0.6322538157613049,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 17.0
+    }
+   }
+  },
+  "GRAV": {
+   "leave_one_region_out": {
+    "candidate": {
+     "n": 2834.0,
+     "timing_median": 0.42846901252450603,
+     "beyond_calendar": 0.10099837454010625,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 17.0
+    },
+    "v101": {
+     "n": 2834.0,
+     "timing_median": 0.11202094913619101,
+     "beyond_calendar": 0.11233038031255788,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 17.0
+    },
+    "calendar": {
+     "n": 2834.0,
+     "timing_median": 0.5107500283293434,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 17.0
+    }
+   },
+   "forward": {
+    "candidate": {
+     "n": 877.0,
+     "timing_median": 0.628929294342591,
+     "beyond_calendar": 0.1636242837207218,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 14.0
+    },
+    "v101": {
+     "n": 877.0,
+     "timing_median": 0.22620245027732683,
+     "beyond_calendar": 0.18171040240133499,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 14.0
+    },
+    "calendar": {
+     "n": 877.0,
+     "timing_median": 0.7206423759457159,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 14.0
+    }
+   }
+  },
+  "NJLT": {
+   "leave_one_region_out": {
+    "candidate": {
+     "n": 2653.0,
+     "timing_median": 0.6027132212125763,
+     "beyond_calendar": 0.08079443284683571,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 19.0
+    },
+    "v101": {
+     "n": 2653.0,
+     "timing_median": 0.058810663021189334,
+     "beyond_calendar": 0.07337555523224458,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 19.0
+    },
+    "calendar": {
+     "n": 2653.0,
+     "timing_median": 0.5338820896241857,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 19.0
+    }
+   },
+   "forward": {
+    "candidate": {
+     "n": 481.0,
+     "timing_median": 0.6677551020408163,
+     "beyond_calendar": -0.011966573411914571,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 11.0
+    },
+    "v101": {
+     "n": 481.0,
+     "timing_median": 0.05815295815295816,
+     "beyond_calendar": 0.022887950070635325,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 11.0
+    },
+    "calendar": {
+     "n": 481.0,
+     "timing_median": 0.79285466879977,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 11.0
+    }
+   }
+  },
+  "BGS": {
+   "leave_one_region_out": {
+    "candidate": {
+     "n": 1537.0,
+     "timing_median": 0.37294049407504803,
+     "beyond_calendar": 0.16889485634502024,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 18.0
+    },
+    "v101": {
+     "n": 1537.0,
+     "timing_median": 0.2153335086480705,
+     "beyond_calendar": 0.20584585367594418,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 18.0
+    },
+    "calendar": {
+     "n": 1537.0,
+     "timing_median": 0.4160200610997109,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 18.0
+    }
+   },
+   "forward": {
+    "candidate": {
+     "n": 491.0,
+     "timing_median": 0.22295777245067305,
+     "beyond_calendar": 0.31364427347945745,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 10.0
+    },
+    "v101": {
+     "n": 491.0,
+     "timing_median": 0.23196039084196973,
+     "beyond_calendar": 0.34236690982970125,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 10.0
+    },
+    "calendar": {
+     "n": 491.0,
+     "timing_median": 0.28507164697477416,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 10.0
+    }
+   }
+  },
+  "KERN": {
+   "leave_one_region_out": {
+    "candidate": {
+     "n": 444.0,
+     "timing_median": 0.3780604767379517,
+     "beyond_calendar": 0.09011867781327437,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 1.0
+    },
+    "v101": {
+     "n": 444.0,
+     "timing_median": -0.1294091831980426,
+     "beyond_calendar": 0.2292414008948328,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 1.0
+    },
+    "calendar": {
+     "n": 444.0,
+     "timing_median": 0.3474987939837954,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 1.0
+    }
+   },
+   "forward": {
+    "candidate": {
+     "n": 147.0,
+     "timing_median": 0.2552911764457013,
+     "beyond_calendar": 0.3405945731882178,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 1.0
+    },
+    "v101": {
+     "n": 147.0,
+     "timing_median": 0.11062040514095306,
+     "beyond_calendar": 0.38295484029551136,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 1.0
+    },
+    "calendar": {
+     "n": 147.0,
+     "timing_median": 0.30284077866232023,
+     "beyond_calendar": NaN,
+     "level_signed_median": NaN,
+     "level_abs_median": NaN,
+     "counties": 1.0
+    }
+   }
+  }
+ },
+ "neon": {
+  "SJER": {
+   "elevation_m": 329.0,
+   "weight": 1.0,
+   "n": 186.0,
+   "candidate_timing": 0.3025926765582999,
+   "v101_timing": 0.5615410194275003
+  },
+  "SOAP": {
+   "elevation_m": 1213.0,
+   "weight": 1.0,
+   "n": 42.0,
+   "candidate_timing": 0.5124357436045314,
+   "v101_timing": 0.5961269866719896
+  },
+  "TEAK": {
+   "elevation_m": 2175.0,
+   "weight": 0.0,
+   "n": 23.0,
+   "candidate_timing": 0.6562769079835273,
+   "v101_timing": 0.6562769079835273
+  }
+ },
+ "riverside_vecdyn": {
+  "n": 177.0,
+  "candidate_timing": 0.09120345648636254,
+  "v101_timing": 0.2980799091081235,
+  "note": "VecDyn Riverside overlaps VectorSurv Riverside and was not used for fitting."
+ },
+ "city_impact": {
+  "Fresno": {
+   "summer_v101_per_trap_night": 0.2998935705795601,
+   "summer_candidate_per_trap_night": 6.8852863677241745,
+   "culex_ratio": 22.250498307624365,
+   "index_points_if_culex_dominates": 4.475765740983853
+  },
+  "Sacramento": {
+   "summer_v101_per_trap_night": 0.8580909630533665,
+   "summer_candidate_per_trap_night": 6.973997072501941,
+   "culex_ratio": 8.045236466852373,
+   "index_points_if_culex_dominates": 3.0081348254908775
+  },
+  "Los Angeles": {
+   "summer_v101_per_trap_night": 0.2780813908900314,
+   "summer_candidate_per_trap_night": 6.969070723914177,
+   "culex_ratio": 24.226038003885783,
+   "index_points_if_culex_dominates": 4.598486576460684
+  },
+  "Bakersfield": {
+   "summer_v101_per_trap_night": 0.5789016196500404,
+   "summer_candidate_per_trap_night": 6.934969887087174,
+   "culex_ratio": 11.793090145030131,
+   "index_points_if_culex_dominates": 3.559869892320938
+  }
+ },
+ "climate": {
+  "Butte": {
+   "lat": 39.658926,
+   "lon": -121.72651,
+   "summer_precip_mm": 12.63076923076923,
+   "weight": 1.0,
+   "irrigated_land_share": 0.18408239999999998
+  },
+  "Colusa": {
+   "lat": 39.153446,
+   "lon": -122.083801,
+   "summer_precip_mm": 6.234615384615385,
+   "weight": 1.0,
+   "irrigated_land_share": 0.317192
+  },
+  "Fresno": {
+   "lat": 36.743848,
+   "lon": -119.765291,
+   "summer_precip_mm": 3.888461538461539,
+   "weight": 1.0,
+   "irrigated_land_share": 0.25518240000000003
+  },
+  "Glenn": {
+   "lat": 39.665777,
+   "lon": -122.179287,
+   "summer_precip_mm": 7.992307692307692,
+   "weight": 1.0,
+   "irrigated_land_share": 0.289155
+  },
+  "Kern": {
+   "lat": 35.369809,
+   "lon": -118.941786,
+   "summer_precip_mm": 3.3192307692307685,
+   "weight": 1.0,
+   "irrigated_land_share": 0.1403703
+  },
+  "Kings": {
+   "lat": 36.252657,
+   "lon": -119.726922,
+   "summer_precip_mm": 3.5576923076923084,
+   "weight": 1.0,
+   "irrigated_land_share": 0.4181562
+  },
+  "Los Angeles": {
+   "lat": 34.067886,
+   "lon": -118.24599,
+   "summer_precip_mm": 8.580769230769231,
+   "weight": 1.0,
+   "irrigated_land_share": 0.005251400000000001
+  },
+  "Madera": {
+   "lat": 37.037074,
+   "lon": -120.009796,
+   "summer_precip_mm": 3.646153846153846,
+   "weight": 1.0,
+   "irrigated_land_share": 0.2195744
+  },
+  "Merced": {
+   "lat": 37.274812,
+   "lon": -120.628944,
+   "summer_precip_mm": 3.0038461538461543,
+   "weight": 1.0,
+   "irrigated_land_share": 0.39857880000000007
+  },
+  "Orange": {
+   "lat": 33.732683,
+   "lon": -117.858773,
+   "summer_precip_mm": 8.392307692307693,
+   "weight": 1.0,
+   "irrigated_land_share": 0.008326400000000001
+  },
+  "Placer": {
+   "lat": 38.839708,
+   "lon": -121.198379,
+   "summer_precip_mm": 9.207692307692309,
+   "weight": 1.0,
+   "irrigated_land_share": 0.0224796
+  },
+  "Riverside": {
+   "lat": 33.799274,
+   "lon": -117.076969,
+   "summer_precip_mm": 10.426923076923078,
+   "weight": 1.0,
+   "irrigated_land_share": 0.0272745
+  },
+  "Sacramento": {
+   "lat": 38.568337,
+   "lon": -121.381235,
+   "summer_precip_mm": 7.403846153846154,
+   "weight": 1.0,
+   "irrigated_land_share": 0.1624218
+  },
+  "San Bernardino": {
+   "lat": 34.190969,
+   "lon": -117.359766,
+   "summer_precip_mm": 21.553846153846152,
+   "weight": 1.0,
+   "irrigated_land_share": 0.0016274999999999998
+  },
+  "San Joaquin": {
+   "lat": 37.924541,
+   "lon": -121.302289,
+   "summer_precip_mm": 5.153846153846154,
+   "weight": 1.0,
+   "irrigated_land_share": 0.5465568000000001
+  },
+  "Stanislaus": {
+   "lat": 37.618447,
+   "lon": -120.955882,
+   "summer_precip_mm": 3.530769230769231,
+   "weight": 1.0,
+   "irrigated_land_share": 0.3976585
+  },
+  "Sutter": {
+   "lat": 39.137197,
+   "lon": -121.643973,
+   "summer_precip_mm": 7.1461538461538465,
+   "weight": 1.0,
+   "irrigated_land_share": 0.5154396
+  },
+  "Tulare": {
+   "lat": 36.254134,
+   "lon": -119.23454,
+   "summer_precip_mm": 5.253846153846154,
+   "weight": 1.0,
+   "irrigated_land_share": 0.1840725
+  },
+  "Yolo": {
+   "lat": 38.598163,
+   "lon": -121.718874,
+   "summer_precip_mm": 7.003846153846154,
+   "weight": 1.0,
+   "irrigated_land_share": 0.3615048
+  },
+  "Yuba": {
+   "lat": 39.131905,
+   "lon": -121.510607,
+   "summer_precip_mm": 8.907692307692308,
+   "weight": 1.0,
+   "irrigated_land_share": 0.17919839999999998
+  }
+ }
+}
