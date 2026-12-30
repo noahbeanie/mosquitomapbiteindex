@@ -1,0 +1,3717 @@
+{
+ "model": "v1.0.1 frozen, zero-shot",
+ "scorecard_changed": false,
+ "vectorsurv": {
+  "trap_types": {
+   "BGS": {
+    "counties": {
+     "Butte": {
+      "n": 11.0,
+      "timing": 0.1545,
+      "timing_ci_low": -0.5238,
+      "timing_ci_high": 0.7664,
+      "within_season": {
+       "groups": 1.0,
+       "median": 0.0286,
+       "lowest": 0.0286
+      },
+      "spring": {
+       "n": 1.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 2.0,
+       "rho": null
+      },
+      "beyond_calendar": null,
+      "rain": {
+       "obs_vs_rain": -0.205,
+       "model_vs_rain": 0.5786,
+       "n": 11.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 11,
+      "lat": 39.6653,
+      "annual_precip_mm": 1191.3199,
+      "excluded_from_medians": "fewer than 24 months"
+     },
+     "Colusa": {
+      "n": 61.0,
+      "timing": 0.0653,
+      "timing_ci_low": -0.187,
+      "timing_ci_high": 0.3666,
+      "within_season": {
+       "groups": 10.0,
+       "median": -0.2,
+       "lowest": -0.4857
+      },
+      "spring": {
+       "n": 10.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 10.0,
+       "rho": -0.0909
+      },
+      "beyond_calendar": 0.0447,
+      "rain": {
+       "obs_vs_rain": -0.3078,
+       "model_vs_rain": 0.6421,
+       "n": 61.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 61,
+      "lat": 39.1777,
+      "annual_precip_mm": 487.9439
+     },
+     "Fresno": {
+      "n": 122.0,
+      "timing": 0.2842,
+      "timing_ci_low": 0.1007,
+      "timing_ci_high": 0.4392,
+      "within_season": {
+       "groups": 13.0,
+       "median": 0.3091,
+       "lowest": -0.2667
+      },
+      "spring": {
+       "n": 35.0,
+       "rho": 0.5997
+      },
+      "between_years": {
+       "years": 13.0,
+       "rho": -0.2143
+      },
+      "beyond_calendar": 0.2375,
+      "rain": {
+       "obs_vs_rain": -0.3524,
+       "model_vs_rain": 0.4454,
+       "n": 122.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 122,
+      "lat": 36.761,
+      "annual_precip_mm": 374.8205
+     },
+     "Glenn": {
+      "n": 4.0,
+      "timing": null,
+      "timing_ci_low": null,
+      "timing_ci_high": null,
+      "within_season": {
+       "groups": 0.0,
+       "median": null,
+       "lowest": null
+      },
+      "spring": {
+       "n": 0.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 1.0,
+       "rho": null
+      },
+      "beyond_calendar": null,
+      "rain": {
+       "obs_vs_rain": null,
+       "model_vs_rain": null,
+       "n": 4.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 4,
+      "lat": 39.6025,
+      "annual_precip_mm": 605.0166,
+      "excluded_from_medians": "fewer than 24 months"
+     },
+     "Kern": {
+      "n": 76.0,
+      "timing": 0.0471,
+      "timing_ci_low": -0.1676,
+      "timing_ci_high": 0.2833,
+      "within_season": {
+       "groups": 9.0,
+       "median": -0.1071,
+       "lowest": -0.5714
+      },
+      "spring": {
+       "n": 16.0,
+       "rho": 0.1794
+      },
+      "between_years": {
+       "years": 12.0,
+       "rho": 0.3357
+      },
+      "beyond_calendar": -0.0701,
+      "rain": {
+       "obs_vs_rain": -0.0935,
+       "model_vs_rain": 0.6212,
+       "n": 76.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 76,
+      "lat": 35.3466,
+      "annual_precip_mm": 278.403
+     },
+     "Kings": {
+      "n": 77.0,
+      "timing": 0.0014,
+      "timing_ci_low": -0.2303,
+      "timing_ci_high": 0.2828,
+      "within_season": {
+       "groups": 9.0,
+       "median": -0.1429,
+       "lowest": -0.6571
+      },
+      "spring": {
+       "n": 19.0,
+       "rho": -0.1123
+      },
+      "between_years": {
+       "years": 13.0,
+       "rho": -0.011
+      },
+      "beyond_calendar": 0.121,
+      "rain": {
+       "obs_vs_rain": -0.0817,
+       "model_vs_rain": 0.8681,
+       "n": 77.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 77,
+      "lat": 36.0725,
+      "annual_precip_mm": 227.1793
+     },
+     "Los Angeles": {
+      "n": 160.0,
+      "timing": 0.4969,
+      "timing_ci_low": 0.3626,
+      "timing_ci_high": 0.6154,
+      "within_season": {
+       "groups": 14.0,
+       "median": 0.3969,
+       "lowest": -0.3455
+      },
+      "spring": {
+       "n": 42.0,
+       "rho": 0.4954
+      },
+      "between_years": {
+       "years": 15.0,
+       "rho": 0.4321
+      },
+      "beyond_calendar": 0.4108,
+      "rain": {
+       "obs_vs_rain": 0.0117,
+       "model_vs_rain": 0.3414,
+       "n": 160.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 160,
+      "lat": 34.1964,
+      "annual_precip_mm": 455.0483
+     },
+     "Madera": {
+      "n": 77.0,
+      "timing": 0.3751,
+      "timing_ci_low": 0.1431,
+      "timing_ci_high": 0.5882,
+      "within_season": {
+       "groups": 7.0,
+       "median": 0.5833,
+       "lowest": -0.2143
+      },
+      "spring": {
+       "n": 20.0,
+       "rho": 0.5203
+      },
+      "between_years": {
+       "years": 11.0,
+       "rho": -0.3545
+      },
+      "beyond_calendar": -0.1716,
+      "rain": {
+       "obs_vs_rain": -0.3171,
+       "model_vs_rain": -0.2278,
+       "n": 77.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 77,
+      "lat": 37.2098,
+      "annual_precip_mm": 681.8732
+     },
+     "Merced": {
+      "n": 71.0,
+      "timing": 0.2492,
+      "timing_ci_low": 0.0248,
+      "timing_ci_high": 0.4663,
+      "within_season": {
+       "groups": 10.0,
+       "median": 0.3071,
+       "lowest": -0.8571
+      },
+      "spring": {
+       "n": 17.0,
+       "rho": 0.7059
+      },
+      "between_years": {
+       "years": 10.0,
+       "rho": 0.3212
+      },
+      "beyond_calendar": 0.3769,
+      "rain": {
+       "obs_vs_rain": 0.1155,
+       "model_vs_rain": 0.5648,
+       "n": 71.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 71,
+      "lat": 37.1948,
+      "annual_precip_mm": 339.2009
+     },
+     "Orange": {
+      "n": 131.0,
+      "timing": 0.2555,
+      "timing_ci_low": 0.0721,
+      "timing_ci_high": 0.4119,
+      "within_season": {
+       "groups": 11.0,
+       "median": 0.1608,
+       "lowest": -0.6084
+      },
+      "spring": {
+       "n": 33.0,
+       "rho": 0.3402
+      },
+      "between_years": {
+       "years": 11.0,
+       "rho": 0.5
+      },
+      "beyond_calendar": 0.3984,
+      "rain": {
+       "obs_vs_rain": -0.2132,
+       "model_vs_rain": 0.6559,
+       "n": 131.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 131,
+      "lat": 33.6757,
+      "annual_precip_mm": 356.0455
+     },
+     "Placer": {
+      "n": 92.0,
+      "timing": 0.5342,
+      "timing_ci_low": 0.3367,
+      "timing_ci_high": 0.6742,
+      "within_season": {
+       "groups": 10.0,
+       "median": 0.6637,
+       "lowest": 0.1429
+      },
+      "spring": {
+       "n": 20.0,
+       "rho": 0.4799
+      },
+      "between_years": {
+       "years": 11.0,
+       "rho": -0.0455
+      },
+      "beyond_calendar": -0.0453,
+      "rain": {
+       "obs_vs_rain": -0.5078,
+       "model_vs_rain": -0.6782,
+       "n": 92.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 92,
+      "lat": 39.062,
+      "annual_precip_mm": 1264.9555
+     },
+     "Riverside": {
+      "n": 127.0,
+      "timing": 0.3878,
+      "timing_ci_low": 0.2185,
+      "timing_ci_high": 0.5228,
+      "within_season": {
+       "groups": 11.0,
+       "median": 0.2937,
+       "lowest": 0.014
+      },
+      "spring": {
+       "n": 31.0,
+       "rho": 0.3903
+      },
+      "between_years": {
+       "years": 11.0,
+       "rho": 0.2
+      },
+      "beyond_calendar": 0.341,
+      "rain": {
+       "obs_vs_rain": -0.1366,
+       "model_vs_rain": 0.5927,
+       "n": 127.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 127,
+      "lat": 33.7298,
+      "annual_precip_mm": 115.9014
+     },
+     "Sacramento": {
+      "n": 81.0,
+      "timing": 0.5067,
+      "timing_ci_low": 0.2789,
+      "timing_ci_high": 0.6866,
+      "within_season": {
+       "groups": 8.0,
+       "median": 0.5965,
+       "lowest": -0.0952
+      },
+      "spring": {
+       "n": 22.0,
+       "rho": 0.4064
+      },
+      "between_years": {
+       "years": 8.0,
+       "rho": 0.0
+      },
+      "beyond_calendar": 0.0444,
+      "rain": {
+       "obs_vs_rain": -0.4738,
+       "model_vs_rain": -0.0503,
+       "n": 81.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 81,
+      "lat": 38.4501,
+      "annual_precip_mm": 636.9914
+     },
+     "San Bernardino": {
+      "n": 122.0,
+      "timing": -0.1701,
+      "timing_ci_low": -0.3362,
+      "timing_ci_high": 0.0321,
+      "within_season": {
+       "groups": 12.0,
+       "median": -0.0864,
+       "lowest": -0.6485
+      },
+      "spring": {
+       "n": 33.0,
+       "rho": -0.0475
+      },
+      "between_years": {
+       "years": 12.0,
+       "rho": -0.3706
+      },
+      "beyond_calendar": 0.0223,
+      "rain": {
+       "obs_vs_rain": -0.3252,
+       "model_vs_rain": 0.7172,
+       "n": 122.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 122,
+      "lat": 34.8567,
+      "annual_precip_mm": 97.635
+     },
+     "San Joaquin": {
+      "n": 67.0,
+      "timing": 0.3384,
+      "timing_ci_low": 0.1075,
+      "timing_ci_high": 0.5561,
+      "within_season": {
+       "groups": 7.0,
+       "median": 0.1429,
+       "lowest": -0.5
+      },
+      "spring": {
+       "n": 15.0,
+       "rho": 0.6964
+      },
+      "between_years": {
+       "years": 9.0,
+       "rho": 0.1833
+      },
+      "beyond_calendar": 0.1692,
+      "rain": {
+       "obs_vs_rain": -0.2083,
+       "model_vs_rain": 0.5041,
+       "n": 67.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 67,
+      "lat": 37.935,
+      "annual_precip_mm": 503.5672
+     },
+     "Stanislaus": {
+      "n": 69.0,
+      "timing": -0.0125,
+      "timing_ci_low": -0.2679,
+      "timing_ci_high": 0.2516,
+      "within_season": {
+       "groups": 7.0,
+       "median": 0.0952,
+       "lowest": -0.619
+      },
+      "spring": {
+       "n": 15.0,
+       "rho": 0.0107
+      },
+      "between_years": {
+       "years": 10.0,
+       "rho": 0.3576
+      },
+      "beyond_calendar": 0.1339,
+      "rain": {
+       "obs_vs_rain": -0.2835,
+       "model_vs_rain": 0.5082,
+       "n": 69.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 69,
+      "lat": 37.5623,
+      "annual_precip_mm": 395.098
+     },
+     "Sutter": {
+      "n": 36.0,
+      "timing": 0.1296,
+      "timing_ci_low": -0.2416,
+      "timing_ci_high": 0.4711,
+      "within_season": {
+       "groups": 2.0,
+       "median": -0.0179,
+       "lowest": -0.1429
+      },
+      "spring": {
+       "n": 2.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 8.0,
+       "rho": 0.7143
+      },
+      "beyond_calendar": 0.2547,
+      "rain": {
+       "obs_vs_rain": -0.2632,
+       "model_vs_rain": 0.4816,
+       "n": 36.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 36,
+      "lat": 39.0362,
+      "annual_precip_mm": 550.0865
+     },
+     "Tulare": {
+      "n": 91.0,
+      "timing": 0.2065,
+      "timing_ci_low": -0.0221,
+      "timing_ci_high": 0.412,
+      "within_season": {
+       "groups": 10.0,
+       "median": 0.2893,
+       "lowest": -0.6429
+      },
+      "spring": {
+       "n": 25.0,
+       "rho": 0.2985
+      },
+      "between_years": {
+       "years": 11.0,
+       "rho": -0.1091
+      },
+      "beyond_calendar": 0.2013,
+      "rain": {
+       "obs_vs_rain": -0.0709,
+       "model_vs_rain": 0.2302,
+       "n": 91.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 91,
+      "lat": 36.2288,
+      "annual_precip_mm": 635.2923
+     },
+     "Yolo": {
+      "n": 49.0,
+      "timing": 0.1076,
+      "timing_ci_low": -0.1676,
+      "timing_ci_high": 0.3594,
+      "within_season": {
+       "groups": 6.0,
+       "median": 0.2095,
+       "lowest": -0.6571
+      },
+      "spring": {
+       "n": 12.0,
+       "rho": 0.8951
+      },
+      "between_years": {
+       "years": 7.0,
+       "rho": 0.25
+      },
+      "beyond_calendar": -0.0369,
+      "rain": {
+       "obs_vs_rain": -0.6102,
+       "model_vs_rain": 0.4708,
+       "n": 49.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 49,
+      "lat": 38.6796,
+      "annual_precip_mm": 492.3092
+     },
+     "Yuba": {
+      "n": 13.0,
+      "timing": 0.6464,
+      "timing_ci_low": 0.1147,
+      "timing_ci_high": 0.8896,
+      "within_season": {
+       "groups": 0.0,
+       "median": null,
+       "lowest": null
+      },
+      "spring": {
+       "n": 1.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 3.0,
+       "rho": null
+      },
+      "beyond_calendar": null,
+      "rain": {
+       "obs_vs_rain": -0.0775,
+       "model_vs_rain": 0.3136,
+       "n": 13.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 13,
+      "lat": 39.2701,
+      "annual_precip_mm": 960.4572,
+      "excluded_from_medians": "fewer than 24 months"
+     }
+    },
+    "n_counties": 17,
+    "n_counties_listed": 20,
+    "timing_median": 0.2492,
+    "timing_median_without_riverside": 0.2278,
+    "between_places": -0.1201,
+    "level_abs_median": null,
+    "level_signed_median": null,
+    "within_season_median": 0.2095,
+    "between_years_median": 0.1833,
+    "beyond_calendar_median": 0.1339,
+    "arid_level_median": null,
+    "spring_timing_median": 0.4064,
+    "timing_32_40n_median": 0.2492,
+    "opposite_rain_counties": [
+     "Colusa",
+     "Fresno",
+     "Kern",
+     "Kings",
+     "Orange",
+     "Riverside",
+     "San Bernardino",
+     "San Joaquin",
+     "Stanislaus",
+     "Sutter",
+     "Tulare",
+     "Yolo"
+    ],
+    "comparable_level": false
+   },
+   "CO2": {
+    "counties": {
+     "Butte": {
+      "n": 1.0,
+      "timing": null,
+      "timing_ci_low": null,
+      "timing_ci_high": null,
+      "within_season": {
+       "groups": 0.0,
+       "median": null,
+       "lowest": null
+      },
+      "spring": {
+       "n": 0.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 0.0,
+       "rho": null
+      },
+      "beyond_calendar": null,
+      "rain": {
+       "obs_vs_rain": null,
+       "model_vs_rain": null,
+       "n": 1.0,
+       "opposite": false
+      },
+      "level_doublings": 1.1321,
+      "n_months": 1,
+      "lat": 39.6653,
+      "annual_precip_mm": 1191.3199,
+      "excluded_from_medians": "fewer than 24 months"
+     },
+     "Fresno": {
+      "n": 188.0,
+      "timing": -0.1913,
+      "timing_ci_low": -0.3188,
+      "timing_ci_high": -0.0582,
+      "within_season": {
+       "groups": 21.0,
+       "median": -0.2667,
+       "lowest": -0.8095
+      },
+      "spring": {
+       "n": 56.0,
+       "rho": 0.6378
+      },
+      "between_years": {
+       "years": 21.0,
+       "rho": 0.6013
+      },
+      "beyond_calendar": 0.3663,
+      "rain": {
+       "obs_vs_rain": -0.5885,
+       "model_vs_rain": 0.542,
+       "n": 188.0,
+       "opposite": true
+      },
+      "level_doublings": -4.7029,
+      "n_months": 188,
+      "lat": 36.761,
+      "annual_precip_mm": 374.8205
+     },
+     "Kern": {
+      "n": 176.0,
+      "timing": -0.2626,
+      "timing_ci_low": -0.3805,
+      "timing_ci_high": -0.098,
+      "within_season": {
+       "groups": 23.0,
+       "median": -0.5667,
+       "lowest": -0.9643
+      },
+      "spring": {
+       "n": 50.0,
+       "rho": 0.5804
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": 0.4209
+      },
+      "beyond_calendar": 0.2366,
+      "rain": {
+       "obs_vs_rain": -0.4784,
+       "model_vs_rain": 0.6206,
+       "n": 176.0,
+       "opposite": true
+      },
+      "level_doublings": -6.7671,
+      "n_months": 176,
+      "lat": 35.3466,
+      "annual_precip_mm": 278.403
+     },
+     "Kings": {
+      "n": 151.0,
+      "timing": -0.235,
+      "timing_ci_low": -0.3945,
+      "timing_ci_high": -0.0679,
+      "within_season": {
+       "groups": 21.0,
+       "median": -0.5238,
+       "lowest": -0.9429
+      },
+      "spring": {
+       "n": 43.0,
+       "rho": 0.4561
+      },
+      "between_years": {
+       "years": 21.0,
+       "rho": 0.3273
+      },
+      "beyond_calendar": 0.2648,
+      "rain": {
+       "obs_vs_rain": -0.3296,
+       "model_vs_rain": 0.8165,
+       "n": 151.0,
+       "opposite": true
+      },
+      "level_doublings": -6.822,
+      "n_months": 151,
+      "lat": 36.0725,
+      "annual_precip_mm": 227.1793
+     },
+     "Los Angeles": {
+      "n": 286.0,
+      "timing": 0.327,
+      "timing_ci_low": 0.2181,
+      "timing_ci_high": 0.4178,
+      "within_season": {
+       "groups": 24.0,
+       "median": 0.4615,
+       "lowest": -0.3217
+      },
+      "spring": {
+       "n": 72.0,
+       "rho": 0.4239
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": -0.3957
+      },
+      "beyond_calendar": 0.0389,
+      "rain": {
+       "obs_vs_rain": -0.5704,
+       "model_vs_rain": 0.1797,
+       "n": 286.0,
+       "opposite": true
+      },
+      "level_doublings": -3.0247,
+      "n_months": 286,
+      "lat": 34.1964,
+      "annual_precip_mm": 455.0483
+     },
+     "Madera": {
+      "n": 125.0,
+      "timing": 0.2941,
+      "timing_ci_low": 0.1106,
+      "timing_ci_high": 0.445,
+      "within_season": {
+       "groups": 17.0,
+       "median": 0.2857,
+       "lowest": -0.2857
+      },
+      "spring": {
+       "n": 30.0,
+       "rho": 0.0216
+      },
+      "between_years": {
+       "years": 19.0,
+       "rho": 0.207
+      },
+      "beyond_calendar": -0.0437,
+      "rain": {
+       "obs_vs_rain": -0.3513,
+       "model_vs_rain": -0.0036,
+       "n": 125.0,
+       "opposite": false
+      },
+      "level_doublings": -5.1107,
+      "n_months": 125,
+      "lat": 37.2098,
+      "annual_precip_mm": 681.8732
+     },
+     "Merced": {
+      "n": 157.0,
+      "timing": -0.242,
+      "timing_ci_low": -0.3861,
+      "timing_ci_high": -0.0751,
+      "within_season": {
+       "groups": 21.0,
+       "median": -0.4857,
+       "lowest": -0.9286
+      },
+      "spring": {
+       "n": 38.0,
+       "rho": 0.366
+      },
+      "between_years": {
+       "years": 23.0,
+       "rho": 0.3261
+      },
+      "beyond_calendar": 0.2164,
+      "rain": {
+       "obs_vs_rain": -0.2174,
+       "model_vs_rain": 0.6637,
+       "n": 157.0,
+       "opposite": true
+      },
+      "level_doublings": -6.0762,
+      "n_months": 157,
+      "lat": 37.1948,
+      "annual_precip_mm": 339.2009
+     },
+     "Orange": {
+      "n": 235.0,
+      "timing": 0.2232,
+      "timing_ci_low": 0.1007,
+      "timing_ci_high": 0.3397,
+      "within_season": {
+       "groups": 20.0,
+       "median": 0.0133,
+       "lowest": -0.5175
+      },
+      "spring": {
+       "n": 59.0,
+       "rho": 0.3476
+      },
+      "between_years": {
+       "years": 22.0,
+       "rho": 0.5663
+      },
+      "beyond_calendar": 0.3202,
+      "rain": {
+       "obs_vs_rain": -0.2026,
+       "model_vs_rain": 0.6814,
+       "n": 235.0,
+       "opposite": true
+      },
+      "level_doublings": -3.117,
+      "n_months": 235,
+      "lat": 33.6757,
+      "annual_precip_mm": 356.0455
+     },
+     "Placer": {
+      "n": 237.0,
+      "timing": 0.7894,
+      "timing_ci_low": 0.729,
+      "timing_ci_high": 0.8386,
+      "within_season": {
+       "groups": 24.0,
+       "median": 0.8322,
+       "lowest": 0.3939
+      },
+      "spring": {
+       "n": 64.0,
+       "rho": 0.5471
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": -0.2739
+      },
+      "beyond_calendar": -0.0116,
+      "rain": {
+       "obs_vs_rain": -0.7878,
+       "model_vs_rain": -0.7393,
+       "n": 237.0,
+       "opposite": false
+      },
+      "level_doublings": -5.5536,
+      "n_months": 237,
+      "lat": 39.062,
+      "annual_precip_mm": 1264.9555
+     },
+     "Riverside": {
+      "n": 286.0,
+      "timing": 0.1899,
+      "timing_ci_low": 0.0699,
+      "timing_ci_high": 0.2863,
+      "within_season": {
+       "groups": 24.0,
+       "median": 0.2755,
+       "lowest": -0.6783
+      },
+      "spring": {
+       "n": 72.0,
+       "rho": 0.3143
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": 0.1539
+      },
+      "beyond_calendar": 0.1713,
+      "rain": {
+       "obs_vs_rain": 0.0472,
+       "model_vs_rain": 0.4263,
+       "n": 286.0,
+       "opposite": false
+      },
+      "level_doublings": -7.631,
+      "n_months": 286,
+      "lat": 33.7298,
+      "annual_precip_mm": 115.9014
+     },
+     "Sacramento": {
+      "n": 207.0,
+      "timing": 0.3844,
+      "timing_ci_low": 0.2521,
+      "timing_ci_high": 0.5074,
+      "within_season": {
+       "groups": 23.0,
+       "median": 0.4182,
+       "lowest": -0.9429
+      },
+      "spring": {
+       "n": 52.0,
+       "rho": 0.7339
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": -0.2678
+      },
+      "beyond_calendar": -0.0145,
+      "rain": {
+       "obs_vs_rain": -0.7092,
+       "model_vs_rain": 0.0011,
+       "n": 207.0,
+       "opposite": false
+      },
+      "level_doublings": -2.6793,
+      "n_months": 207,
+      "lat": 38.4501,
+      "annual_precip_mm": 636.9914
+     },
+     "San Bernardino": {
+      "n": 231.0,
+      "timing": 0.0174,
+      "timing_ci_low": -0.12,
+      "timing_ci_high": 0.1422,
+      "within_season": {
+       "groups": 21.0,
+       "median": 0.007,
+       "lowest": -0.7091
+      },
+      "spring": {
+       "n": 63.0,
+       "rho": 0.2719
+      },
+      "between_years": {
+       "years": 21.0,
+       "rho": 0.2922
+      },
+      "beyond_calendar": 0.2603,
+      "rain": {
+       "obs_vs_rain": -0.1914,
+       "model_vs_rain": 0.6426,
+       "n": 231.0,
+       "opposite": true
+      },
+      "level_doublings": -3.6518,
+      "n_months": 231,
+      "lat": 34.8567,
+      "annual_precip_mm": 97.635
+     },
+     "San Joaquin": {
+      "n": 226.0,
+      "timing": 0.16,
+      "timing_ci_low": 0.0453,
+      "timing_ci_high": 0.2956,
+      "within_season": {
+       "groups": 23.0,
+       "median": 0.2,
+       "lowest": -0.75
+      },
+      "spring": {
+       "n": 66.0,
+       "rho": 0.6787
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": -0.1017
+      },
+      "beyond_calendar": 0.1924,
+      "rain": {
+       "obs_vs_rain": -0.5984,
+       "model_vs_rain": 0.3928,
+       "n": 226.0,
+       "opposite": true
+      },
+      "level_doublings": -3.8301,
+      "n_months": 226,
+      "lat": 37.935,
+      "annual_precip_mm": 503.5672
+     },
+     "Stanislaus": {
+      "n": 172.0,
+      "timing": -0.0418,
+      "timing_ci_low": -0.2066,
+      "timing_ci_high": 0.1152,
+      "within_season": {
+       "groups": 23.0,
+       "median": -0.35,
+       "lowest": -0.9048
+      },
+      "spring": {
+       "n": 42.0,
+       "rho": 0.3103
+      },
+      "between_years": {
+       "years": 23.0,
+       "rho": 0.2737
+      },
+      "beyond_calendar": 0.2111,
+      "rain": {
+       "obs_vs_rain": -0.3791,
+       "model_vs_rain": 0.5379,
+       "n": 172.0,
+       "opposite": true
+      },
+      "level_doublings": -5.2083,
+      "n_months": 172,
+      "lat": 37.5623,
+      "annual_precip_mm": 395.098
+     },
+     "Sutter": {
+      "n": 66.0,
+      "timing": -0.2441,
+      "timing_ci_low": -0.4584,
+      "timing_ci_high": 0.0198,
+      "within_season": {
+       "groups": 2.0,
+       "median": -0.4571,
+       "lowest": -0.8857
+      },
+      "spring": {
+       "n": 9.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 14.0,
+       "rho": -0.156
+      },
+      "beyond_calendar": 0.045,
+      "rain": {
+       "obs_vs_rain": -0.4225,
+       "model_vs_rain": 0.8265,
+       "n": 66.0,
+       "opposite": true
+      },
+      "level_doublings": -5.3117,
+      "n_months": 66,
+      "lat": 39.0362,
+      "annual_precip_mm": 550.0865
+     },
+     "Tulare": {
+      "n": 149.0,
+      "timing": 0.0429,
+      "timing_ci_low": -0.1358,
+      "timing_ci_high": 0.2111,
+      "within_season": {
+       "groups": 20.0,
+       "median": 0.1369,
+       "lowest": -0.8571
+      },
+      "spring": {
+       "n": 42.0,
+       "rho": 0.3784
+      },
+      "between_years": {
+       "years": 21.0,
+       "rho": 0.0156
+      },
+      "beyond_calendar": -0.0497,
+      "rain": {
+       "obs_vs_rain": -0.5601,
+       "model_vs_rain": 0.1957,
+       "n": 149.0,
+       "opposite": true
+      },
+      "level_doublings": -4.7326,
+      "n_months": 149,
+      "lat": 36.2288,
+      "annual_precip_mm": 635.2923
+     },
+     "Yolo": {
+      "n": 183.0,
+      "timing": -0.1741,
+      "timing_ci_low": -0.2993,
+      "timing_ci_high": -0.0218,
+      "within_season": {
+       "groups": 23.0,
+       "median": -0.2,
+       "lowest": -0.8929
+      },
+      "spring": {
+       "n": 42.0,
+       "rho": 0.367
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": -0.2452
+      },
+      "beyond_calendar": -0.0696,
+      "rain": {
+       "obs_vs_rain": -0.7593,
+       "model_vs_rain": 0.4457,
+       "n": 183.0,
+       "opposite": true
+      },
+      "level_doublings": -6.4005,
+      "n_months": 183,
+      "lat": 38.6796,
+      "annual_precip_mm": 492.3092
+     },
+     "Yuba": {
+      "n": 65.0,
+      "timing": 0.2686,
+      "timing_ci_low": 0.0293,
+      "timing_ci_high": 0.4815,
+      "within_season": {
+       "groups": 2.0,
+       "median": 0.2286,
+       "lowest": 0.1429
+      },
+      "spring": {
+       "n": 10.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 13.0,
+       "rho": 0.2143
+      },
+      "beyond_calendar": -0.0185,
+      "rain": {
+       "obs_vs_rain": -0.3142,
+       "model_vs_rain": 0.6371,
+       "n": 65.0,
+       "opposite": true
+      },
+      "level_doublings": -4.2369,
+      "n_months": 65,
+      "lat": 39.2701,
+      "annual_precip_mm": 960.4572
+     }
+    },
+    "n_counties": 17,
+    "n_counties_listed": 18,
+    "timing_median": 0.0429,
+    "timing_median_without_riverside": 0.0302,
+    "between_places": 0.2549,
+    "level_abs_median": 5.1107,
+    "level_signed_median": -5.1107,
+    "within_season_median": 0.0133,
+    "between_years_median": 0.207,
+    "beyond_calendar_median": 0.1713,
+    "arid_level_median": -5.26,
+    "spring_timing_median": 0.3784,
+    "timing_32_40n_median": 0.0429,
+    "opposite_rain_counties": [
+     "Fresno",
+     "Kern",
+     "Kings",
+     "Los Angeles",
+     "Merced",
+     "Orange",
+     "San Bernardino",
+     "San Joaquin",
+     "Stanislaus",
+     "Sutter",
+     "Tulare",
+     "Yolo",
+     "Yuba"
+    ],
+    "comparable_level": true
+   },
+   "GRAV": {
+    "counties": {
+     "Butte": {
+      "n": 187.0,
+      "timing": 0.4589,
+      "timing_ci_low": 0.3235,
+      "timing_ci_high": 0.5748,
+      "within_season": {
+       "groups": 24.0,
+       "median": 0.5357,
+       "lowest": -0.7714
+      },
+      "spring": {
+       "n": 46.0,
+       "rho": 0.7446
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": -0.3052
+      },
+      "beyond_calendar": 0.0362,
+      "rain": {
+       "obs_vs_rain": -0.6232,
+       "model_vs_rain": 0.128,
+       "n": 187.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 187,
+      "lat": 39.6653,
+      "annual_precip_mm": 1191.3199
+     },
+     "Fresno": {
+      "n": 179.0,
+      "timing": 0.1731,
+      "timing_ci_low": 0.0346,
+      "timing_ci_high": 0.3104,
+      "within_season": {
+       "groups": 20.0,
+       "median": 0.2409,
+       "lowest": -0.4833
+      },
+      "spring": {
+       "n": 50.0,
+       "rho": 0.6415
+      },
+      "between_years": {
+       "years": 21.0,
+       "rho": 0.0779
+      },
+      "beyond_calendar": 0.2601,
+      "rain": {
+       "obs_vs_rain": -0.3874,
+       "model_vs_rain": 0.5377,
+       "n": 179.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 179,
+      "lat": 36.761,
+      "annual_precip_mm": 374.8205
+     },
+     "Glenn": {
+      "n": 134.0,
+      "timing": 0.4209,
+      "timing_ci_low": 0.2828,
+      "timing_ci_high": 0.5454,
+      "within_season": {
+       "groups": 17.0,
+       "median": 0.5476,
+       "lowest": -0.119
+      },
+      "spring": {
+       "n": 31.0,
+       "rho": 0.6519
+      },
+      "between_years": {
+       "years": 17.0,
+       "rho": 0.0294
+      },
+      "beyond_calendar": 0.1071,
+      "rain": {
+       "obs_vs_rain": -0.4686,
+       "model_vs_rain": 0.1599,
+       "n": 134.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 134,
+      "lat": 39.6025,
+      "annual_precip_mm": 605.0166
+     },
+     "Kern": {
+      "n": 179.0,
+      "timing": 0.2096,
+      "timing_ci_low": 0.0619,
+      "timing_ci_high": 0.3408,
+      "within_season": {
+       "groups": 23.0,
+       "median": 0.1905,
+       "lowest": -0.7857
+      },
+      "spring": {
+       "n": 51.0,
+       "rho": 0.5205
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": 0.0817
+      },
+      "beyond_calendar": 0.1485,
+      "rain": {
+       "obs_vs_rain": -0.2575,
+       "model_vs_rain": 0.5679,
+       "n": 179.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 179,
+      "lat": 35.3466,
+      "annual_precip_mm": 278.403
+     },
+     "Kings": {
+      "n": 105.0,
+      "timing": -0.0029,
+      "timing_ci_low": -0.1894,
+      "timing_ci_high": 0.1757,
+      "within_season": {
+       "groups": 13.0,
+       "median": -0.0357,
+       "lowest": -0.7143
+      },
+      "spring": {
+       "n": 30.0,
+       "rho": 0.5617
+      },
+      "between_years": {
+       "years": 18.0,
+       "rho": 0.2797
+      },
+      "beyond_calendar": 0.2337,
+      "rain": {
+       "obs_vs_rain": -0.1604,
+       "model_vs_rain": 0.8465,
+       "n": 105.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 105,
+      "lat": 36.0725,
+      "annual_precip_mm": 227.1793
+     },
+     "Los Angeles": {
+      "n": 286.0,
+      "timing": 0.3802,
+      "timing_ci_low": 0.2773,
+      "timing_ci_high": 0.4636,
+      "within_season": {
+       "groups": 24.0,
+       "median": 0.4301,
+       "lowest": -0.0182
+      },
+      "spring": {
+       "n": 72.0,
+       "rho": 0.4336
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": 0.1626
+      },
+      "beyond_calendar": 0.1177,
+      "rain": {
+       "obs_vs_rain": -0.4021,
+       "model_vs_rain": 0.182,
+       "n": 286.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 286,
+      "lat": 34.1964,
+      "annual_precip_mm": 455.0483
+     },
+     "Madera": {
+      "n": 37.0,
+      "timing": 0.2202,
+      "timing_ci_low": -0.2102,
+      "timing_ci_high": 0.5682,
+      "within_season": {
+       "groups": 2.0,
+       "median": -0.3157,
+       "lowest": -0.4286
+      },
+      "spring": {
+       "n": 9.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 7.0,
+       "rho": 0.1429
+      },
+      "beyond_calendar": 0.3526,
+      "rain": {
+       "obs_vs_rain": -0.0657,
+       "model_vs_rain": 0.1847,
+       "n": 37.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 37,
+      "lat": 37.2098,
+      "annual_precip_mm": 681.8732
+     },
+     "Merced": {
+      "n": 27.0,
+      "timing": 0.0006,
+      "timing_ci_low": -0.4008,
+      "timing_ci_high": 0.3585,
+      "within_season": {
+       "groups": 2.0,
+       "median": -0.1238,
+       "lowest": -0.3333
+      },
+      "spring": {
+       "n": 6.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 5.0,
+       "rho": null
+      },
+      "beyond_calendar": null,
+      "rain": {
+       "obs_vs_rain": -0.1592,
+       "model_vs_rain": 0.6344,
+       "n": 27.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 27,
+      "lat": 37.1948,
+      "annual_precip_mm": 339.2009
+     },
+     "Orange": {
+      "n": 235.0,
+      "timing": 0.0019,
+      "timing_ci_low": -0.1225,
+      "timing_ci_high": 0.1159,
+      "within_season": {
+       "groups": 20.0,
+       "median": -0.208,
+       "lowest": -0.8112
+      },
+      "spring": {
+       "n": 59.0,
+       "rho": 0.1409
+      },
+      "between_years": {
+       "years": 21.0,
+       "rho": 0.6286
+      },
+      "beyond_calendar": 0.3195,
+      "rain": {
+       "obs_vs_rain": -0.3861,
+       "model_vs_rain": 0.6857,
+       "n": 235.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 235,
+      "lat": 33.6757,
+      "annual_precip_mm": 356.0455
+     },
+     "Placer": {
+      "n": 29.0,
+      "timing": 0.4796,
+      "timing_ci_low": 0.1007,
+      "timing_ci_high": 0.7897,
+      "within_season": {
+       "groups": 1.0,
+       "median": 0.6071,
+       "lowest": 0.6071
+      },
+      "spring": {
+       "n": 4.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 5.0,
+       "rho": null
+      },
+      "beyond_calendar": null,
+      "rain": {
+       "obs_vs_rain": -0.4471,
+       "model_vs_rain": -0.3887,
+       "n": 29.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 29,
+      "lat": 39.062,
+      "annual_precip_mm": 1264.9555
+     },
+     "Riverside": {
+      "n": 272.0,
+      "timing": 0.3297,
+      "timing_ci_low": 0.2063,
+      "timing_ci_high": 0.4299,
+      "within_season": {
+       "groups": 24.0,
+       "median": 0.3361,
+       "lowest": -0.3545
+      },
+      "spring": {
+       "n": 72.0,
+       "rho": 0.3185
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": 0.0843
+      },
+      "beyond_calendar": 0.2373,
+      "rain": {
+       "obs_vs_rain": -0.196,
+       "model_vs_rain": 0.5068,
+       "n": 272.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 272,
+      "lat": 33.7298,
+      "annual_precip_mm": 115.9014
+     },
+     "Sacramento": {
+      "n": 285.0,
+      "timing": 0.6334,
+      "timing_ci_low": 0.5638,
+      "timing_ci_high": 0.6905,
+      "within_season": {
+       "groups": 24.0,
+       "median": 0.6678,
+       "lowest": 0.3706
+      },
+      "spring": {
+       "n": 72.0,
+       "rho": 0.7615
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": -0.1739
+      },
+      "beyond_calendar": 0.0772,
+      "rain": {
+       "obs_vs_rain": -0.7656,
+       "model_vs_rain": -0.2755,
+       "n": 285.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 285,
+      "lat": 38.4501,
+      "annual_precip_mm": 636.9914
+     },
+     "San Bernardino": {
+      "n": 232.0,
+      "timing": -0.0013,
+      "timing_ci_low": -0.1362,
+      "timing_ci_high": 0.1211,
+      "within_season": {
+       "groups": 21.0,
+       "median": 0.0909,
+       "lowest": -0.7939
+      },
+      "spring": {
+       "n": 63.0,
+       "rho": -0.011
+      },
+      "between_years": {
+       "years": 21.0,
+       "rho": -0.2779
+      },
+      "beyond_calendar": 0.0616,
+      "rain": {
+       "obs_vs_rain": -0.1895,
+       "model_vs_rain": 0.6494,
+       "n": 232.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 232,
+      "lat": 34.8567,
+      "annual_precip_mm": 97.635
+     },
+     "San Joaquin": {
+      "n": 138.0,
+      "timing": 0.0873,
+      "timing_ci_low": -0.0837,
+      "timing_ci_high": 0.2454,
+      "within_season": {
+       "groups": 17.0,
+       "median": 0.0909,
+       "lowest": -0.6429
+      },
+      "spring": {
+       "n": 36.0,
+       "rho": 0.4093
+      },
+      "between_years": {
+       "years": 19.0,
+       "rho": -0.0667
+      },
+      "beyond_calendar": 0.0145,
+      "rain": {
+       "obs_vs_rain": -0.2377,
+       "model_vs_rain": 0.6346,
+       "n": 138.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 138,
+      "lat": 37.935,
+      "annual_precip_mm": 503.5672
+     },
+     "Stanislaus": {
+      "n": 79.0,
+      "timing": 0.1436,
+      "timing_ci_low": -0.0728,
+      "timing_ci_high": 0.3324,
+      "within_season": {
+       "groups": 10.0,
+       "median": 0.4929,
+       "lowest": -0.6167
+      },
+      "spring": {
+       "n": 13.0,
+       "rho": -0.1648
+      },
+      "between_years": {
+       "years": 11.0,
+       "rho": -0.6273
+      },
+      "beyond_calendar": -0.2115,
+      "rain": {
+       "obs_vs_rain": -0.2994,
+       "model_vs_rain": 0.5001,
+       "n": 79.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 79,
+      "lat": 37.5623,
+      "annual_precip_mm": 395.098
+     },
+     "Sutter": {
+      "n": 1.0,
+      "timing": null,
+      "timing_ci_low": null,
+      "timing_ci_high": null,
+      "within_season": {
+       "groups": 0.0,
+       "median": null,
+       "lowest": null
+      },
+      "spring": {
+       "n": 0.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 0.0,
+       "rho": null
+      },
+      "beyond_calendar": null,
+      "rain": {
+       "obs_vs_rain": null,
+       "model_vs_rain": null,
+       "n": 1.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 1,
+      "lat": 39.0362,
+      "annual_precip_mm": 550.0865,
+      "excluded_from_medians": "fewer than 24 months"
+     },
+     "Tulare": {
+      "n": 153.0,
+      "timing": 0.3988,
+      "timing_ci_low": 0.2463,
+      "timing_ci_high": 0.5405,
+      "within_season": {
+       "groups": 19.0,
+       "median": 0.3929,
+       "lowest": -0.3714
+      },
+      "spring": {
+       "n": 44.0,
+       "rho": 0.5206
+      },
+      "between_years": {
+       "years": 21.0,
+       "rho": 0.0169
+      },
+      "beyond_calendar": 0.1937,
+      "rain": {
+       "obs_vs_rain": -0.1781,
+       "model_vs_rain": 0.1434,
+       "n": 153.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 153,
+      "lat": 36.2288,
+      "annual_precip_mm": 635.2923
+     },
+     "Yolo": {
+      "n": 275.0,
+      "timing": 0.1125,
+      "timing_ci_low": 0.0014,
+      "timing_ci_high": 0.2219,
+      "within_season": {
+       "groups": 23.0,
+       "median": 0.2098,
+       "lowest": -0.4266
+      },
+      "spring": {
+       "n": 69.0,
+       "rho": 0.574
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": -0.0052
+      },
+      "beyond_calendar": -0.0455,
+      "rain": {
+       "obs_vs_rain": -0.7894,
+       "model_vs_rain": 0.1405,
+       "n": 275.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 275,
+      "lat": 38.6796,
+      "annual_precip_mm": 492.3092
+     },
+     "Yuba": {
+      "n": 1.0,
+      "timing": null,
+      "timing_ci_low": null,
+      "timing_ci_high": null,
+      "within_season": {
+       "groups": 0.0,
+       "median": null,
+       "lowest": null
+      },
+      "spring": {
+       "n": 0.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 0.0,
+       "rho": null
+      },
+      "beyond_calendar": null,
+      "rain": {
+       "obs_vs_rain": null,
+       "model_vs_rain": null,
+       "n": 1.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 1,
+      "lat": 39.2701,
+      "annual_precip_mm": 960.4572,
+      "excluded_from_medians": "fewer than 24 months"
+     }
+    },
+    "n_counties": 17,
+    "n_counties_listed": 19,
+    "timing_median": 0.2096,
+    "timing_median_without_riverside": 0.1914,
+    "between_places": -0.1446,
+    "level_abs_median": null,
+    "level_signed_median": null,
+    "within_season_median": 0.2409,
+    "between_years_median": 0.0294,
+    "beyond_calendar_median": 0.1177,
+    "arid_level_median": null,
+    "spring_timing_median": 0.5206,
+    "timing_32_40n_median": 0.2096,
+    "opposite_rain_counties": [
+     "Butte",
+     "Fresno",
+     "Glenn",
+     "Kern",
+     "Kings",
+     "Los Angeles",
+     "Madera",
+     "Merced",
+     "Orange",
+     "Riverside",
+     "San Bernardino",
+     "San Joaquin",
+     "Stanislaus",
+     "Tulare",
+     "Yolo"
+    ],
+    "comparable_level": false
+   },
+   "NJLT": {
+    "counties": {
+     "Butte": {
+      "n": 192.0,
+      "timing": 0.1604,
+      "timing_ci_low": 0.0155,
+      "timing_ci_high": 0.2887,
+      "within_season": {
+       "groups": 24.0,
+       "median": 0.2738,
+       "lowest": -0.6786
+      },
+      "spring": {
+       "n": 50.0,
+       "rho": 0.6311
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": -0.12
+      },
+      "beyond_calendar": -0.0719,
+      "rain": {
+       "obs_vs_rain": -0.7177,
+       "model_vs_rain": 0.0858,
+       "n": 192.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 192,
+      "lat": 39.6653,
+      "annual_precip_mm": 1191.3199
+     },
+     "Colusa": {
+      "n": 129.0,
+      "timing": -0.2918,
+      "timing_ci_low": -0.4571,
+      "timing_ci_high": -0.1048,
+      "within_season": {
+       "groups": 20.0,
+       "median": -0.3179,
+       "lowest": -0.8286
+      },
+      "spring": {
+       "n": 25.0,
+       "rho": 0.1454
+      },
+      "between_years": {
+       "years": 20.0,
+       "rho": -0.4015
+      },
+      "beyond_calendar": -0.1256,
+      "rain": {
+       "obs_vs_rain": -0.272,
+       "model_vs_rain": 0.6543,
+       "n": 129.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 129,
+      "lat": 39.1777,
+      "annual_precip_mm": 487.9439
+     },
+     "Fresno": {
+      "n": 77.0,
+      "timing": 0.0306,
+      "timing_ci_low": -0.2062,
+      "timing_ci_high": 0.2701,
+      "within_season": {
+       "groups": 9.0,
+       "median": 0.1833,
+       "lowest": -0.7143
+      },
+      "spring": {
+       "n": 27.0,
+       "rho": 0.6349
+      },
+      "between_years": {
+       "years": 9.0,
+       "rho": 0.7167
+      },
+      "beyond_calendar": 0.2848,
+      "rain": {
+       "obs_vs_rain": -0.2547,
+       "model_vs_rain": 0.6049,
+       "n": 77.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 77,
+      "lat": 36.761,
+      "annual_precip_mm": 374.8205
+     },
+     "Glenn": {
+      "n": 191.0,
+      "timing": 0.2703,
+      "timing_ci_low": 0.1323,
+      "timing_ci_high": 0.4042,
+      "within_season": {
+       "groups": 24.0,
+       "median": 0.3095,
+       "lowest": -0.5
+      },
+      "spring": {
+       "n": 49.0,
+       "rho": 0.552
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": -0.3
+      },
+      "beyond_calendar": 0.0193,
+      "rain": {
+       "obs_vs_rain": -0.5941,
+       "model_vs_rain": 0.0574,
+       "n": 191.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 191,
+      "lat": 39.6025,
+      "annual_precip_mm": 605.0166
+     },
+     "Kern": {
+      "n": 177.0,
+      "timing": 0.2542,
+      "timing_ci_low": 0.1078,
+      "timing_ci_high": 0.3857,
+      "within_season": {
+       "groups": 23.0,
+       "median": 0.2143,
+       "lowest": -0.5
+      },
+      "spring": {
+       "n": 47.0,
+       "rho": 0.5379
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": 0.187
+      },
+      "beyond_calendar": 0.1922,
+      "rain": {
+       "obs_vs_rain": 0.045,
+       "model_vs_rain": 0.5462,
+       "n": 177.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 177,
+      "lat": 35.3466,
+      "annual_precip_mm": 278.403
+     },
+     "Kings": {
+      "n": 52.0,
+      "timing": -0.2266,
+      "timing_ci_low": -0.5128,
+      "timing_ci_high": 0.076,
+      "within_season": {
+       "groups": 6.0,
+       "median": 0.3393,
+       "lowest": -0.5667
+      },
+      "spring": {
+       "n": 19.0,
+       "rho": 0.262
+      },
+      "between_years": {
+       "years": 6.0,
+       "rho": -0.0857
+      },
+      "beyond_calendar": -0.1002,
+      "rain": {
+       "obs_vs_rain": -0.2321,
+       "model_vs_rain": 0.7483,
+       "n": 52.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 52,
+      "lat": 36.0725,
+      "annual_precip_mm": 227.1793
+     },
+     "Los Angeles": {
+      "n": 168.0,
+      "timing": 0.0585,
+      "timing_ci_low": -0.1036,
+      "timing_ci_high": 0.2223,
+      "within_season": {
+       "groups": 21.0,
+       "median": 0.1071,
+       "lowest": -0.8929
+      },
+      "spring": {
+       "n": 43.0,
+       "rho": 0.2206
+      },
+      "between_years": {
+       "years": 23.0,
+       "rho": -0.2095
+      },
+      "beyond_calendar": 0.1279,
+      "rain": {
+       "obs_vs_rain": -0.3801,
+       "model_vs_rain": 0.5988,
+       "n": 168.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 168,
+      "lat": 34.1964,
+      "annual_precip_mm": 455.0483
+     },
+     "Madera": {
+      "n": 132.0,
+      "timing": 0.0896,
+      "timing_ci_low": -0.082,
+      "timing_ci_high": 0.255,
+      "within_season": {
+       "groups": 14.0,
+       "median": 0.0,
+       "lowest": -0.7333
+      },
+      "spring": {
+       "n": 35.0,
+       "rho": 0.2353
+      },
+      "between_years": {
+       "years": 17.0,
+       "rho": 0.0956
+      },
+      "beyond_calendar": 0.0542,
+      "rain": {
+       "obs_vs_rain": -0.0864,
+       "model_vs_rain": -0.2076,
+       "n": 132.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 132,
+      "lat": 37.2098,
+      "annual_precip_mm": 681.8732
+     },
+     "Merced": {
+      "n": 167.0,
+      "timing": -0.2412,
+      "timing_ci_low": -0.3784,
+      "timing_ci_high": -0.0951,
+      "within_season": {
+       "groups": 20.0,
+       "median": -0.5298,
+       "lowest": -0.8095
+      },
+      "spring": {
+       "n": 42.0,
+       "rho": 0.291
+      },
+      "between_years": {
+       "years": 22.0,
+       "rho": 0.0164
+      },
+      "beyond_calendar": 0.1255,
+      "rain": {
+       "obs_vs_rain": -0.2747,
+       "model_vs_rain": 0.5381,
+       "n": 167.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 167,
+      "lat": 37.1948,
+      "annual_precip_mm": 339.2009
+     },
+     "Placer": {
+      "n": 46.0,
+      "timing": 0.8109,
+      "timing_ci_low": 0.6661,
+      "timing_ci_high": 0.887,
+      "within_season": {
+       "groups": 4.0,
+       "median": 0.8408,
+       "lowest": 0.8252
+      },
+      "spring": {
+       "n": 12.0,
+       "rho": 0.4476
+      },
+      "between_years": {
+       "years": 4.0,
+       "rho": null
+      },
+      "beyond_calendar": null,
+      "rain": {
+       "obs_vs_rain": -0.7889,
+       "model_vs_rain": -0.8046,
+       "n": 46.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 46,
+      "lat": 39.062,
+      "annual_precip_mm": 1264.9555
+     },
+     "Riverside": {
+      "n": 204.0,
+      "timing": 0.1255,
+      "timing_ci_low": -0.0328,
+      "timing_ci_high": 0.2622,
+      "within_season": {
+       "groups": 18.0,
+       "median": 0.1576,
+       "lowest": -0.1997
+      },
+      "spring": {
+       "n": 54.0,
+       "rho": 0.0089
+      },
+      "between_years": {
+       "years": 18.0,
+       "rho": -0.001
+      },
+      "beyond_calendar": 0.0216,
+      "rain": {
+       "obs_vs_rain": -0.1746,
+       "model_vs_rain": 0.3529,
+       "n": 204.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 204,
+      "lat": 33.7298,
+      "annual_precip_mm": 115.9014
+     },
+     "Sacramento": {
+      "n": 207.0,
+      "timing": 0.6128,
+      "timing_ci_low": 0.5158,
+      "timing_ci_high": 0.6846,
+      "within_season": {
+       "groups": 17.0,
+       "median": 0.5804,
+       "lowest": 0.0667
+      },
+      "spring": {
+       "n": 54.0,
+       "rho": 0.8183
+      },
+      "between_years": {
+       "years": 17.0,
+       "rho": 0.1446
+      },
+      "beyond_calendar": 0.1944,
+      "rain": {
+       "obs_vs_rain": -0.7268,
+       "model_vs_rain": -0.2765,
+       "n": 207.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 207,
+      "lat": 38.4501,
+      "annual_precip_mm": 636.9914
+     },
+     "San Bernardino": {
+      "n": 123.0,
+      "timing": 0.1605,
+      "timing_ci_low": -0.0231,
+      "timing_ci_high": 0.3143,
+      "within_season": {
+       "groups": 10.0,
+       "median": -0.0854,
+       "lowest": -0.4126
+      },
+      "spring": {
+       "n": 32.0,
+       "rho": 0.1987
+      },
+      "between_years": {
+       "years": 12.0,
+       "rho": 0.5455
+      },
+      "beyond_calendar": 0.3233,
+      "rain": {
+       "obs_vs_rain": -0.1435,
+       "model_vs_rain": 0.5423,
+       "n": 123.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 123,
+      "lat": 34.8567,
+      "annual_precip_mm": 97.635
+     },
+     "San Joaquin": {
+      "n": 40.0,
+      "timing": 0.4161,
+      "timing_ci_low": 0.1623,
+      "timing_ci_high": 0.6122,
+      "within_season": {
+       "groups": 4.0,
+       "median": 0.3954,
+       "lowest": -0.0714
+      },
+      "spring": {
+       "n": 10.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 4.0,
+       "rho": null
+      },
+      "beyond_calendar": null,
+      "rain": {
+       "obs_vs_rain": -0.7336,
+       "model_vs_rain": 0.0895,
+       "n": 40.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 40,
+      "lat": 37.935,
+      "annual_precip_mm": 503.5672
+     },
+     "Stanislaus": {
+      "n": 116.0,
+      "timing": 0.1806,
+      "timing_ci_low": 0.032,
+      "timing_ci_high": 0.3336,
+      "within_season": {
+       "groups": 13.0,
+       "median": 0.0333,
+       "lowest": -0.6571
+      },
+      "spring": {
+       "n": 36.0,
+       "rho": 0.3925
+      },
+      "between_years": {
+       "years": 15.0,
+       "rho": 0.4393
+      },
+      "beyond_calendar": 0.1319,
+      "rain": {
+       "obs_vs_rain": -0.4054,
+       "model_vs_rain": 0.5301,
+       "n": 116.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 116,
+      "lat": 37.5623,
+      "annual_precip_mm": 395.098
+     },
+     "Sutter": {
+      "n": 175.0,
+      "timing": -0.4538,
+      "timing_ci_low": -0.5542,
+      "timing_ci_high": -0.3296,
+      "within_season": {
+       "groups": 24.0,
+       "median": -0.4286,
+       "lowest": -0.9048
+      },
+      "spring": {
+       "n": 48.0,
+       "rho": 0.4533
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": -0.3348
+      },
+      "beyond_calendar": -0.1374,
+      "rain": {
+       "obs_vs_rain": -0.6951,
+       "model_vs_rain": 0.6431,
+       "n": 175.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 175,
+      "lat": 39.0362,
+      "annual_precip_mm": 550.0865
+     },
+     "Tulare": {
+      "n": 76.0,
+      "timing": 0.2986,
+      "timing_ci_low": 0.0355,
+      "timing_ci_high": 0.5019,
+      "within_season": {
+       "groups": 10.0,
+       "median": 0.4048,
+       "lowest": -0.8571
+      },
+      "spring": {
+       "n": 20.0,
+       "rho": 0.4617
+      },
+      "between_years": {
+       "years": 10.0,
+       "rho": -0.0303
+      },
+      "beyond_calendar": 0.059,
+      "rain": {
+       "obs_vs_rain": -0.1362,
+       "model_vs_rain": -0.2494,
+       "n": 76.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 76,
+      "lat": 36.2288,
+      "annual_precip_mm": 635.2923
+     },
+     "Yolo": {
+      "n": 207.0,
+      "timing": 0.0544,
+      "timing_ci_low": -0.0925,
+      "timing_ci_high": 0.1704,
+      "within_season": {
+       "groups": 17.0,
+       "median": 0.007,
+       "lowest": -0.2098
+      },
+      "spring": {
+       "n": 54.0,
+       "rho": 0.6252
+      },
+      "between_years": {
+       "years": 17.0,
+       "rho": 0.0147
+      },
+      "beyond_calendar": 0.181,
+      "rain": {
+       "obs_vs_rain": -0.7843,
+       "model_vs_rain": 0.1415,
+       "n": 207.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 207,
+      "lat": 38.6796,
+      "annual_precip_mm": 492.3092
+     },
+     "Yuba": {
+      "n": 174.0,
+      "timing": 0.1565,
+      "timing_ci_low": 0.0165,
+      "timing_ci_high": 0.3009,
+      "within_season": {
+       "groups": 24.0,
+       "median": 0.25,
+       "lowest": -0.4643
+      },
+      "spring": {
+       "n": 47.0,
+       "rho": 0.3629
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": 0.0617
+      },
+      "beyond_calendar": 0.0394,
+      "rain": {
+       "obs_vs_rain": -0.5668,
+       "model_vs_rain": 0.2426,
+       "n": 174.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 174,
+      "lat": 39.2701,
+      "annual_precip_mm": 960.4572
+     }
+    },
+    "n_counties": 19,
+    "n_counties_listed": 19,
+    "timing_median": 0.1565,
+    "timing_median_without_riverside": 0.1585,
+    "between_places": 0.2439,
+    "level_abs_median": null,
+    "level_signed_median": null,
+    "within_season_median": 0.1833,
+    "between_years_median": 0.0147,
+    "beyond_calendar_median": 0.059,
+    "arid_level_median": null,
+    "spring_timing_median": 0.42,
+    "timing_32_40n_median": 0.1565,
+    "opposite_rain_counties": [
+     "Butte",
+     "Colusa",
+     "Fresno",
+     "Glenn",
+     "Kings",
+     "Los Angeles",
+     "Merced",
+     "Riverside",
+     "San Bernardino",
+     "San Joaquin",
+     "Stanislaus",
+     "Sutter",
+     "Yolo",
+     "Yuba"
+    ],
+    "comparable_level": false
+   },
+   "OTHER": {
+    "counties": {
+     "Colusa": {
+      "n": 33.0,
+      "timing": -0.0053,
+      "timing_ci_low": -0.354,
+      "timing_ci_high": 0.3533,
+      "within_season": {
+       "groups": 5.0,
+       "median": -0.0857,
+       "lowest": -0.3714
+      },
+      "spring": {
+       "n": 5.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 6.0,
+       "rho": 0.3143
+      },
+      "beyond_calendar": -0.4675,
+      "rain": {
+       "obs_vs_rain": -0.3973,
+       "model_vs_rain": 0.6601,
+       "n": 33.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 33,
+      "lat": 39.1777,
+      "annual_precip_mm": 487.9439
+     },
+     "Fresno": {
+      "n": 97.0,
+      "timing": 0.0603,
+      "timing_ci_low": -0.1435,
+      "timing_ci_high": 0.2552,
+      "within_season": {
+       "groups": 11.0,
+       "median": 0.1071,
+       "lowest": -0.4286
+      },
+      "spring": {
+       "n": 27.0,
+       "rho": 0.2953
+      },
+      "between_years": {
+       "years": 12.0,
+       "rho": 0.3217
+      },
+      "beyond_calendar": 0.0232,
+      "rain": {
+       "obs_vs_rain": -0.3455,
+       "model_vs_rain": 0.5783,
+       "n": 97.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 97,
+      "lat": 36.761,
+      "annual_precip_mm": 374.8205
+     },
+     "Kern": {
+      "n": 79.0,
+      "timing": 0.4698,
+      "timing_ci_low": 0.26,
+      "timing_ci_high": 0.6512,
+      "within_season": {
+       "groups": 9.0,
+       "median": 0.5714,
+       "lowest": -0.0979
+      },
+      "spring": {
+       "n": 18.0,
+       "rho": 0.7558
+      },
+      "between_years": {
+       "years": 9.0,
+       "rho": 0.2833
+      },
+      "beyond_calendar": 0.231,
+      "rain": {
+       "obs_vs_rain": -0.139,
+       "model_vs_rain": 0.2263,
+       "n": 79.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 79,
+      "lat": 35.3466,
+      "annual_precip_mm": 278.403
+     },
+     "Kings": {
+      "n": 13.0,
+      "timing": 0.011,
+      "timing_ci_low": -0.6905,
+      "timing_ci_high": 0.7242,
+      "within_season": {
+       "groups": 1.0,
+       "median": 0.2571,
+       "lowest": 0.2571
+      },
+      "spring": {
+       "n": 1.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 3.0,
+       "rho": null
+      },
+      "beyond_calendar": null,
+      "rain": {
+       "obs_vs_rain": 0.1322,
+       "model_vs_rain": 0.4924,
+       "n": 13.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 13,
+      "lat": 36.0725,
+      "annual_precip_mm": 227.1793,
+      "excluded_from_medians": "fewer than 24 months"
+     },
+     "Los Angeles": {
+      "n": 228.0,
+      "timing": -0.2701,
+      "timing_ci_low": -0.3764,
+      "timing_ci_high": -0.1493,
+      "within_season": {
+       "groups": 23.0,
+       "median": 0.014,
+       "lowest": -0.4048
+      },
+      "spring": {
+       "n": 57.0,
+       "rho": -0.2477
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": -0.673
+      },
+      "beyond_calendar": -0.4379,
+      "rain": {
+       "obs_vs_rain": -0.4144,
+       "model_vs_rain": 0.2594,
+       "n": 228.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 228,
+      "lat": 34.1964,
+      "annual_precip_mm": 455.0483
+     },
+     "Madera": {
+      "n": 67.0,
+      "timing": 0.5046,
+      "timing_ci_low": 0.2677,
+      "timing_ci_high": 0.679,
+      "within_season": {
+       "groups": 7.0,
+       "median": 0.5791,
+       "lowest": 0.1833
+      },
+      "spring": {
+       "n": 19.0,
+       "rho": 0.3982
+      },
+      "between_years": {
+       "years": 7.0,
+       "rho": -0.25
+      },
+      "beyond_calendar": 0.2724,
+      "rain": {
+       "obs_vs_rain": -0.5145,
+       "model_vs_rain": -0.321,
+       "n": 67.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 67,
+      "lat": 37.2098,
+      "annual_precip_mm": 681.8732
+     },
+     "Merced": {
+      "n": 30.0,
+      "timing": -0.0106,
+      "timing_ci_low": -0.43,
+      "timing_ci_high": 0.393,
+      "within_season": {
+       "groups": 2.0,
+       "median": 0.2714,
+       "lowest": -0.0286
+      },
+      "spring": {
+       "n": 4.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 5.0,
+       "rho": null
+      },
+      "beyond_calendar": null,
+      "rain": {
+       "obs_vs_rain": -0.1054,
+       "model_vs_rain": 0.6693,
+       "n": 30.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 30,
+      "lat": 37.1948,
+      "annual_precip_mm": 339.2009
+     },
+     "Orange": {
+      "n": 5.0,
+      "timing": null,
+      "timing_ci_low": null,
+      "timing_ci_high": null,
+      "within_season": {
+       "groups": 0.0,
+       "median": null,
+       "lowest": null
+      },
+      "spring": {
+       "n": 1.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 0.0,
+       "rho": null
+      },
+      "beyond_calendar": null,
+      "rain": {
+       "obs_vs_rain": null,
+       "model_vs_rain": null,
+       "n": 5.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 5,
+      "lat": 33.6757,
+      "annual_precip_mm": 356.0455,
+      "excluded_from_medians": "fewer than 24 months"
+     },
+     "Placer": {
+      "n": 65.0,
+      "timing": 0.1658,
+      "timing_ci_low": -0.125,
+      "timing_ci_high": 0.4123,
+      "within_season": {
+       "groups": 5.0,
+       "median": -0.0286,
+       "lowest": -0.4286
+      },
+      "spring": {
+       "n": 10.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 12.0,
+       "rho": 0.1608
+      },
+      "beyond_calendar": 0.0417,
+      "rain": {
+       "obs_vs_rain": -0.2141,
+       "model_vs_rain": -0.6097,
+       "n": 65.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 65,
+      "lat": 39.062,
+      "annual_precip_mm": 1264.9555
+     },
+     "Riverside": {
+      "n": 74.0,
+      "timing": -0.1787,
+      "timing_ci_low": -0.3923,
+      "timing_ci_high": 0.0259,
+      "within_season": {
+       "groups": 5.0,
+       "median": 0.1989,
+       "lowest": -0.1455
+      },
+      "spring": {
+       "n": 19.0,
+       "rho": -0.2336
+      },
+      "between_years": {
+       "years": 8.0,
+       "rho": -0.366
+      },
+      "beyond_calendar": -0.1409,
+      "rain": {
+       "obs_vs_rain": -0.1753,
+       "model_vs_rain": 0.5566,
+       "n": 74.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 74,
+      "lat": 33.7298,
+      "annual_precip_mm": 115.9014
+     },
+     "Sacramento": {
+      "n": 282.0,
+      "timing": 0.5582,
+      "timing_ci_low": 0.4787,
+      "timing_ci_high": 0.6347,
+      "within_season": {
+       "groups": 24.0,
+       "median": 0.5804,
+       "lowest": 0.1818
+      },
+      "spring": {
+       "n": 72.0,
+       "rho": 0.6007
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": 0.0226
+      },
+      "beyond_calendar": 0.037,
+      "rain": {
+       "obs_vs_rain": -0.7284,
+       "model_vs_rain": -0.2684,
+       "n": 282.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 282,
+      "lat": 38.4501,
+      "annual_precip_mm": 636.9914
+     },
+     "San Bernardino": {
+      "n": 112.0,
+      "timing": -0.0579,
+      "timing_ci_low": -0.2032,
+      "timing_ci_high": 0.1038,
+      "within_season": {
+       "groups": 11.0,
+       "median": -0.0592,
+       "lowest": -0.619
+      },
+      "spring": {
+       "n": 32.0,
+       "rho": -0.2801
+      },
+      "between_years": {
+       "years": 11.0,
+       "rho": 0.3364
+      },
+      "beyond_calendar": 0.0383,
+      "rain": {
+       "obs_vs_rain": 0.0245,
+       "model_vs_rain": 0.6979,
+       "n": 112.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 112,
+      "lat": 34.8567,
+      "annual_precip_mm": 97.635
+     },
+     "San Joaquin": {
+      "n": 41.0,
+      "timing": 0.4309,
+      "timing_ci_low": 0.1388,
+      "timing_ci_high": 0.6499,
+      "within_season": {
+       "groups": 2.0,
+       "median": -0.4017,
+       "lowest": -0.7319
+      },
+      "spring": {
+       "n": 18.0,
+       "rho": 0.5955
+      },
+      "between_years": {
+       "years": 5.0,
+       "rho": null
+      },
+      "beyond_calendar": 0.413,
+      "rain": {
+       "obs_vs_rain": 0.1883,
+       "model_vs_rain": 0.6532,
+       "n": 41.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 41,
+      "lat": 37.935,
+      "annual_precip_mm": 503.5672
+     },
+     "Stanislaus": {
+      "n": 33.0,
+      "timing": 0.1494,
+      "timing_ci_low": -0.2118,
+      "timing_ci_high": 0.5122,
+      "within_season": {
+       "groups": 3.0,
+       "median": 0.7143,
+       "lowest": -0.024
+      },
+      "spring": {
+       "n": 8.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 6.0,
+       "rho": 0.4857
+      },
+      "beyond_calendar": -0.1001,
+      "rain": {
+       "obs_vs_rain": -0.1768,
+       "model_vs_rain": 0.764,
+       "n": 33.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 33,
+      "lat": 37.5623,
+      "annual_precip_mm": 395.098
+     },
+     "Sutter": {
+      "n": 21.0,
+      "timing": 0.1064,
+      "timing_ci_low": -0.3167,
+      "timing_ci_high": 0.5133,
+      "within_season": {
+       "groups": 0.0,
+       "median": null,
+       "lowest": null
+      },
+      "spring": {
+       "n": 2.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 5.0,
+       "rho": null
+      },
+      "beyond_calendar": null,
+      "rain": {
+       "obs_vs_rain": -0.0233,
+       "model_vs_rain": 0.7158,
+       "n": 21.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 21,
+      "lat": 39.0362,
+      "annual_precip_mm": 550.0865,
+      "excluded_from_medians": "fewer than 24 months"
+     },
+     "Tulare": {
+      "n": 54.0,
+      "timing": 0.3598,
+      "timing_ci_low": 0.1337,
+      "timing_ci_high": 0.6035,
+      "within_season": {
+       "groups": 7.0,
+       "median": 0.4005,
+       "lowest": -0.3381
+      },
+      "spring": {
+       "n": 11.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 7.0,
+       "rho": -0.6071
+      },
+      "beyond_calendar": -0.2472,
+      "rain": {
+       "obs_vs_rain": -0.3897,
+       "model_vs_rain": -0.1256,
+       "n": 54.0,
+       "opposite": false
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 54,
+      "lat": 36.2288,
+      "annual_precip_mm": 635.2923
+     },
+     "Yolo": {
+      "n": 282.0,
+      "timing": 0.0748,
+      "timing_ci_low": -0.0456,
+      "timing_ci_high": 0.1907,
+      "within_season": {
+       "groups": 24.0,
+       "median": 0.0451,
+       "lowest": -0.7576
+      },
+      "spring": {
+       "n": 72.0,
+       "rho": 0.6034
+      },
+      "between_years": {
+       "years": 24.0,
+       "rho": -0.1191
+      },
+      "beyond_calendar": 0.0734,
+      "rain": {
+       "obs_vs_rain": -0.7844,
+       "model_vs_rain": 0.1374,
+       "n": 282.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 282,
+      "lat": 38.6796,
+      "annual_precip_mm": 492.3092
+     },
+     "Yuba": {
+      "n": 22.0,
+      "timing": -0.1391,
+      "timing_ci_low": -0.5476,
+      "timing_ci_high": 0.3523,
+      "within_season": {
+       "groups": 1.0,
+       "median": 0.1309,
+       "lowest": 0.1309
+      },
+      "spring": {
+       "n": 2.0,
+       "rho": null
+      },
+      "between_years": {
+       "years": 5.0,
+       "rho": null
+      },
+      "beyond_calendar": null,
+      "rain": {
+       "obs_vs_rain": -0.3098,
+       "model_vs_rain": 0.6161,
+       "n": 22.0,
+       "opposite": true
+      },
+      "level_doublings": null,
+      "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+      "n_months": 22,
+      "lat": 39.2701,
+      "annual_precip_mm": 960.4572,
+      "excluded_from_medians": "fewer than 24 months"
+     }
+    },
+    "n_counties": 14,
+    "n_counties_listed": 18,
+    "timing_median": 0.1121,
+    "timing_median_without_riverside": 0.1494,
+    "between_places": 0.4681,
+    "level_abs_median": null,
+    "level_signed_median": null,
+    "within_season_median": 0.153,
+    "between_years_median": 0.0917,
+    "beyond_calendar_median": 0.037,
+    "arid_level_median": null,
+    "spring_timing_median": 0.3982,
+    "timing_32_40n_median": 0.1121,
+    "opposite_rain_counties": [
+     "Colusa",
+     "Fresno",
+     "Kern",
+     "Los Angeles",
+     "Merced",
+     "Riverside",
+     "Stanislaus",
+     "Yolo"
+    ],
+    "comparable_level": false
+   }
+  },
+  "riverside_flag": "Riverside County overlaps the VecDyn town scorecard."
+ },
+ "kern": {
+  "n": 444.0,
+  "timing": -0.0985,
+  "timing_ci_low": -0.1906,
+  "timing_ci_high": 0.0089,
+  "within_season": {
+   "groups": 14.0,
+   "median": -0.2285,
+   "lowest": -0.9164
+  },
+  "spring": {
+   "n": 116.0,
+   "rho": 0.3202
+  },
+  "between_years": {
+   "years": 14.0,
+   "rho": 0.433
+  },
+  "beyond_calendar": 0.2774,
+  "rain": {
+   "obs_vs_rain": -0.1693,
+   "model_vs_rain": 0.6531,
+   "n": 444.0,
+   "opposite": true
+  },
+  "level_doublings": -2.4596,
+  "level_note": "Kern files do not name the trap type. Level uses the CO2 night-length footing and should be read with that caveat.",
+  "n_weeks": 444,
+  "n_cluster_weeks": 27662,
+  "weather_points": {
+   "NW": {
+    "lat": 35.5236,
+    "lon": -119.3381
+   },
+   "SE": {
+    "lat": 35.2742,
+    "lon": -118.9719
+   },
+   "NE": {
+    "lat": 35.4168,
+    "lon": -118.9832
+   },
+   "SW": {
+    "lat": 35.3238,
+    "lon": -119.1802
+   }
+  },
+  "overlaps_vectorsurv_kern": true,
+  "annual_precip_mm": 210.8125,
+  "groups": {
+   "NW": {
+    "n": 427.0,
+    "timing": -0.1732,
+    "timing_ci_low": -0.2739,
+    "timing_ci_high": -0.0832,
+    "within_season": {
+     "groups": 14.0,
+     "median": -0.4795,
+     "lowest": -0.8754
+    },
+    "spring": {
+     "n": 112.0,
+     "rho": 0.3346
+    },
+    "between_years": {
+     "years": 14.0,
+     "rho": 0.4593
+    },
+    "beyond_calendar": 0.2853,
+    "rain": {
+     "obs_vs_rain": -0.3082,
+     "model_vs_rain": 0.643,
+     "n": 427.0,
+     "opposite": true
+    },
+    "level_doublings": -4.0766
+   },
+   "SE": {
+    "n": 427.0,
+    "timing": -0.2609,
+    "timing_ci_low": -0.3695,
+    "timing_ci_high": -0.1679,
+    "within_season": {
+     "groups": 14.0,
+     "median": -0.428,
+     "lowest": -0.8158
+    },
+    "spring": {
+     "n": 111.0,
+     "rho": 0.367
+    },
+    "between_years": {
+     "years": 14.0,
+     "rho": 0.2396
+    },
+    "beyond_calendar": 0.2621,
+    "rain": {
+     "obs_vs_rain": -0.3815,
+     "model_vs_rain": 0.6102,
+     "n": 427.0,
+     "opposite": true
+    },
+    "level_doublings": -3.0328
+   },
+   "NE": {
+    "n": 425.0,
+    "timing": -0.2773,
+    "timing_ci_low": -0.359,
+    "timing_ci_high": -0.1683,
+    "within_season": {
+     "groups": 14.0,
+     "median": -0.4395,
+     "lowest": -0.8278
+    },
+    "spring": {
+     "n": 110.0,
+     "rho": 0.2619
+    },
+    "between_years": {
+     "years": 14.0,
+     "rho": 0.0549
+    },
+    "beyond_calendar": 0.1284,
+    "rain": {
+     "obs_vs_rain": -0.1717,
+     "model_vs_rain": 0.6741,
+     "n": 425.0,
+     "opposite": true
+    },
+    "level_doublings": -3.3536
+   },
+   "SW": {
+    "n": 437.0,
+    "timing": -0.2857,
+    "timing_ci_low": -0.3779,
+    "timing_ci_high": -0.1952,
+    "within_season": {
+     "groups": 14.0,
+     "median": -0.4629,
+     "lowest": -0.8398
+    },
+    "spring": {
+     "n": 115.0,
+     "rho": 0.3174
+    },
+    "between_years": {
+     "years": 14.0,
+     "rho": 0.6352
+    },
+    "beyond_calendar": 0.3149,
+    "rain": {
+     "obs_vs_rain": -0.4145,
+     "model_vs_rain": 0.6684,
+     "n": 437.0,
+     "opposite": true
+    },
+    "level_doublings": -2.0922
+   }
+  },
+  "between_groups": 0.8,
+  "vectorsurv_kern_centroid": [
+   35.346629,
+   -118.729506
+  ]
+ },
+ "norfolk": {
+  "lat": 36.85,
+  "lon": -76.29,
+  "annual_precip_mm": 1251.9797,
+  "effort_rule": "A collection is a distinct date, coordinate rounded to 0.001 degree, and trap type. Missing guilds on a recorded collection are zeros. Unrecorded zero collections are absent, so level is biased.",
+  "trap_types": {
+   "BG Sentinel": {
+    "floodwater": {
+     "n": 312.0,
+     "timing": 0.1224,
+     "timing_ci_low": 0.0023,
+     "timing_ci_high": 0.239,
+     "within_season": {
+      "groups": 12.0,
+      "median": 0.2391,
+      "lowest": -0.3064
+     },
+     "spring": {
+      "n": 76.0,
+      "rho": 0.291
+     },
+     "between_years": {
+      "years": 12.0,
+      "rho": 0.021
+     },
+     "beyond_calendar": 0.1553,
+     "rain": {
+      "obs_vs_rain": 0.0686,
+      "model_vs_rain": 0.6036,
+      "n": 312.0,
+      "opposite": false
+     },
+     "level_doublings": null,
+     "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+     "n_weeks": 312,
+     "n_nights": 861,
+     "mean_obs_per_collection": 4.0825
+    },
+    "snowmelt": {
+     "n": 312.0,
+     "timing": 0.2362,
+     "timing_ci_low": 0.1457,
+     "timing_ci_high": 0.3159,
+     "within_season": {
+      "groups": 9.0,
+      "median": 0.2432,
+      "lowest": -0.2014
+     },
+     "spring": {
+      "n": 76.0,
+      "rho": 0.1087
+     },
+     "between_years": {
+      "years": 12.0,
+      "rho": 0.1789
+     },
+     "beyond_calendar": 0.0545,
+     "rain": {
+      "obs_vs_rain": -0.0612,
+      "model_vs_rain": 0.1217,
+      "n": 312.0,
+      "opposite": true
+     },
+     "level_doublings": null,
+     "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+     "n_weeks": 312,
+     "n_nights": 861,
+     "mean_obs_per_collection": 0.0322
+    },
+    "marsh": {
+     "n": 312.0,
+     "timing": 0.1448,
+     "timing_ci_low": 0.0301,
+     "timing_ci_high": 0.2471,
+     "within_season": {
+      "groups": 12.0,
+      "median": 0.1434,
+      "lowest": -0.2261
+     },
+     "spring": {
+      "n": 76.0,
+      "rho": 0.4787
+     },
+     "between_years": {
+      "years": 12.0,
+      "rho": -0.028
+     },
+     "beyond_calendar": 0.1009,
+     "rain": {
+      "obs_vs_rain": -0.0125,
+      "model_vs_rain": 0.1931,
+      "n": 312.0,
+      "opposite": false
+     },
+     "level_doublings": null,
+     "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+     "n_weeks": 312,
+     "n_nights": 861,
+     "mean_obs_per_collection": 0.3976
+    },
+    "culex": {
+     "n": 312.0,
+     "timing": -0.2105,
+     "timing_ci_low": -0.3205,
+     "timing_ci_high": -0.0881,
+     "within_season": {
+      "groups": 12.0,
+      "median": -0.232,
+      "lowest": -0.6262
+     },
+     "spring": {
+      "n": 76.0,
+      "rho": 0.2794
+     },
+     "between_years": {
+      "years": 12.0,
+      "rho": -0.0699
+     },
+     "beyond_calendar": 0.0698,
+     "rain": {
+      "obs_vs_rain": -0.1318,
+      "model_vs_rain": 0.3718,
+      "n": 312.0,
+      "opposite": true
+     },
+     "level_doublings": null,
+     "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+     "n_weeks": 312,
+     "n_nights": 861,
+     "mean_obs_per_collection": 3.8768
+    },
+    "container": {
+     "n": 312.0,
+     "timing": 0.3982,
+     "timing_ci_low": 0.3045,
+     "timing_ci_high": 0.4804,
+     "within_season": {
+      "groups": 12.0,
+      "median": 0.439,
+      "lowest": -0.0031
+     },
+     "spring": {
+      "n": 76.0,
+      "rho": 0.7693
+     },
+     "between_years": {
+      "years": 12.0,
+      "rho": 0.3427
+     },
+     "beyond_calendar": 0.3238,
+     "rain": {
+      "obs_vs_rain": 0.2024,
+      "model_vs_rain": 0.2352,
+      "n": 312.0,
+      "opposite": false
+     },
+     "level_doublings": null,
+     "level_note": "Container prediction is not on the same trap-hour footing as the learned guilds.",
+     "n_weeks": 312,
+     "n_nights": 861,
+     "mean_obs_per_collection": 25.9549
+    }
+   },
+   "CDC Light Trap": {
+    "floodwater": {
+     "n": 283.0,
+     "timing": 0.2453,
+     "timing_ci_low": 0.1144,
+     "timing_ci_high": 0.3429,
+     "within_season": {
+      "groups": 12.0,
+      "median": 0.3183,
+      "lowest": -0.0226
+     },
+     "spring": {
+      "n": 78.0,
+      "rho": 0.55
+     },
+     "between_years": {
+      "years": 12.0,
+      "rho": 0.1958
+     },
+     "beyond_calendar": 0.1876,
+     "rain": {
+      "obs_vs_rain": 0.1226,
+      "model_vs_rain": 0.5781,
+      "n": 283.0,
+      "opposite": false
+     },
+     "level_doublings": 2.1897,
+     "n_weeks": 283,
+     "n_nights": 721,
+     "mean_obs_per_collection": 5.7291
+    },
+    "snowmelt": {
+     "n": 283.0,
+     "timing": 0.2766,
+     "timing_ci_low": 0.1726,
+     "timing_ci_high": 0.3732,
+     "within_season": {
+      "groups": 10.0,
+      "median": 0.3576,
+      "lowest": -0.231
+     },
+     "spring": {
+      "n": 78.0,
+      "rho": 0.2
+     },
+     "between_years": {
+      "years": 12.0,
+      "rho": 0.1815
+     },
+     "beyond_calendar": 0.0374,
+     "rain": {
+      "obs_vs_rain": -0.0212,
+      "model_vs_rain": 0.1074,
+      "n": 283.0,
+      "opposite": false
+     },
+     "level_doublings": 1.4402,
+     "n_weeks": 283,
+     "n_nights": 721,
+     "mean_obs_per_collection": 0.2279
+    },
+    "marsh": {
+     "n": 283.0,
+     "timing": 0.2417,
+     "timing_ci_low": 0.1191,
+     "timing_ci_high": 0.3495,
+     "within_season": {
+      "groups": 12.0,
+      "median": 0.3281,
+      "lowest": -0.3062
+     },
+     "spring": {
+      "n": 78.0,
+      "rho": 0.5141
+     },
+     "between_years": {
+      "years": 12.0,
+      "rho": -0.0699
+     },
+     "beyond_calendar": 0.1463,
+     "rain": {
+      "obs_vs_rain": 0.0432,
+      "model_vs_rain": 0.1578,
+      "n": 283.0,
+      "opposite": false
+     },
+     "level_doublings": 2.9025,
+     "n_weeks": 283,
+     "n_nights": 721,
+     "mean_obs_per_collection": 1.7426
+    },
+    "culex": {
+     "n": 283.0,
+     "timing": -0.097,
+     "timing_ci_low": -0.214,
+     "timing_ci_high": 0.0177,
+     "within_season": {
+      "groups": 12.0,
+      "median": -0.0448,
+      "lowest": -0.9167
+     },
+     "spring": {
+      "n": 78.0,
+      "rho": 0.5093
+     },
+     "between_years": {
+      "years": 12.0,
+      "rho": -0.3636
+     },
+     "beyond_calendar": 0.0873,
+     "rain": {
+      "obs_vs_rain": 0.0975,
+      "model_vs_rain": 0.3074,
+      "n": 283.0,
+      "opposite": false
+     },
+     "level_doublings": -0.2481,
+     "n_weeks": 283,
+     "n_nights": 721,
+     "mean_obs_per_collection": 13.9237
+    },
+    "container": {
+     "n": 283.0,
+     "timing": 0.3674,
+     "timing_ci_low": 0.2501,
+     "timing_ci_high": 0.4803,
+     "within_season": {
+      "groups": 12.0,
+      "median": 0.4661,
+      "lowest": -0.3729
+     },
+     "spring": {
+      "n": 78.0,
+      "rho": 0.6968
+     },
+     "between_years": {
+      "years": 12.0,
+      "rho": -0.2727
+     },
+     "beyond_calendar": 0.1902,
+     "rain": {
+      "obs_vs_rain": 0.1095,
+      "model_vs_rain": 0.2539,
+      "n": 283.0,
+      "opposite": false
+     },
+     "level_doublings": null,
+     "level_note": "Container prediction is not on the same trap-hour footing as the learned guilds.",
+     "n_weeks": 283,
+     "n_nights": 721,
+     "mean_obs_per_collection": 6.7078
+    }
+   },
+   "Gravid": {
+    "floodwater": {
+     "n": 411.0,
+     "timing": 0.2996,
+     "timing_ci_low": 0.2189,
+     "timing_ci_high": 0.3852,
+     "within_season": {
+      "groups": 13.0,
+      "median": 0.3355,
+      "lowest": 0.112
+     },
+     "spring": {
+      "n": 106.0,
+      "rho": 0.4328
+     },
+     "between_years": {
+      "years": 13.0,
+      "rho": 0.2363
+     },
+     "beyond_calendar": 0.1487,
+     "rain": {
+      "obs_vs_rain": 0.1185,
+      "model_vs_rain": 0.6017,
+      "n": 411.0,
+      "opposite": false
+     },
+     "level_doublings": null,
+     "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+     "n_weeks": 411,
+     "n_nights": 1247,
+     "mean_obs_per_collection": 0.0553
+    },
+    "snowmelt": {
+     "n": 411.0,
+     "timing": 0.1688,
+     "timing_ci_low": 0.0909,
+     "timing_ci_high": 0.2407,
+     "within_season": {
+      "groups": 5.0,
+      "median": 0.2341,
+      "lowest": 0.0408
+     },
+     "spring": {
+      "n": 106.0,
+      "rho": 0.1968
+     },
+     "between_years": {
+      "years": 13.0,
+      "rho": -0.0611
+     },
+     "beyond_calendar": 0.0376,
+     "rain": {
+      "obs_vs_rain": -0.0804,
+      "model_vs_rain": 0.1437,
+      "n": 411.0,
+      "opposite": true
+     },
+     "level_doublings": null,
+     "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+     "n_weeks": 411,
+     "n_nights": 1247,
+     "mean_obs_per_collection": 0.0043
+    },
+    "marsh": {
+     "n": 411.0,
+     "timing": 0.2947,
+     "timing_ci_low": 0.1911,
+     "timing_ci_high": 0.3804,
+     "within_season": {
+      "groups": 13.0,
+      "median": 0.2772,
+      "lowest": -0.1307
+     },
+     "spring": {
+      "n": 106.0,
+      "rho": 0.4949
+     },
+     "between_years": {
+      "years": 13.0,
+      "rho": 0.489
+     },
+     "beyond_calendar": 0.1958,
+     "rain": {
+      "obs_vs_rain": 0.0247,
+      "model_vs_rain": 0.2432,
+      "n": 411.0,
+      "opposite": false
+     },
+     "level_doublings": null,
+     "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+     "n_weeks": 411,
+     "n_nights": 1247,
+     "mean_obs_per_collection": 0.0393
+    },
+    "culex": {
+     "n": 411.0,
+     "timing": 0.1556,
+     "timing_ci_low": 0.0737,
+     "timing_ci_high": 0.2543,
+     "within_season": {
+      "groups": 13.0,
+      "median": 0.197,
+      "lowest": -0.3552
+     },
+     "spring": {
+      "n": 106.0,
+      "rho": 0.7254
+     },
+     "between_years": {
+      "years": 13.0,
+      "rho": -0.1923
+     },
+     "beyond_calendar": 0.1149,
+     "rain": {
+      "obs_vs_rain": -0.0121,
+      "model_vs_rain": 0.3782,
+      "n": 411.0,
+      "opposite": false
+     },
+     "level_doublings": null,
+     "level_note": "Trap type is not the CO2 light trap the model was trained on; level is not compared.",
+     "n_weeks": 411,
+     "n_nights": 1247,
+     "mean_obs_per_collection": 2.3077
+    },
+    "container": {
+     "n": 411.0,
+     "timing": 0.5254,
+     "timing_ci_low": 0.4451,
+     "timing_ci_high": 0.6091,
+     "within_season": {
+      "groups": 13.0,
+      "median": 0.5251,
+      "lowest": 0.0697
+     },
+     "spring": {
+      "n": 106.0,
+      "rho": 0.7409
+     },
+     "between_years": {
+      "years": 13.0,
+      "rho": -0.1868
+     },
+     "beyond_calendar": 0.2727,
+     "rain": {
+      "obs_vs_rain": 0.2437,
+      "model_vs_rain": 0.2664,
+      "n": 411.0,
+      "opposite": false
+     },
+     "level_doublings": null,
+     "level_note": "Container prediction is not on the same trap-hour footing as the learned guilds.",
+     "n_weeks": 411,
+     "n_nights": 1247,
+     "mean_obs_per_collection": 2.587
+    }
+   }
+  }
+ }
+}
