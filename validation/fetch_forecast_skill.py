@@ -18,9 +18,9 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from typing import Any, Dict, Optional
+from typing import Any, Dict, List, Optional
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
@@ -65,10 +65,12 @@ def get_json(url: str, params: Dict[str, Any], retries: int = 8) -> Dict[str, An
     full = url + "?" + urllib.parse.urlencode(params)
     delay = 2.0
     last = None
-    for attempt in range(retries):
+    attempt = 0
+    rate_waits = 0
+    while attempt < retries:
         request = urllib.request.Request(full, headers={"User-Agent": USER_AGENT})
         try:
-            with urllib.request.urlopen(request, timeout=120) as response:
+            with urllib.request.urlopen(request, timeout=180) as response:
                 payload = json.load(response)
                 cost = response.headers.get("X-RateLimit-Cost")
                 remaining = response.headers.get("X-RateLimit-Remaining")
@@ -97,7 +99,12 @@ def get_json(url: str, params: Dict[str, Any], retries: int = 8) -> Dict[str, An
                         wait = max(wait, float(reset) - time.time() + 2.0)
                     except ValueError:
                         pass
-                wait = min(max(wait, 2.0), 6 * 3600.0)
+                # Recheck at least every 15 minutes: a daily reset can land while
+                # Retry-After still points at midnight, and other clients share the quota.
+                wait = min(max(wait, 2.0), 900.0)
+                rate_waits += 1
+                if rate_waits > 48:
+                    break
                 print(f"  429, sleeping {wait:.0f}s ({last})", flush=True)
                 time.sleep(wait)
                 continue
@@ -105,6 +112,7 @@ def get_json(url: str, params: Dict[str, Any], retries: int = 8) -> Dict[str, An
                 raise RuntimeError(f"Open-Meteo {last}") from None
         except (urllib.error.URLError, ConnectionError, TimeoutError, json.JSONDecodeError) as err:
             last = redact_key(err)
+        attempt += 1
         time.sleep(delay)
         delay = min(delay * 1.5, 20.0)
     raise RuntimeError(f"Open-Meteo request failed after {retries} attempts: {last}")
@@ -136,19 +144,54 @@ def fetch_archive(name: str, lat: float, lon: float) -> None:
     time.sleep(PAUSE_S)
 
 
+def month_chunks(start: date, end: date) -> List[tuple]:
+    chunks = []
+    cursor = start
+    while cursor <= end:
+        if cursor.month == 12:
+            month_end = date(cursor.year, 12, 31)
+        else:
+            month_end = date(cursor.year, cursor.month + 1, 1) - timedelta(days=1)
+        chunk_end = min(month_end, end)
+        chunks.append((cursor, chunk_end))
+        cursor = chunk_end + timedelta(days=1)
+    return chunks
+
+
+def merge_hourly(payloads: List[Dict[str, Any]]) -> Dict[str, Any]:
+    if not payloads:
+        raise RuntimeError("no previous-runs payloads to merge")
+    out = dict(payloads[0])
+    hourly = {key: list(values) for key, values in payloads[0]["hourly"].items()}
+    seen = set(hourly["time"])
+    for payload in payloads[1:]:
+        times = payload["hourly"]["time"]
+        for i, stamp in enumerate(times):
+            if stamp in seen:
+                continue
+            seen.add(stamp)
+            for key, series in payload["hourly"].items():
+                hourly[key].append(series[i])
+    out["hourly"] = hourly
+    return out
+
+
 def fetch_previous(name: str, lat: float, lon: float, year: int, start: date, end: date) -> None:
     path = cache_path("previous", name, year)
     if path.exists():
         print(f"cached {path.name}", flush=True)
         return
     print(f"previous-runs {name} {year} {start}..{end}", flush=True)
-    payload = get_json(PREVIOUS_URL, {
-        "latitude": lat, "longitude": lon, "hourly": previous_hourly_param(),
-        "timezone": "auto", "timeformat": "unixtime", "wind_speed_unit": "ms",
-        "start_date": start.isoformat(), "end_date": end.isoformat(),
-    })
-    save(path, payload)
-    time.sleep(PAUSE_S)
+    payloads = []
+    for chunk_start, chunk_end in month_chunks(start, end):
+        print(f"  {chunk_start}..{chunk_end}", flush=True)
+        payloads.append(get_json(PREVIOUS_URL, {
+            "latitude": lat, "longitude": lon, "hourly": previous_hourly_param(),
+            "timezone": "auto", "timeformat": "unixtime", "wind_speed_unit": "ms",
+            "start_date": chunk_start.isoformat(), "end_date": chunk_end.isoformat(),
+        }))
+        time.sleep(PAUSE_S)
+    save(path, merge_hourly(payloads))
 
 
 def fetch_historical_forecast(name: str, lat: float, lon: float, year: int,

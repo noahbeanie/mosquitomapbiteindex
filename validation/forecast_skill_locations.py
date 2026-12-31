@@ -77,16 +77,20 @@ def issue_dates(meta: Dict, year: int) -> List[date]:
 
 
 def fetch_window(meta: Dict, year: int) -> Tuple[date, date]:
-    """Previous-runs window: spin-up before the first issue through the last outlook day."""
+    """Previous-runs window: first issue through the last outlook day.
+
+    Spin-up weather comes from ERA5, so the Previous Runs cache only needs the
+    days that a live outlook would have forecast.
+    """
     issues = issue_dates(meta, year)
     if not issues:
         start, end = season_bounds(meta, year)
         return start, end
-    start = issues[0] - timedelta(days=SPINUP_DAYS)
+    start = issues[0]
     end = issues[-1] + timedelta(days=6)
     if meta.get("neon") and year == 2024:
         # Cover 2024 trap nights that fall outside the weekly issue grid.
-        start = min(start, date(2024, 3, 1))
+        start = min(start, date(2024, 4, 1))
         end = max(end, date(2024, 11, 15))
     return start, end
 

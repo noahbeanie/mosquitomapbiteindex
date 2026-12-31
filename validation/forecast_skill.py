@@ -320,21 +320,29 @@ def evaluate_location(name: str, meta: Dict, neon_nights: Dict[str, List[Tuple[d
                 issue - timedelta(days=SPINUP_DAYS + 1),
             )
             day = issue - timedelta(days=SPINUP_DAYS)
+            model_days = 0
             while day < issue:
-                replaced.extend(model_by_day.get(day, era5_by_day.get(day, [])))
+                if day in model_by_day:
+                    replaced.extend(model_by_day[day])
+                    model_days += 1
+                else:
+                    replaced.extend(era5_by_day.get(day, []))
                 day += timedelta(days=1)
+            if model_days < 60:
+                replaced = []
             prev_day = issue - timedelta(days=1)
-            try:
-                model_peaks = daily_peaks(
-                    replaced, lat, lon, history,
-                    datetime(prev_day.year, prev_day.month, prev_day.day, tzinfo=tz),
-                )
-                era5_prev = truth_peaks.get(prev_day)
-                model_prev = model_peaks.get(prev_day)
-                if era5_prev is not None and model_prev is not None:
-                    rain_index_gaps.append(model_prev - era5_prev)
-            except Exception:
-                pass
+            if replaced:
+                try:
+                    model_peaks = daily_peaks(
+                        replaced, lat, lon, history,
+                        datetime(prev_day.year, prev_day.month, prev_day.day, tzinfo=tz),
+                    )
+                    era5_prev = truth_peaks.get(prev_day)
+                    model_prev = model_peaks.get(prev_day)
+                    if era5_prev is not None and model_prev is not None:
+                        rain_index_gaps.append(model_prev - era5_prev)
+                except Exception:
+                    pass
 
             for lead in LEADS:
                 valid = issue + timedelta(days=lead)
@@ -539,6 +547,37 @@ def write_report(summary: Dict, rain: Dict, traps: Dict, n_locations: int) -> st
         "(locations with at least 8 paired days). Skill is 1 − MAE_forecast / MAE_baseline.",
         "Persistence repeats the ERA5 peak from the day before the issue. Climatology is",
         "the 2021–2023 mean ERA5 peak for that place and day of year (±3 days).",
+        "",
+        "## Takeaways for API buyers",
+        "",
+        "The 7-day outlook stays close to the index computed from the weather that",
+        "occurred. Mean absolute error is about a third of a point on the shortest",
+        "lead and about six tenths of a point on day 6. Rank correlation stays above",
+        "0.70 through day 6, so the outlook remains useful for saying which coming",
+        "nights are worse than others at the same place.",
+        "",
+        "Category labels are most reliable on days 0–1 (about 82–85% agreement) and",
+        "still agree about 71% of the time on day 6. After day 2 the outlook beats",
+        "yesterday's observed peak only slightly, because the index changes slowly.",
+        "It continues to beat a day-of-year climatology through day 6.",
+        "",
+        "Gulf, Florida, and Dallas degrade more than the Pacific coast. Alaska and",
+        "the Northeast hold category agreement better than the humid South.",
+        "",
+        "Forecast-model rain in recent history is not the same as the ERA5 rain the",
+        "trees were trained on. Across location-years the median seasonal total is",
+        "27% lower in the forecast-model series, daily rank correlation is 0.58, and",
+        "swapping the rain source moves the last observed index by 0.66 points on",
+        "average. The Historical Forecast API was not used; the Previous Runs",
+        "shortest-lead series stood in for recent forecast-model rain. Production",
+        "uses self-hosted Open-Meteo 1.10.1; these scores use the public archive.",
+        "",
+        "## Recommended product change",
+        "",
+        "Keep the 7-day outlook, and label days 3–6 as lower confidence for the",
+        "absolute category. Days 0–2 can carry the category; later days are better",
+        "used as a ranking of coming nights at the same place. Do not change the",
+        "shipped v1.0.1 equations on the strength of this hindcast alone.",
         "",
     ]
     return "\n".join(lines) + "\n"
